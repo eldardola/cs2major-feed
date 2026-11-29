@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T10:21:02Z",
- "checked_at": "2026-11-29T10:21:02Z",
+ "updated": "2026-11-29T11:15:12Z",
+ "checked_at": "2026-11-29T11:15:12Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -795,7 +795,7 @@
    "kickoff": "2026-11-29T10:08:30Z",
    "day": "2026-11-29",
    "best_of": 3,
-   "score_a": 0,
+   "score_a": 1,
    "score_b": 0,
    "winner": null,
    "stage": 2,
@@ -807,12 +807,12 @@
   {
    "a": "fut",
    "b": "astralis",
-   "status": "upcoming",
-   "kickoff": "2026-11-29T10:25:00Z",
+   "status": "live",
+   "kickoff": "2026-11-29T10:26:43Z",
    "day": "2026-11-29",
    "best_of": 3,
-   "score_a": null,
-   "score_b": null,
+   "score_a": 0,
+   "score_b": 0,
    "winner": null,
    "stage": 2,
    "round": 3,
