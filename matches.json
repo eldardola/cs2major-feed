@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:26:50Z",
+ "updated": "2026-11-29T07:45:05Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -710,13 +710,13 @@
   {
    "a": "nip",
    "b": "mibr",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-11-29T06:07:08Z",
    "day": "2026-11-29",
    "best_of": 1,
    "score_a": null,
    "score_b": null,
-   "winner": null,
+   "winner": "nip",
    "stage": 2,
    "round": 3,
    "id": "nip-vs-mibr",
@@ -726,13 +726,13 @@
   {
    "a": "100-thieves",
    "b": "nemiga",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-11-29T06:03:06Z",
    "day": "2026-11-29",
    "best_of": 1,
    "score_a": null,
    "score_b": null,
-   "winner": null,
+   "winner": "nemiga",
    "stage": 2,
    "round": 3,
    "id": "100-thieves-vs-nemiga",
@@ -742,8 +742,8 @@
   {
    "a": "mongolz",
    "b": "flyquest",
-   "status": "upcoming",
-   "kickoff": "2026-11-29T07:00:00Z",
+   "status": "live",
+   "kickoff": "2026-11-29T07:14:40Z",
    "day": "2026-11-29",
    "best_of": 1,
    "score_a": null,
@@ -758,8 +758,8 @@
   {
    "a": "navi",
    "b": "liquid",
-   "status": "upcoming",
-   "kickoff": "2026-11-29T07:00:00Z",
+   "status": "live",
+   "kickoff": "2026-11-29T07:15:22Z",
    "day": "2026-11-29",
    "best_of": 1,
    "score_a": null,
