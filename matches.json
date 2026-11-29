@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:21:54Z",
+ "updated": "2026-11-29T06:26:50Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -710,8 +710,8 @@
   {
    "a": "nip",
    "b": "mibr",
-   "status": "upcoming",
-   "kickoff": "2026-11-29T06:00:00Z",
+   "status": "live",
+   "kickoff": "2026-11-29T06:07:08Z",
    "day": "2026-11-29",
    "best_of": 1,
    "score_a": null,
@@ -726,8 +726,8 @@
   {
    "a": "100-thieves",
    "b": "nemiga",
-   "status": "upcoming",
-   "kickoff": "2026-11-29T06:00:00Z",
+   "status": "live",
+   "kickoff": "2026-11-29T06:03:06Z",
    "day": "2026-11-29",
    "best_of": 1,
    "score_a": null,
