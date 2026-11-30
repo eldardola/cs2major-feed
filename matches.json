@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T23:35:20Z",
- "checked_at": "2026-11-30T05:57:26Z",
+ "updated": "2026-11-30T07:11:52Z",
+ "checked_at": "2026-11-30T07:11:52Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -823,12 +823,12 @@
   {
    "a": "liquid",
    "b": "mibr",
-   "status": "upcoming",
-   "kickoff": "2026-11-30T06:00:00Z",
+   "status": "live",
+   "kickoff": "2026-11-30T06:03:47Z",
    "day": "2026-11-30",
    "best_of": 3,
-   "score_a": null,
-   "score_b": null,
+   "score_a": 0,
+   "score_b": 1,
    "winner": null,
    "stage": 2,
    "round": 4,
@@ -953,10 +953,10 @@
    "a": "1win",
    "b": "nemiga",
    "day": "2026-11-30",
-   "kickoff": "2026-11-30T06:00:00Z",
-   "status": "upcoming",
-   "score_a": null,
-   "score_b": null,
+   "kickoff": "2026-11-30T06:02:57Z",
+   "status": "live",
+   "score_a": 0,
+   "score_b": 1,
    "winner": null,
    "source_url": "https://www.hltv.org/events/9304/pgl-major-singapore-2026-stage-2",
    "frozen_p": 0.3894,
@@ -964,6 +964,46 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "liquid-vs-mibr",
+   "at": "2026-11-30T07:11:52Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-11-30T06:00:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 1,
+    "kickoff": "2026-11-30T06:03:47Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "1win-vs-nemiga",
+   "at": "2026-11-30T07:11:52Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-11-30T06:00:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 1,
+    "kickoff": "2026-11-30T06:02:57Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "1win-vs-eternal-fire",
    "at": "2026-11-29T23:35:20Z",
@@ -1020,6 +1060,62 @@
  "title_history": [
   {
    "updated": "2026-11-29T23:35:20Z",
+   "stage": 2,
+   "n": 20000,
+   "rows": [
+    {
+     "slug": "mouz",
+     "title": 0.3832,
+     "final": 0.5608,
+     "semi": 0.8065
+    },
+    {
+     "slug": "vitality",
+     "title": 0.2327,
+     "final": 0.43565,
+     "semi": 0.73505
+    },
+    {
+     "slug": "furia",
+     "title": 0.2055,
+     "final": 0.3978,
+     "semi": 0.70095
+    },
+    {
+     "slug": "aurora",
+     "title": 0.0833,
+     "final": 0.23605,
+     "semi": 0.53725
+    },
+    {
+     "slug": "spirit",
+     "title": 0.0637,
+     "final": 0.18605,
+     "semi": 0.47325
+    },
+    {
+     "slug": "betboom",
+     "title": 0.01785,
+     "final": 0.0878,
+     "semi": 0.29015
+    },
+    {
+     "slug": "falcons",
+     "title": 0.01035,
+     "final": 0.05805,
+     "semi": 0.21685
+    },
+    {
+     "slug": "fut",
+     "title": 0.0024,
+     "final": 0.02275,
+     "semi": 0.11335
+    }
+   ],
+   "model": "V23"
+  },
+  {
+   "updated": "2026-11-30T07:11:52Z",
    "stage": 2,
    "n": 20000,
    "rows": [
