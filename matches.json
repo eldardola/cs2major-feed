@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T07:11:52Z",
- "checked_at": "2026-11-30T07:36:19Z",
+ "updated": "2026-11-30T08:57:08Z",
+ "checked_at": "2026-11-30T08:57:08Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -823,13 +823,13 @@
   {
    "a": "liquid",
    "b": "mibr",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-11-30T06:03:47Z",
    "day": "2026-11-30",
    "best_of": 3,
    "score_a": 0,
-   "score_b": 1,
-   "winner": null,
+   "score_b": 2,
+   "winner": "mibr",
    "stage": 2,
    "round": 4,
    "id": "liquid-vs-mibr",
@@ -839,12 +839,12 @@
   {
    "a": "flyquest",
    "b": "eternal-fire",
-   "status": "upcoming",
-   "kickoff": "2026-11-30T08:30:00Z",
+   "status": "live",
+   "kickoff": "2026-11-30T08:16:34Z",
    "day": "2026-11-30",
    "best_of": 3,
-   "score_a": null,
-   "score_b": null,
+   "score_a": 0,
+   "score_b": 0,
    "winner": null,
    "stage": 2,
    "round": 4,
@@ -856,7 +856,7 @@
    "a": "astralis",
    "b": "mongolz",
    "status": "upcoming",
-   "kickoff": "2026-11-30T08:30:00Z",
+   "kickoff": "2026-11-30T09:15:00Z",
    "day": "2026-11-30",
    "best_of": 3,
    "score_a": null,
@@ -954,16 +954,96 @@
    "b": "nemiga",
    "day": "2026-11-30",
    "kickoff": "2026-11-30T06:02:57Z",
-   "status": "live",
-   "score_a": 0,
+   "status": "finished",
+   "score_a": 2,
    "score_b": 1,
-   "winner": null,
+   "winner": "1win",
    "source_url": "https://www.hltv.org/events/9304/pgl-major-singapore-2026-stage-2",
    "frozen_p": 0.3894,
    "frozen_at": "2026-11-29T23:35:20Z"
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "liquid-vs-mibr",
+   "at": "2026-11-30T08:57:08Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 1,
+    "kickoff": "2026-11-30T06:03:47Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "mibr",
+    "score_a": 0,
+    "score_b": 2,
+    "kickoff": "2026-11-30T06:03:47Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "flyquest-vs-eternal-fire",
+   "at": "2026-11-30T08:57:08Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-11-30T08:30:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 0,
+    "kickoff": "2026-11-30T08:16:34Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "astralis-vs-mongolz",
+   "at": "2026-11-30T08:57:08Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-11-30T08:30:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-11-30T09:15:00Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "1win-vs-nemiga",
+   "at": "2026-11-30T08:57:08Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 1,
+    "kickoff": "2026-11-30T06:02:57Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "1win",
+    "score_a": 2,
+    "score_b": 1,
+    "kickoff": "2026-11-30T06:02:57Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "liquid-vs-mibr",
    "at": "2026-11-30T07:11:52Z",
@@ -1166,6 +1246,62 @@
      "title": 0.0024,
      "final": 0.02275,
      "semi": 0.11335
+    }
+   ],
+   "model": "V23"
+  },
+  {
+   "updated": "2026-11-30T08:57:08Z",
+   "stage": 2,
+   "n": 20000,
+   "rows": [
+    {
+     "slug": "mouz",
+     "title": 0.39085,
+     "final": 0.56735,
+     "semi": 0.8123
+    },
+    {
+     "slug": "vitality",
+     "title": 0.2325,
+     "final": 0.43585,
+     "semi": 0.737
+    },
+    {
+     "slug": "furia",
+     "title": 0.2001,
+     "final": 0.3967,
+     "semi": 0.7015
+    },
+    {
+     "slug": "aurora",
+     "title": 0.08495,
+     "final": 0.2326,
+     "semi": 0.53295
+    },
+    {
+     "slug": "spirit",
+     "title": 0.0601,
+     "final": 0.19005,
+     "semi": 0.4807
+    },
+    {
+     "slug": "betboom",
+     "title": 0.0175,
+     "final": 0.0839,
+     "semi": 0.28285
+    },
+    {
+     "slug": "falcons",
+     "title": 0.0106,
+     "final": 0.05805,
+     "semi": 0.2186
+    },
+    {
+     "slug": "fut",
+     "title": 0.003,
+     "final": 0.02295,
+     "semi": 0.1084
     }
    ],
    "model": "V23"
