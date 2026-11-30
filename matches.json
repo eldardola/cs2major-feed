@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T10:09:04Z",
- "checked_at": "2026-11-30T10:09:04Z",
+ "updated": "2026-11-30T10:44:01Z",
+ "checked_at": "2026-11-30T10:44:01Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -844,7 +844,7 @@
    "day": "2026-11-30",
    "best_of": 3,
    "score_a": 1,
-   "score_b": 0,
+   "score_b": 1,
    "winner": null,
    "stage": 2,
    "round": 4,
@@ -859,7 +859,7 @@
    "kickoff": "2026-11-30T09:16:41Z",
    "day": "2026-11-30",
    "best_of": 3,
-   "score_a": 0,
+   "score_a": 1,
    "score_b": 0,
    "winner": null,
    "stage": 2,
@@ -872,7 +872,7 @@
    "a": "nip",
    "b": "navi",
    "status": "upcoming",
-   "kickoff": "2026-11-30T11:00:00Z",
+   "kickoff": "2026-11-30T11:40:00Z",
    "day": "2026-11-30",
    "best_of": 3,
    "score_a": null,
@@ -888,7 +888,7 @@
    "a": "100-thieves",
    "b": "parivision",
    "status": "upcoming",
-   "kickoff": "2026-11-30T11:00:00Z",
+   "kickoff": "2026-11-30T11:30:00Z",
    "day": "2026-11-30",
    "best_of": 3,
    "score_a": null,
@@ -964,6 +964,86 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "flyquest-vs-eternal-fire",
+   "at": "2026-11-30T10:44:01Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 0,
+    "kickoff": "2026-11-30T08:16:34Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 1,
+    "kickoff": "2026-11-30T08:16:34Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "astralis-vs-mongolz",
+   "at": "2026-11-30T10:44:01Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 0,
+    "kickoff": "2026-11-30T09:16:41Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 0,
+    "kickoff": "2026-11-30T09:16:41Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "nip-vs-navi",
+   "at": "2026-11-30T10:44:01Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-11-30T11:00:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-11-30T11:40:00Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "100-thieves-vs-parivision",
+   "at": "2026-11-30T10:44:01Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-11-30T11:00:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-11-30T11:30:00Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "flyquest-vs-eternal-fire",
    "at": "2026-11-30T10:09:04Z",
@@ -1348,6 +1428,62 @@
   },
   {
    "updated": "2026-11-30T10:09:04Z",
+   "stage": 2,
+   "n": 20000,
+   "rows": [
+    {
+     "slug": "mouz",
+     "title": 0.39085,
+     "final": 0.56735,
+     "semi": 0.8123
+    },
+    {
+     "slug": "vitality",
+     "title": 0.2325,
+     "final": 0.43585,
+     "semi": 0.737
+    },
+    {
+     "slug": "furia",
+     "title": 0.2001,
+     "final": 0.3967,
+     "semi": 0.7015
+    },
+    {
+     "slug": "aurora",
+     "title": 0.08495,
+     "final": 0.2326,
+     "semi": 0.53295
+    },
+    {
+     "slug": "spirit",
+     "title": 0.0601,
+     "final": 0.19005,
+     "semi": 0.4807
+    },
+    {
+     "slug": "betboom",
+     "title": 0.0175,
+     "final": 0.0839,
+     "semi": 0.28285
+    },
+    {
+     "slug": "falcons",
+     "title": 0.0106,
+     "final": 0.05805,
+     "semi": 0.2186
+    },
+    {
+     "slug": "fut",
+     "title": 0.003,
+     "final": 0.02295,
+     "semi": 0.1084
+    }
+   ],
+   "model": "V23"
+  },
+  {
+   "updated": "2026-11-30T10:44:01Z",
    "stage": 2,
    "n": 20000,
    "rows": [
