@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T14:52:28Z",
- "checked_at": "2026-11-30T14:52:28Z",
+ "updated": "2026-11-30T15:49:57Z",
+ "checked_at": "2026-11-30T15:49:57Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -871,13 +871,13 @@
   {
    "a": "nip",
    "b": "navi",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-11-30T12:34:28Z",
    "day": "2026-11-30",
    "best_of": 3,
-   "score_a": 1,
+   "score_a": 2,
    "score_b": 1,
-   "winner": null,
+   "winner": "nip",
    "stage": 2,
    "round": 4,
    "id": "nip-vs-navi",
@@ -961,9 +961,116 @@
    "source_url": "https://www.hltv.org/events/9304/pgl-major-singapore-2026-stage-2",
    "frozen_p": 0.3894,
    "frozen_at": "2026-11-29T23:35:20Z"
+  },
+  {
+   "a": "nemiga",
+   "b": "mibr",
+   "status": "upcoming",
+   "kickoff": "2026-12-01T06:00:00Z",
+   "day": "2026-12-01",
+   "best_of": 3,
+   "score_a": null,
+   "score_b": null,
+   "winner": null,
+   "stage": 2,
+   "round": 5,
+   "id": "nemiga-vs-mibr",
+   "frozen_p": 0.7119,
+   "frozen_at": "2026-11-30T15:49:57Z"
+  },
+  {
+   "a": "100-thieves",
+   "b": "flyquest",
+   "status": "upcoming",
+   "kickoff": "2026-12-01T08:30:00Z",
+   "day": "2026-12-01",
+   "best_of": 3,
+   "score_a": null,
+   "score_b": null,
+   "winner": null,
+   "stage": 2,
+   "round": 5,
+   "id": "100-thieves-vs-flyquest",
+   "frozen_p": 0.8463,
+   "frozen_at": "2026-11-30T15:49:57Z"
+  },
+  {
+   "a": "mongolz",
+   "b": "navi",
+   "status": "upcoming",
+   "kickoff": "2026-12-01T11:00:00Z",
+   "day": "2026-12-01",
+   "best_of": 3,
+   "score_a": null,
+   "score_b": null,
+   "winner": null,
+   "stage": 2,
+   "round": 5,
+   "id": "mongolz-vs-navi",
+   "frozen_p": 0.425,
+   "frozen_at": "2026-11-30T15:49:57Z"
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "nip-vs-navi",
+   "at": "2026-11-30T15:49:57Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 1,
+    "kickoff": "2026-11-30T12:34:28Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "nip",
+    "score_a": 2,
+    "score_b": 1,
+    "kickoff": "2026-11-30T12:34:28Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "nemiga-vs-mibr",
+   "at": "2026-11-30T15:49:57Z",
+   "before": null,
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-01T06:00:00Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "100-thieves-vs-flyquest",
+   "at": "2026-11-30T15:49:57Z",
+   "before": null,
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-01T08:30:00Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "mongolz-vs-navi",
+   "at": "2026-11-30T15:49:57Z",
+   "before": null,
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-01T11:00:00Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "nip-vs-navi",
    "at": "2026-11-30T14:52:28Z",
@@ -2014,6 +2121,62 @@
      "title": 0.0026,
      "final": 0.0248,
      "semi": 0.1144
+    }
+   ],
+   "model": "V23"
+  },
+  {
+   "updated": "2026-11-30T15:49:57Z",
+   "stage": 2,
+   "n": 20000,
+   "rows": [
+    {
+     "slug": "mouz",
+     "title": 0.38835,
+     "final": 0.5653,
+     "semi": 0.80935
+    },
+    {
+     "slug": "vitality",
+     "title": 0.2359,
+     "final": 0.44355,
+     "semi": 0.73695
+    },
+    {
+     "slug": "furia",
+     "title": 0.2028,
+     "final": 0.3924,
+     "semi": 0.6981
+    },
+    {
+     "slug": "aurora",
+     "title": 0.0864,
+     "final": 0.2307,
+     "semi": 0.53425
+    },
+    {
+     "slug": "spirit",
+     "title": 0.0572,
+     "final": 0.18915,
+     "semi": 0.4761
+    },
+    {
+     "slug": "betboom",
+     "title": 0.017,
+     "final": 0.083,
+     "semi": 0.28645
+    },
+    {
+     "slug": "falcons",
+     "title": 0.00845,
+     "final": 0.0587,
+     "semi": 0.22885
+    },
+    {
+     "slug": "fut",
+     "title": 0.0032,
+     "final": 0.0242,
+     "semi": 0.11155
     }
    ],
    "model": "V23"
