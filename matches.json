@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T08:32:13Z",
- "checked_at": "2026-12-01T09:04:05Z",
+ "updated": "2026-12-01T09:24:05Z",
+ "checked_at": "2026-12-01T09:24:05Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -985,7 +985,7 @@
    "kickoff": "2026-12-01T08:26:10Z",
    "day": "2026-12-01",
    "best_of": 3,
-   "score_a": 0,
+   "score_a": 1,
    "score_b": 0,
    "winner": null,
    "stage": 2,
@@ -1012,6 +1012,26 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "100-thieves-vs-flyquest",
+   "at": "2026-12-01T09:24:05Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 0,
+    "kickoff": "2026-12-01T08:26:10Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 0,
+    "kickoff": "2026-12-01T08:26:10Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "100-thieves-vs-flyquest",
    "at": "2026-12-01T08:32:13Z",
@@ -1568,26 +1588,6 @@
     "score_a": 0,
     "score_b": 1,
     "kickoff": "2026-11-30T06:03:47Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "1win-vs-nemiga",
-   "at": "2026-11-30T07:11:52Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-11-30T06:00:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 1,
-    "kickoff": "2026-11-30T06:02:57Z",
     "best_of": 3
    }
   }
@@ -2376,7 +2376,63 @@
     }
    ],
    "model": "V23"
+  },
+  {
+   "updated": "2026-12-01T09:24:05Z",
+   "stage": 2,
+   "n": 20000,
+   "rows": [
+    {
+     "slug": "mouz",
+     "title": 0.3922,
+     "final": 0.56285,
+     "semi": 0.8085
+    },
+    {
+     "slug": "vitality",
+     "title": 0.231,
+     "final": 0.4406,
+     "semi": 0.73225
+    },
+    {
+     "slug": "furia",
+     "title": 0.199,
+     "final": 0.3921,
+     "semi": 0.6963
+    },
+    {
+     "slug": "aurora",
+     "title": 0.08795,
+     "final": 0.23495,
+     "semi": 0.5374
+    },
+    {
+     "slug": "spirit",
+     "title": 0.0616,
+     "final": 0.1921,
+     "semi": 0.47815
+    },
+    {
+     "slug": "betboom",
+     "title": 0.01615,
+     "final": 0.0816,
+     "semi": 0.28405
+    },
+    {
+     "slug": "falcons",
+     "title": 0.00935,
+     "final": 0.0587,
+     "semi": 0.22385
+    },
+    {
+     "slug": "fut",
+     "title": 0.00195,
+     "final": 0.0225,
+     "semi": 0.1121
+    }
+   ],
+   "model": "V23"
   }
  ],
- "published_at": "2026-12-01T09:04:06Z"
+ "published_at": "2026-12-01T09:25:14Z"
 }
