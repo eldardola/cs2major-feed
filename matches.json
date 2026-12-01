@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T13:54:03Z",
- "checked_at": "2026-12-01T14:54:03Z",
+ "updated": "2026-12-01T15:04:09Z",
+ "checked_at": "2026-12-01T15:04:09Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -997,13 +997,13 @@
   {
    "a": "mongolz",
    "b": "navi",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-12-01T11:27:57Z",
    "day": "2026-12-01",
    "best_of": 3,
    "score_a": 1,
-   "score_b": 1,
-   "winner": null,
+   "score_b": 2,
+   "winner": "navi",
    "stage": 2,
    "round": 5,
    "id": "mongolz-vs-navi",
@@ -1092,6 +1092,26 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "mongolz-vs-navi",
+   "at": "2026-12-01T15:04:09Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 1,
+    "kickoff": "2026-12-01T11:27:57Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "navi",
+    "score_a": 1,
+    "score_b": 2,
+    "kickoff": "2026-12-01T11:27:57Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "mongolz-vs-navi",
    "at": "2026-12-01T13:54:03Z",
@@ -1613,26 +1633,6 @@
     "score_a": null,
     "score_b": null,
     "kickoff": "2026-11-30T12:30:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "100-thieves-vs-parivision",
-   "at": "2026-11-30T12:22:28Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-11-30T11:30:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 0,
-    "kickoff": "2026-11-30T11:54:06Z",
     "best_of": 3
    }
   }
@@ -2981,7 +2981,63 @@
     }
    ],
    "model": "V23"
+  },
+  {
+   "updated": "2026-12-01T15:04:09Z",
+   "stage": 3,
+   "n": 20000,
+   "rows": [
+    {
+     "slug": "mouz",
+     "title": 0.3846,
+     "final": 0.5598,
+     "semi": 0.80725
+    },
+    {
+     "slug": "vitality",
+     "title": 0.24,
+     "final": 0.4417,
+     "semi": 0.7342
+    },
+    {
+     "slug": "furia",
+     "title": 0.20155,
+     "final": 0.39605,
+     "semi": 0.70465
+    },
+    {
+     "slug": "aurora",
+     "title": 0.08265,
+     "final": 0.2301,
+     "semi": 0.5344
+    },
+    {
+     "slug": "spirit",
+     "title": 0.06045,
+     "final": 0.1909,
+     "semi": 0.47215
+    },
+    {
+     "slug": "betboom",
+     "title": 0.01655,
+     "final": 0.08565,
+     "semi": 0.2847
+    },
+    {
+     "slug": "falcons",
+     "title": 0.0105,
+     "final": 0.05925,
+     "semi": 0.22915
+    },
+    {
+     "slug": "fut",
+     "title": 0.0026,
+     "final": 0.02205,
+     "semi": 0.1096
+    }
+   ],
+   "model": "V23"
   }
  ],
- "published_at": "2026-12-01T14:54:03Z"
+ "published_at": "2026-12-01T15:05:30Z"
 }
