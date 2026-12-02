@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T08:33:59Z",
- "checked_at": "2026-12-02T08:33:59Z",
+ "updated": "2026-12-02T09:08:15Z",
+ "checked_at": "2026-12-02T09:08:15Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -1013,13 +1013,13 @@
   {
    "a": "mouz",
    "b": "fut",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-12-02T07:16:48Z",
    "day": "2026-12-02",
    "best_of": 3,
    "score_a": 0,
-   "score_b": 1,
-   "winner": null,
+   "score_b": 2,
+   "winner": "fut",
    "stage": 3,
    "round": 1,
    "id": "mouz-vs-fut",
@@ -1045,13 +1045,13 @@
   {
    "a": "spirit",
    "b": "astralis",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-12-02T07:18:43Z",
    "day": "2026-12-02",
    "best_of": 3,
-   "score_a": 1,
+   "score_a": 2,
    "score_b": 0,
-   "winner": null,
+   "winner": "spirit",
    "stage": 3,
    "round": 1,
    "id": "spirit-vs-astralis",
@@ -1094,7 +1094,7 @@
    "a": "legacy",
    "b": "navi",
    "status": "upcoming",
-   "kickoff": "2026-12-02T09:00:00Z",
+   "kickoff": "2026-12-02T09:30:00Z",
    "day": "2026-12-02",
    "best_of": 3,
    "score_a": null,
@@ -1140,6 +1140,66 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "mouz-vs-fut",
+   "at": "2026-12-02T09:08:15Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 1,
+    "kickoff": "2026-12-02T07:16:48Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "fut",
+    "score_a": 0,
+    "score_b": 2,
+    "kickoff": "2026-12-02T07:16:48Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "spirit-vs-astralis",
+   "at": "2026-12-02T09:08:15Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 0,
+    "kickoff": "2026-12-02T07:18:43Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "spirit",
+    "score_a": 2,
+    "score_b": 0,
+    "kickoff": "2026-12-02T07:18:43Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "legacy-vs-navi",
+   "at": "2026-12-02T09:08:15Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-02T09:00:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-02T09:30:00Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "mouz-vs-fut",
    "at": "2026-12-02T08:33:59Z",
@@ -1649,59 +1709,6 @@
     "score_a": 0,
     "score_b": 0,
     "kickoff": "2026-12-01T11:27:57Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "mongolz-vs-navi",
-   "at": "2026-12-01T11:14:07Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-01T11:40:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-01T11:25:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "falcons-vs-100-thieves",
-   "at": "2026-12-01T11:14:07Z",
-   "before": null,
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-02T11:30:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "100-thieves-vs-flyquest",
-   "at": "2026-12-01T11:04:01Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 1,
-    "kickoff": "2026-12-01T08:26:10Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "finished",
-    "winner": "100-thieves",
-    "score_a": 2,
-    "score_b": 1,
-    "kickoff": "2026-12-01T08:26:10Z",
     "best_of": 3
    }
   }
@@ -3218,7 +3225,63 @@
     }
    ],
    "model": "V23"
+  },
+  {
+   "updated": "2026-12-02T09:08:15Z",
+   "stage": 3,
+   "n": 20000,
+   "rows": [
+    {
+     "slug": "mouz",
+     "title": 0.34585,
+     "final": 0.5012,
+     "semi": 0.72305
+    },
+    {
+     "slug": "vitality",
+     "title": 0.2508,
+     "final": 0.44405,
+     "semi": 0.72245
+    },
+    {
+     "slug": "furia",
+     "title": 0.208,
+     "final": 0.4045,
+     "semi": 0.68955
+    },
+    {
+     "slug": "aurora",
+     "title": 0.09285,
+     "final": 0.25305,
+     "semi": 0.54895
+    },
+    {
+     "slug": "spirit",
+     "title": 0.07155,
+     "final": 0.20755,
+     "semi": 0.48955
+    },
+    {
+     "slug": "betboom",
+     "title": 0.01325,
+     "final": 0.061,
+     "semi": 0.2019
+    },
+    {
+     "slug": "falcons",
+     "title": 0.0119,
+     "final": 0.06625,
+     "semi": 0.256
+    },
+    {
+     "slug": "fut",
+     "title": 0.0046,
+     "final": 0.0414,
+     "semi": 0.1958
+    }
+   ],
+   "model": "V23"
   }
  ],
- "published_at": "2026-12-02T08:34:00Z"
+ "published_at": "2026-12-02T09:09:36Z"
 }
