@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:53:11Z",
- "checked_at": "2026-12-02T11:53:11Z",
+ "updated": "2026-12-02T12:54:02Z",
+ "checked_at": "2026-12-02T12:54:02Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -1029,13 +1029,13 @@
   {
    "a": "vitality",
    "b": "g2",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-12-02T09:32:59Z",
    "day": "2026-12-02",
    "best_of": 3,
    "score_a": 1,
-   "score_b": 1,
-   "winner": null,
+   "score_b": 2,
+   "winner": "g2",
    "stage": 3,
    "round": 1,
    "id": "vitality-vs-g2",
@@ -1126,7 +1126,7 @@
    "a": "furia",
    "b": "nip",
    "status": "upcoming",
-   "kickoff": "2026-12-02T12:30:00Z",
+   "kickoff": "2026-12-02T13:00:00Z",
    "day": "2026-12-02",
    "best_of": 3,
    "score_a": null,
@@ -1140,6 +1140,46 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "vitality-vs-g2",
+   "at": "2026-12-02T12:54:02Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 1,
+    "kickoff": "2026-12-02T09:32:59Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "g2",
+    "score_a": 1,
+    "score_b": 2,
+    "kickoff": "2026-12-02T09:32:59Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "furia-vs-nip",
+   "at": "2026-12-02T12:54:02Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-02T12:30:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-02T13:00:00Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "vitality-vs-g2",
    "at": "2026-12-02T11:53:11Z",
@@ -1697,32 +1737,6 @@
     "score_a": null,
     "score_b": null,
     "kickoff": "2026-12-02T04:00:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "legacy-vs-navi",
-   "at": "2026-12-01T15:44:02Z",
-   "before": null,
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-02T09:00:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "aurora-vs-1win",
-   "at": "2026-12-01T15:44:02Z",
-   "before": null,
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-02T11:30:00Z",
     "best_of": 3
    }
   }
@@ -3353,5 +3367,5 @@
    "model": "V23"
   }
  ],
- "published_at": "2026-12-02T11:55:25Z"
+ "published_at": "2026-12-02T12:54:04Z"
 }
