@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T06:34:07Z",
- "checked_at": "2026-12-02T06:34:07Z",
+ "updated": "2026-12-02T07:34:01Z",
+ "checked_at": "2026-12-02T07:34:01Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -1013,12 +1013,12 @@
   {
    "a": "mouz",
    "b": "fut",
-   "status": "upcoming",
-   "kickoff": "2026-12-02T07:00:00Z",
+   "status": "live",
+   "kickoff": "2026-12-02T07:16:48Z",
    "day": "2026-12-02",
    "best_of": 3,
-   "score_a": null,
-   "score_b": null,
+   "score_a": 0,
+   "score_b": 0,
    "winner": null,
    "stage": 3,
    "round": 1,
@@ -1030,7 +1030,7 @@
    "a": "vitality",
    "b": "g2",
    "status": "upcoming",
-   "kickoff": "2026-12-02T09:00:00Z",
+   "kickoff": "2026-12-02T09:30:00Z",
    "day": "2026-12-02",
    "best_of": 3,
    "score_a": null,
@@ -1045,12 +1045,12 @@
   {
    "a": "spirit",
    "b": "astralis",
-   "status": "upcoming",
-   "kickoff": "2026-12-02T07:00:00Z",
+   "status": "live",
+   "kickoff": "2026-12-02T07:18:43Z",
    "day": "2026-12-02",
    "best_of": 3,
-   "score_a": null,
-   "score_b": null,
+   "score_a": 0,
+   "score_b": 0,
    "winner": null,
    "stage": 3,
    "round": 1,
@@ -1061,13 +1061,13 @@
   {
    "a": "falcons",
    "b": "100-thieves",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-12-02T04:08:05Z",
    "day": "2026-12-02",
    "best_of": 3,
-   "score_a": 1,
+   "score_a": 2,
    "score_b": 1,
-   "winner": null,
+   "winner": "falcons",
    "stage": 3,
    "round": 1,
    "id": "falcons-vs-100-thieves",
@@ -1077,13 +1077,13 @@
   {
    "a": "betboom",
    "b": "nemiga",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-12-02T04:05:23Z",
    "day": "2026-12-02",
    "best_of": 3,
    "score_a": 1,
-   "score_b": 1,
-   "winner": null,
+   "score_b": 2,
+   "winner": "nemiga",
    "stage": 3,
    "round": 1,
    "id": "betboom-vs-nemiga",
@@ -1126,7 +1126,7 @@
    "a": "furia",
    "b": "nip",
    "status": "upcoming",
-   "kickoff": "2026-12-02T11:30:00Z",
+   "kickoff": "2026-12-02T12:00:00Z",
    "day": "2026-12-02",
    "best_of": 3,
    "score_a": null,
@@ -1140,6 +1140,126 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "mouz-vs-fut",
+   "at": "2026-12-02T07:34:01Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-02T07:00:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 0,
+    "kickoff": "2026-12-02T07:16:48Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "vitality-vs-g2",
+   "at": "2026-12-02T07:34:01Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-02T09:00:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-02T09:30:00Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "spirit-vs-astralis",
+   "at": "2026-12-02T07:34:01Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-02T07:00:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 0,
+    "kickoff": "2026-12-02T07:18:43Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "falcons-vs-100-thieves",
+   "at": "2026-12-02T07:34:01Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 1,
+    "kickoff": "2026-12-02T04:08:05Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "falcons",
+    "score_a": 2,
+    "score_b": 1,
+    "kickoff": "2026-12-02T04:08:05Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "betboom-vs-nemiga",
+   "at": "2026-12-02T07:34:01Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 1,
+    "kickoff": "2026-12-02T04:05:23Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "nemiga",
+    "score_a": 1,
+    "score_b": 2,
+    "kickoff": "2026-12-02T04:05:23Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "furia-vs-nip",
+   "at": "2026-12-02T07:34:01Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-02T11:30:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-02T12:00:00Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "mouz-vs-fut",
    "at": "2026-12-02T06:34:07Z",
@@ -1582,105 +1702,6 @@
     "score_a": 1,
     "score_b": 1,
     "kickoff": "2026-12-01T08:26:10Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "spirit-vs-astralis",
-   "at": "2026-12-01T10:04:12Z",
-   "before": null,
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-02T09:00:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "mouz-vs-fut",
-   "at": "2026-12-01T09:54:04Z",
-   "before": null,
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-02T04:00:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "vitality-vs-g2",
-   "at": "2026-12-01T09:54:04Z",
-   "before": null,
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-02T04:00:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "100-thieves-vs-flyquest",
-   "at": "2026-12-01T09:24:05Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 0,
-    "kickoff": "2026-12-01T08:26:10Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 0,
-    "kickoff": "2026-12-01T08:26:10Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "100-thieves-vs-flyquest",
-   "at": "2026-12-01T08:32:13Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-01T08:25:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 0,
-    "kickoff": "2026-12-01T08:26:10Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "nemiga-vs-mibr",
-   "at": "2026-12-01T08:24:08Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 0,
-    "kickoff": "2026-12-01T06:04:22Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "finished",
-    "winner": "nemiga",
-    "score_a": 2,
-    "score_b": 0,
-    "kickoff": "2026-12-01T06:04:22Z",
     "best_of": 3
    }
   }
@@ -3199,5 +3220,5 @@
    "model": "V23"
   }
  ],
- "published_at": "2026-12-02T06:34:09Z"
+ "published_at": "2026-12-02T07:34:03Z"
 }
