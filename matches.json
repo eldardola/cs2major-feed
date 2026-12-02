@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T09:08:15Z",
- "checked_at": "2026-12-02T09:08:15Z",
+ "updated": "2026-12-02T11:14:05Z",
+ "checked_at": "2026-12-02T11:14:05Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -1029,12 +1029,12 @@
   {
    "a": "vitality",
    "b": "g2",
-   "status": "upcoming",
-   "kickoff": "2026-12-02T09:30:00Z",
+   "status": "live",
+   "kickoff": "2026-12-02T09:32:59Z",
    "day": "2026-12-02",
    "best_of": 3,
-   "score_a": null,
-   "score_b": null,
+   "score_a": 1,
+   "score_b": 0,
    "winner": null,
    "stage": 3,
    "round": 1,
@@ -1093,12 +1093,12 @@
   {
    "a": "legacy",
    "b": "navi",
-   "status": "upcoming",
-   "kickoff": "2026-12-02T09:30:00Z",
+   "status": "live",
+   "kickoff": "2026-12-02T09:28:30Z",
    "day": "2026-12-02",
    "best_of": 3,
-   "score_a": null,
-   "score_b": null,
+   "score_a": 0,
+   "score_b": 1,
    "winner": null,
    "stage": 3,
    "round": 1,
@@ -1140,6 +1140,46 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "vitality-vs-g2",
+   "at": "2026-12-02T11:14:05Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-02T09:30:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 0,
+    "kickoff": "2026-12-02T09:32:59Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "legacy-vs-navi",
+   "at": "2026-12-02T11:14:05Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-02T09:30:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 1,
+    "kickoff": "2026-12-02T09:28:30Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "mouz-vs-fut",
    "at": "2026-12-02T09:08:15Z",
@@ -1674,39 +1714,6 @@
     "status": "live",
     "winner": null,
     "score_a": 1,
-    "score_b": 0,
-    "kickoff": "2026-12-01T11:27:57Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "betboom-vs-nemiga",
-   "at": "2026-12-01T12:14:03Z",
-   "before": null,
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-02T09:00:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "mongolz-vs-navi",
-   "at": "2026-12-01T11:34:01Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-01T11:25:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
     "score_b": 0,
     "kickoff": "2026-12-01T11:27:57Z",
     "best_of": 3
@@ -3283,5 +3290,5 @@
    "model": "V23"
   }
  ],
- "published_at": "2026-12-02T09:09:36Z"
+ "published_at": "2026-12-02T11:14:08Z"
 }
