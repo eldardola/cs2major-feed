@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-02T15:53:58Z",
- "checked_at": "2026-12-02T15:53:58Z",
+ "checked_at": "2026-12-02T17:32:47Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -3493,7 +3493,63 @@
     }
    ],
    "model": "V23"
+  },
+  {
+   "updated": "2026-12-02T15:53:58Z",
+   "stage": 3,
+   "n": 20000,
+   "rows": [
+    {
+     "slug": "mouz",
+     "title": 0.3646,
+     "final": 0.52095,
+     "semi": 0.7262
+    },
+    {
+     "slug": "furia",
+     "title": 0.22215,
+     "final": 0.3991,
+     "semi": 0.68775
+    },
+    {
+     "slug": "vitality",
+     "title": 0.21755,
+     "final": 0.38935,
+     "semi": 0.6091
+    },
+    {
+     "slug": "aurora",
+     "title": 0.08245,
+     "final": 0.2093,
+     "semi": 0.42595
+    },
+    {
+     "slug": "spirit",
+     "title": 0.07465,
+     "final": 0.2262,
+     "semi": 0.515
+    },
+    {
+     "slug": "falcons",
+     "title": 0.0159,
+     "final": 0.0977,
+     "semi": 0.32645
+    },
+    {
+     "slug": "betboom",
+     "title": 0.0154,
+     "final": 0.0801,
+     "semi": 0.2479
+    },
+    {
+     "slug": "fut",
+     "title": 0.00615,
+     "final": 0.05095,
+     "semi": 0.2331
+    }
+   ],
+   "model": "V23"
   }
  ],
- "published_at": "2026-12-02T15:54:00Z"
+ "published_at": "2026-12-02T17:32:47Z"
 }
