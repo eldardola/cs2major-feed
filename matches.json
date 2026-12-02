@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T07:34:01Z",
- "checked_at": "2026-12-02T07:34:01Z",
+ "updated": "2026-12-02T08:33:59Z",
+ "checked_at": "2026-12-02T08:33:59Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -1018,7 +1018,7 @@
    "day": "2026-12-02",
    "best_of": 3,
    "score_a": 0,
-   "score_b": 0,
+   "score_b": 1,
    "winner": null,
    "stage": 3,
    "round": 1,
@@ -1049,7 +1049,7 @@
    "kickoff": "2026-12-02T07:18:43Z",
    "day": "2026-12-02",
    "best_of": 3,
-   "score_a": 0,
+   "score_a": 1,
    "score_b": 0,
    "winner": null,
    "stage": 3,
@@ -1140,6 +1140,46 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "mouz-vs-fut",
+   "at": "2026-12-02T08:33:59Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 0,
+    "kickoff": "2026-12-02T07:16:48Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 1,
+    "kickoff": "2026-12-02T07:16:48Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "spirit-vs-astralis",
+   "at": "2026-12-02T08:33:59Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 0,
+    "kickoff": "2026-12-02T07:18:43Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 0,
+    "kickoff": "2026-12-02T07:18:43Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "mouz-vs-fut",
    "at": "2026-12-02T07:34:01Z",
@@ -1660,46 +1700,6 @@
     "status": "finished",
     "winner": "100-thieves",
     "score_a": 2,
-    "score_b": 1,
-    "kickoff": "2026-12-01T08:26:10Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "mongolz-vs-navi",
-   "at": "2026-12-01T10:54:05Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-01T11:00:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-01T11:40:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "100-thieves-vs-flyquest",
-   "at": "2026-12-01T10:24:04Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 0,
-    "kickoff": "2026-12-01T08:26:10Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
     "score_b": 1,
     "kickoff": "2026-12-01T08:26:10Z",
     "best_of": 3
@@ -3220,5 +3220,5 @@
    "model": "V23"
   }
  ],
- "published_at": "2026-12-02T07:34:03Z"
+ "published_at": "2026-12-02T08:34:00Z"
 }
