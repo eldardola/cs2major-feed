@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T09:16:19Z",
- "checked_at": "2026-12-03T09:16:19Z",
+ "updated": "2026-12-03T09:37:33Z",
+ "checked_at": "2026-12-03T09:37:33Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -1226,7 +1226,7 @@
    "day": "2026-12-03",
    "best_of": 3,
    "score_a": 0,
-   "score_b": 0,
+   "score_b": 1,
    "winner": null,
    "stage": 3,
    "round": 2,
@@ -1268,6 +1268,26 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "falcons-vs-1win",
+   "at": "2026-12-03T09:37:33Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 0,
+    "kickoff": "2026-12-03T08:35:53Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 1,
+    "kickoff": "2026-12-03T08:35:53Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "vitality-vs-astralis",
    "at": "2026-12-03T09:16:19Z",
@@ -1789,26 +1809,6 @@
     "score_a": 0,
     "score_b": 1,
     "kickoff": "2026-12-02T11:44:28Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "furia-vs-nip",
-   "at": "2026-12-02T13:54:00Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-02T13:00:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 0,
-    "kickoff": "2026-12-02T12:58:56Z",
     "best_of": 3
    }
   }
@@ -3661,7 +3661,63 @@
     }
    ],
    "model": "V23"
+  },
+  {
+   "updated": "2026-12-03T09:37:33Z",
+   "stage": 3,
+   "n": 20000,
+   "rows": [
+    {
+     "slug": "mouz",
+     "title": 0.36695,
+     "final": 0.51315,
+     "semi": 0.7248
+    },
+    {
+     "slug": "furia",
+     "title": 0.21985,
+     "final": 0.4006,
+     "semi": 0.691
+    },
+    {
+     "slug": "vitality",
+     "title": 0.2142,
+     "final": 0.38485,
+     "semi": 0.59665
+    },
+    {
+     "slug": "spirit",
+     "title": 0.0796,
+     "final": 0.2405,
+     "semi": 0.5379
+    },
+    {
+     "slug": "aurora",
+     "title": 0.0794,
+     "final": 0.2116,
+     "semi": 0.43005
+    },
+    {
+     "slug": "falcons",
+     "title": 0.0166,
+     "final": 0.09505,
+     "semi": 0.32525
+    },
+    {
+     "slug": "betboom",
+     "title": 0.01645,
+     "final": 0.0789,
+     "semi": 0.24145
+    },
+    {
+     "slug": "fut",
+     "title": 0.0058,
+     "final": 0.05335,
+     "semi": 0.2614
+    }
+   ],
+   "model": "V23"
   }
  ],
- "published_at": "2026-12-03T09:18:41Z"
+ "published_at": "2026-12-03T09:40:10Z"
 }
