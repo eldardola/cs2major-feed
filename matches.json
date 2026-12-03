@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T12:43:59Z",
- "checked_at": "2026-12-03T12:43:59Z",
+ "updated": "2026-12-03T13:44:02Z",
+ "checked_at": "2026-12-03T13:44:02Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -1141,13 +1141,13 @@
   {
    "a": "vitality",
    "b": "astralis",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-12-03T10:46:55Z",
    "day": "2026-12-03",
    "best_of": 3,
-   "score_a": 1,
+   "score_a": 2,
    "score_b": 0,
-   "winner": null,
+   "winner": "vitality",
    "stage": 3,
    "round": 2,
    "id": "vitality-vs-astralis",
@@ -1241,7 +1241,7 @@
    "kickoff": "2026-12-03T11:25:24Z",
    "day": "2026-12-03",
    "best_of": 3,
-   "score_a": 0,
+   "score_a": 1,
    "score_b": 1,
    "winner": null,
    "stage": 3,
@@ -1253,12 +1253,12 @@
   {
    "a": "aurora",
    "b": "nip",
-   "status": "upcoming",
-   "kickoff": "2026-12-03T13:30:00Z",
+   "status": "live",
+   "kickoff": "2026-12-03T13:40:35Z",
    "day": "2026-12-03",
    "best_of": 3,
-   "score_a": null,
-   "score_b": null,
+   "score_a": 0,
+   "score_b": 0,
    "winner": null,
    "stage": 3,
    "round": 2,
@@ -1268,6 +1268,66 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "vitality-vs-astralis",
+   "at": "2026-12-03T13:44:02Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 0,
+    "kickoff": "2026-12-03T10:46:55Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "vitality",
+    "score_a": 2,
+    "score_b": 0,
+    "kickoff": "2026-12-03T10:46:55Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "furia-vs-navi",
+   "at": "2026-12-03T13:44:02Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 1,
+    "kickoff": "2026-12-03T11:25:24Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 1,
+    "kickoff": "2026-12-03T11:25:24Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "aurora-vs-nip",
+   "at": "2026-12-03T13:44:02Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-03T13:30:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 0,
+    "kickoff": "2026-12-03T13:40:35Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "vitality-vs-astralis",
    "at": "2026-12-03T12:43:59Z",
@@ -1805,52 +1865,6 @@
     "score_a": 2,
     "score_b": 0,
     "kickoff": "2026-12-02T12:58:56Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "vitality-vs-astralis",
-   "at": "2026-12-02T15:53:58Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-03T04:00:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-03T09:00:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "spirit-vs-nemiga",
-   "at": "2026-12-02T15:53:58Z",
-   "before": null,
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-03T04:00:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "fut-vs-g2",
-   "at": "2026-12-02T15:53:58Z",
-   "before": null,
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-03T06:30:00Z",
     "best_of": 3
    }
   }
@@ -3817,5 +3831,5 @@
    "model": "V23"
   }
  ],
- "published_at": "2026-12-03T12:44:01Z"
+ "published_at": "2026-12-03T13:44:04Z"
 }
