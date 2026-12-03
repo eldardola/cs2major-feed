@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T09:37:33Z",
- "checked_at": "2026-12-03T10:21:22Z",
+ "updated": "2026-12-03T10:44:47Z",
+ "checked_at": "2026-12-03T10:44:47Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -1142,7 +1142,7 @@
    "a": "vitality",
    "b": "astralis",
    "status": "upcoming",
-   "kickoff": "2026-12-03T10:30:00Z",
+   "kickoff": "2026-12-03T10:45:00Z",
    "day": "2026-12-03",
    "best_of": 3,
    "score_a": null,
@@ -1205,13 +1205,13 @@
   {
    "a": "betboom",
    "b": "legacy",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-12-03T07:18:46Z",
    "day": "2026-12-03",
    "best_of": 3,
    "score_a": 1,
-   "score_b": 1,
-   "winner": null,
+   "score_b": 2,
+   "winner": "legacy",
    "stage": 3,
    "round": 2,
    "id": "betboom-vs-legacy",
@@ -1268,6 +1268,46 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "vitality-vs-astralis",
+   "at": "2026-12-03T10:44:47Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-03T10:30:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-03T10:45:00Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "betboom-vs-legacy",
+   "at": "2026-12-03T10:44:47Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 1,
+    "kickoff": "2026-12-03T07:18:46Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "legacy",
+    "score_a": 1,
+    "score_b": 2,
+    "kickoff": "2026-12-03T07:18:46Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "falcons-vs-1win",
    "at": "2026-12-03T09:37:33Z",
@@ -1776,39 +1816,6 @@
     "score_a": null,
     "score_b": null,
     "kickoff": "2026-12-03T04:00:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "mouz-vs-100-thieves",
-   "at": "2026-12-02T14:54:02Z",
-   "before": null,
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-03T04:00:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "aurora-vs-1win",
-   "at": "2026-12-02T13:54:00Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 0,
-    "kickoff": "2026-12-02T11:44:28Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 1,
-    "kickoff": "2026-12-02T11:44:28Z",
     "best_of": 3
    }
   }
@@ -3717,7 +3724,63 @@
     }
    ],
    "model": "V23"
+  },
+  {
+   "updated": "2026-12-03T10:44:47Z",
+   "stage": 3,
+   "n": 20000,
+   "rows": [
+    {
+     "slug": "mouz",
+     "title": 0.36485,
+     "final": 0.51625,
+     "semi": 0.72635
+    },
+    {
+     "slug": "vitality",
+     "title": 0.22115,
+     "final": 0.40395,
+     "semi": 0.614
+    },
+    {
+     "slug": "furia",
+     "title": 0.21425,
+     "final": 0.3912,
+     "semi": 0.68715
+    },
+    {
+     "slug": "spirit",
+     "title": 0.0816,
+     "final": 0.2392,
+     "semi": 0.5404
+    },
+    {
+     "slug": "aurora",
+     "title": 0.07945,
+     "final": 0.2176,
+     "semi": 0.4298
+    },
+    {
+     "slug": "falcons",
+     "title": 0.01695,
+     "final": 0.0964,
+     "semi": 0.32725
+    },
+    {
+     "slug": "betboom",
+     "title": 0.01355,
+     "final": 0.05745,
+     "semi": 0.20585
+    },
+    {
+     "slug": "fut",
+     "title": 0.00705,
+     "final": 0.051,
+     "semi": 0.2495
+    }
+   ],
+   "model": "V23"
   }
  ],
- "published_at": "2026-12-03T10:21:23Z"
+ "published_at": "2026-12-03T10:46:57Z"
 }
