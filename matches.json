@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T15:44:09Z",
- "checked_at": "2026-12-04T15:44:09Z",
+ "updated": "2026-12-04T16:35:39Z",
+ "checked_at": "2026-12-04T16:35:39Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -1269,13 +1269,13 @@
   {
    "a": "furia",
    "b": "1win",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-12-04T14:23:26Z",
    "day": "2026-12-04",
    "best_of": 3,
-   "score_a": 1,
+   "score_a": 2,
    "score_b": 0,
-   "winner": null,
+   "winner": "furia",
    "stage": 3,
    "round": 3,
    "id": "furia-vs-1win",
@@ -1393,9 +1393,203 @@
    "id": "aurora-vs-100-thieves",
    "frozen_p": 0.9614,
    "frozen_at": "2026-12-03T16:43:58Z"
+  },
+  {
+   "a": "nemiga",
+   "b": "legacy",
+   "status": "upcoming",
+   "kickoff": "2026-12-05T06:00:00Z",
+   "day": "2026-12-05",
+   "best_of": 3,
+   "score_a": null,
+   "score_b": null,
+   "winner": null,
+   "stage": 3,
+   "round": 4,
+   "id": "nemiga-vs-legacy",
+   "frozen_p": 0.4741,
+   "frozen_at": "2026-12-04T16:35:39Z"
+  },
+  {
+   "a": "nip",
+   "b": "vitality",
+   "status": "upcoming",
+   "kickoff": "2026-12-05T06:00:00Z",
+   "day": "2026-12-05",
+   "best_of": 3,
+   "score_a": null,
+   "score_b": null,
+   "winner": null,
+   "stage": 3,
+   "round": 4,
+   "id": "nip-vs-vitality",
+   "frozen_p": 0.0354,
+   "frozen_at": "2026-12-04T16:35:39Z"
+  },
+  {
+   "a": "1win",
+   "b": "mouz",
+   "status": "upcoming",
+   "kickoff": "2026-12-05T08:30:00Z",
+   "day": "2026-12-05",
+   "best_of": 3,
+   "score_a": null,
+   "score_b": null,
+   "winner": null,
+   "stage": 3,
+   "round": 4,
+   "id": "1win-vs-mouz",
+   "frozen_p": 0.034,
+   "frozen_at": "2026-12-04T16:35:39Z"
+  },
+  {
+   "a": "navi",
+   "b": "betboom",
+   "status": "upcoming",
+   "kickoff": "2026-12-05T08:30:00Z",
+   "day": "2026-12-05",
+   "best_of": 3,
+   "score_a": null,
+   "score_b": null,
+   "winner": null,
+   "stage": 3,
+   "round": 4,
+   "id": "navi-vs-betboom",
+   "frozen_p": 0.1489,
+   "frozen_at": "2026-12-04T16:35:39Z"
+  },
+  {
+   "a": "aurora",
+   "b": "falcons",
+   "status": "upcoming",
+   "kickoff": "2026-12-05T11:00:00Z",
+   "day": "2026-12-05",
+   "best_of": 3,
+   "score_a": null,
+   "score_b": null,
+   "winner": null,
+   "stage": 3,
+   "round": 4,
+   "id": "aurora-vs-falcons",
+   "frozen_p": 0.6972,
+   "frozen_at": "2026-12-04T16:35:39Z"
+  },
+  {
+   "a": "g2",
+   "b": "spirit",
+   "status": "upcoming",
+   "kickoff": "2026-12-05T11:00:00Z",
+   "day": "2026-12-05",
+   "best_of": 3,
+   "score_a": null,
+   "score_b": null,
+   "winner": null,
+   "stage": 3,
+   "round": 4,
+   "id": "g2-vs-spirit",
+   "frozen_p": 0.1178,
+   "frozen_at": "2026-12-04T16:35:39Z"
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "furia-vs-1win",
+   "at": "2026-12-04T16:35:39Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 0,
+    "kickoff": "2026-12-04T14:23:26Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "furia",
+    "score_a": 2,
+    "score_b": 0,
+    "kickoff": "2026-12-04T14:23:26Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "nemiga-vs-legacy",
+   "at": "2026-12-04T16:35:39Z",
+   "before": null,
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-05T06:00:00Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "nip-vs-vitality",
+   "at": "2026-12-04T16:35:39Z",
+   "before": null,
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-05T06:00:00Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "1win-vs-mouz",
+   "at": "2026-12-04T16:35:39Z",
+   "before": null,
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-05T08:30:00Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "navi-vs-betboom",
+   "at": "2026-12-04T16:35:39Z",
+   "before": null,
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-05T08:30:00Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "aurora-vs-falcons",
+   "at": "2026-12-04T16:35:39Z",
+   "before": null,
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-05T11:00:00Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "g2-vs-spirit",
+   "at": "2026-12-04T16:35:39Z",
+   "before": null,
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-05T11:00:00Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "furia-vs-1win",
    "at": "2026-12-04T15:44:09Z",
@@ -1853,146 +2047,6 @@
     "score_a": null,
     "score_b": null,
     "kickoff": "2026-12-04T12:30:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "navi-vs-vitality",
-   "at": "2026-12-04T08:43:59Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 0,
-    "kickoff": "2026-12-04T07:10:26Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 1,
-    "kickoff": "2026-12-04T07:10:26Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "falcons-vs-nip",
-   "at": "2026-12-04T08:43:59Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-04T07:45:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 1,
-    "kickoff": "2026-12-04T07:53:10Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "navi-vs-vitality",
-   "at": "2026-12-04T07:43:58Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-04T07:00:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 0,
-    "kickoff": "2026-12-04T07:10:26Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "g2-vs-legacy",
-   "at": "2026-12-04T07:43:58Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 1,
-    "kickoff": "2026-12-04T04:02:22Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "finished",
-    "winner": "g2",
-    "score_a": 2,
-    "score_b": 1,
-    "kickoff": "2026-12-04T04:02:22Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "mouz-vs-nemiga",
-   "at": "2026-12-04T07:43:58Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 1,
-    "kickoff": "2026-12-04T04:02:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "finished",
-    "winner": "mouz",
-    "score_a": 2,
-    "score_b": 1,
-    "kickoff": "2026-12-04T04:02:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "falcons-vs-nip",
-   "at": "2026-12-04T07:43:58Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-04T07:30:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-04T07:45:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "navi-vs-vitality",
-   "at": "2026-12-04T06:37:14Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-04T06:30:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-04T07:00:00Z",
     "best_of": 3
    }
   }
@@ -4349,7 +4403,63 @@
     }
    ],
    "model": "V23"
+  },
+  {
+   "updated": "2026-12-04T16:35:39Z",
+   "stage": 3,
+   "n": 20000,
+   "rows": [
+    {
+     "slug": "mouz",
+     "title": 0.41505,
+     "final": 0.5916,
+     "semi": 0.87995
+    },
+    {
+     "slug": "vitality",
+     "title": 0.23585,
+     "final": 0.49215,
+     "semi": 0.63425
+    },
+    {
+     "slug": "furia",
+     "title": 0.219,
+     "final": 0.3835,
+     "semi": 0.7643
+    },
+    {
+     "slug": "spirit",
+     "title": 0.05915,
+     "final": 0.2126,
+     "semi": 0.3681
+    },
+    {
+     "slug": "aurora",
+     "title": 0.04095,
+     "final": 0.10395,
+     "semi": 0.2897
+    },
+    {
+     "slug": "betboom",
+     "title": 0.0217,
+     "final": 0.123,
+     "semi": 0.43605
+    },
+    {
+     "slug": "fut",
+     "title": 0.0056,
+     "final": 0.06215,
+     "semi": 0.36405
+    },
+    {
+     "slug": "falcons",
+     "title": 0.0019,
+     "final": 0.0153,
+     "semi": 0.0665
+    }
+   ],
+   "model": "V23"
   }
  ],
- "published_at": "2026-12-04T15:44:11Z"
+ "published_at": "2026-12-04T16:37:38Z"
 }
