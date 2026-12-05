@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T13:23:57Z",
- "checked_at": "2026-12-05T13:23:57Z",
+ "updated": "2026-12-05T14:24:01Z",
+ "checked_at": "2026-12-05T14:24:01Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -1466,7 +1466,7 @@
    "day": "2026-12-05",
    "best_of": 3,
    "score_a": 1,
-   "score_b": 0,
+   "score_b": 1,
    "winner": null,
    "stage": 3,
    "round": 4,
@@ -1477,13 +1477,13 @@
   {
    "a": "g2",
    "b": "spirit",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-12-05T11:26:07Z",
    "day": "2026-12-05",
    "best_of": 3,
-   "score_a": 1,
+   "score_a": 2,
    "score_b": 0,
-   "winner": null,
+   "winner": "g2",
    "stage": 3,
    "round": 4,
    "id": "g2-vs-spirit",
@@ -1492,6 +1492,46 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "aurora-vs-falcons",
+   "at": "2026-12-05T14:24:01Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 0,
+    "kickoff": "2026-12-05T10:53:55Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 1,
+    "kickoff": "2026-12-05T10:53:55Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "g2-vs-spirit",
+   "at": "2026-12-05T14:24:01Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 0,
+    "kickoff": "2026-12-05T11:26:07Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "g2",
+    "score_a": 2,
+    "score_b": 0,
+    "kickoff": "2026-12-05T11:26:07Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "g2-vs-spirit",
    "at": "2026-12-05T13:23:57Z",
@@ -2007,46 +2047,6 @@
     "score_a": 0,
     "score_b": 0,
     "kickoff": "2026-12-04T14:23:26Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "fut-vs-spirit",
-   "at": "2026-12-04T14:43:59Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 1,
-    "kickoff": "2026-12-04T11:06:56Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "finished",
-    "winner": "fut",
-    "score_a": 2,
-    "score_b": 1,
-    "kickoff": "2026-12-04T11:06:56Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "aurora-vs-100-thieves",
-   "at": "2026-12-04T14:43:59Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 0,
-    "kickoff": "2026-12-04T13:06:01Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 0,
-    "kickoff": "2026-12-04T13:06:01Z",
     "best_of": 3
    }
   }
@@ -4685,5 +4685,5 @@
    "model": "V23"
   }
  ],
- "published_at": "2026-12-05T13:23:59Z"
+ "published_at": "2026-12-05T14:24:03Z"
 }
