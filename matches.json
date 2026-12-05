@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T06:30:15Z",
- "checked_at": "2026-12-05T06:30:15Z",
+ "updated": "2026-12-05T07:34:02Z",
+ "checked_at": "2026-12-05T07:34:02Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -1402,7 +1402,7 @@
    "day": "2026-12-05",
    "best_of": 3,
    "score_a": 0,
-   "score_b": 0,
+   "score_b": 1,
    "winner": null,
    "stage": 3,
    "round": 4,
@@ -1418,7 +1418,7 @@
    "day": "2026-12-05",
    "best_of": 3,
    "score_a": 0,
-   "score_b": 0,
+   "score_b": 1,
    "winner": null,
    "stage": 3,
    "round": 4,
@@ -1492,6 +1492,46 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "nemiga-vs-legacy",
+   "at": "2026-12-05T07:34:02Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 0,
+    "kickoff": "2026-12-05T06:03:02Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 1,
+    "kickoff": "2026-12-05T06:03:02Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "nip-vs-vitality",
+   "at": "2026-12-05T07:34:02Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 0,
+    "kickoff": "2026-12-05T06:02:26Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 1,
+    "kickoff": "2026-12-05T06:02:26Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "nemiga-vs-legacy",
    "at": "2026-12-05T06:30:15Z",
@@ -2007,46 +2047,6 @@
     "score_a": null,
     "score_b": null,
     "kickoff": "2026-12-04T10:30:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "navi-vs-vitality",
-   "at": "2026-12-04T09:44:01Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 1,
-    "kickoff": "2026-12-04T07:10:26Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 1,
-    "kickoff": "2026-12-04T07:10:26Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "astralis-vs-betboom",
-   "at": "2026-12-04T09:44:01Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-04T09:00:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-04T10:00:00Z",
     "best_of": 3
    }
   }
@@ -4517,5 +4517,5 @@
    "model": "V23"
   }
  ],
- "published_at": "2026-12-05T06:31:45Z"
+ "published_at": "2026-12-05T07:34:04Z"
 }
