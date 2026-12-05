@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T14:24:01Z",
- "checked_at": "2026-12-05T14:24:01Z",
+ "updated": "2026-12-05T15:20:21Z",
+ "checked_at": "2026-12-05T15:20:21Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -1461,13 +1461,13 @@
   {
    "a": "aurora",
    "b": "falcons",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-12-05T10:53:55Z",
    "day": "2026-12-05",
    "best_of": 3,
-   "score_a": 1,
+   "score_a": 2,
    "score_b": 1,
-   "winner": null,
+   "winner": "aurora",
    "stage": 3,
    "round": 4,
    "id": "aurora-vs-falcons",
@@ -1489,9 +1489,116 @@
    "id": "g2-vs-spirit",
    "frozen_p": 0.1178,
    "frozen_at": "2026-12-04T16:35:39Z"
+  },
+  {
+   "a": "nip",
+   "b": "legacy",
+   "status": "upcoming",
+   "kickoff": "2026-12-06T06:00:00Z",
+   "day": "2026-12-06",
+   "best_of": 3,
+   "score_a": null,
+   "score_b": null,
+   "winner": null,
+   "stage": 3,
+   "round": 5,
+   "id": "nip-vs-legacy",
+   "frozen_p": 0.2991,
+   "frozen_at": "2026-12-05T15:20:21Z"
+  },
+  {
+   "a": "navi",
+   "b": "aurora",
+   "status": "upcoming",
+   "kickoff": "2026-12-06T08:30:00Z",
+   "day": "2026-12-06",
+   "best_of": 3,
+   "score_a": null,
+   "score_b": null,
+   "winner": null,
+   "stage": 3,
+   "round": 5,
+   "id": "navi-vs-aurora",
+   "frozen_p": 0.08,
+   "frozen_at": "2026-12-05T15:20:21Z"
+  },
+  {
+   "a": "mouz",
+   "b": "spirit",
+   "status": "upcoming",
+   "kickoff": "2026-12-06T11:00:00Z",
+   "day": "2026-12-06",
+   "best_of": 3,
+   "score_a": null,
+   "score_b": null,
+   "winner": null,
+   "stage": 3,
+   "round": 5,
+   "id": "mouz-vs-spirit",
+   "frozen_p": 0.7366,
+   "frozen_at": "2026-12-05T15:20:21Z"
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "aurora-vs-falcons",
+   "at": "2026-12-05T15:20:21Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 1,
+    "kickoff": "2026-12-05T10:53:55Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "aurora",
+    "score_a": 2,
+    "score_b": 1,
+    "kickoff": "2026-12-05T10:53:55Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "nip-vs-legacy",
+   "at": "2026-12-05T15:20:21Z",
+   "before": null,
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-06T06:00:00Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "navi-vs-aurora",
+   "at": "2026-12-05T15:20:21Z",
+   "before": null,
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-06T08:30:00Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "mouz-vs-spirit",
+   "at": "2026-12-05T15:20:21Z",
+   "before": null,
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-06T11:00:00Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "aurora-vs-falcons",
    "at": "2026-12-05T14:24:01Z",
@@ -1974,79 +2081,6 @@
     "score_a": null,
     "score_b": null,
     "kickoff": "2026-12-05T11:00:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "g2-vs-spirit",
-   "at": "2026-12-04T16:35:39Z",
-   "before": null,
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-05T11:00:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "furia-vs-1win",
-   "at": "2026-12-04T15:44:09Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 0,
-    "kickoff": "2026-12-04T14:23:26Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 0,
-    "kickoff": "2026-12-04T14:23:26Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "aurora-vs-100-thieves",
-   "at": "2026-12-04T15:44:09Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 0,
-    "kickoff": "2026-12-04T13:06:01Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "finished",
-    "winner": "aurora",
-    "score_a": 2,
-    "score_b": 0,
-    "kickoff": "2026-12-04T13:06:01Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "furia-vs-1win",
-   "at": "2026-12-04T14:43:59Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-04T14:00:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 0,
-    "kickoff": "2026-12-04T14:23:26Z",
     "best_of": 3
    }
   }
@@ -4683,7 +4717,119 @@
     }
    ],
    "model": "V23"
+  },
+  {
+   "updated": "2026-12-05T14:24:01Z",
+   "stage": 3,
+   "n": 20000,
+   "rows": [
+    {
+     "slug": "vitality",
+     "title": 0.3356,
+     "final": 0.6332,
+     "semi": 0.95335
+    },
+    {
+     "slug": "mouz",
+     "title": 0.32815,
+     "final": 0.505,
+     "semi": 0.68005
+    },
+    {
+     "slug": "furia",
+     "title": 0.2193,
+     "final": 0.4037,
+     "semi": 0.8235
+    },
+    {
+     "slug": "aurora",
+     "title": 0.0589,
+     "final": 0.16455,
+     "semi": 0.42085
+    },
+    {
+     "slug": "spirit",
+     "title": 0.04375,
+     "final": 0.1191,
+     "semi": 0.21455
+    },
+    {
+     "slug": "fut",
+     "title": 0.0077,
+     "final": 0.08735,
+     "semi": 0.24475
+    },
+    {
+     "slug": "falcons",
+     "title": 0.0045,
+     "final": 0.02845,
+     "semi": 0.12335
+    },
+    {
+     "slug": "g2",
+     "title": 0.00105,
+     "final": 0.02865,
+     "semi": 0.26575
+    }
+   ],
+   "model": "V23"
+  },
+  {
+   "updated": "2026-12-05T15:20:21Z",
+   "stage": 3,
+   "n": 20000,
+   "rows": [
+    {
+     "slug": "mouz",
+     "title": 0.3372,
+     "final": 0.5108,
+     "semi": 0.6874
+    },
+    {
+     "slug": "vitality",
+     "title": 0.30995,
+     "final": 0.60315,
+     "semi": 0.94905
+    },
+    {
+     "slug": "furia",
+     "title": 0.2167,
+     "final": 0.39775,
+     "semi": 0.8095
+    },
+    {
+     "slug": "aurora",
+     "title": 0.08785,
+     "final": 0.242,
+     "semi": 0.60845
+    },
+    {
+     "slug": "spirit",
+     "title": 0.0393,
+     "final": 0.11705,
+     "semi": 0.2138
+    },
+    {
+     "slug": "fut",
+     "title": 0.0072,
+     "final": 0.0725,
+     "semi": 0.20495
+    },
+    {
+     "slug": "g2",
+     "title": 0.00065,
+     "final": 0.02825,
+     "semi": 0.25345
+    },
+    {
+     "slug": "legacy",
+     "title": 0.0006,
+     "final": 0.00855,
+     "semi": 0.0709
+    }
+   ],
+   "model": "V23"
   }
  ],
- "published_at": "2026-12-05T14:24:03Z"
+ "published_at": "2026-12-05T15:23:17Z"
 }
