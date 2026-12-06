@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T06:31:16Z",
- "checked_at": "2026-12-06T06:31:16Z",
+ "updated": "2026-12-06T07:34:02Z",
+ "checked_at": "2026-12-06T07:34:02Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -1498,7 +1498,7 @@
    "day": "2026-12-06",
    "best_of": 3,
    "score_a": 0,
-   "score_b": 0,
+   "score_b": 1,
    "winner": null,
    "stage": 3,
    "round": 5,
@@ -1540,6 +1540,26 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "nip-vs-legacy",
+   "at": "2026-12-06T07:34:02Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 0,
+    "kickoff": "2026-12-06T06:02:40Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 1,
+    "kickoff": "2026-12-06T06:02:40Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "nip-vs-legacy",
    "at": "2026-12-06T06:31:16Z",
@@ -2067,19 +2087,6 @@
   },
   {
    "match_id": "1win-vs-mouz",
-   "at": "2026-12-04T16:35:39Z",
-   "before": null,
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-05T08:30:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "navi-vs-betboom",
    "at": "2026-12-04T16:35:39Z",
    "before": null,
    "after": {
@@ -4894,5 +4901,5 @@
    "model": "V23"
   }
  ],
- "published_at": "2026-12-06T06:34:14Z"
+ "published_at": "2026-12-06T07:34:04Z"
 }
