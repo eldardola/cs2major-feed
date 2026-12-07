@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T15:24:04Z",
- "checked_at": "2026-12-07T12:35:35Z",
+ "updated": "2026-12-07T13:39:05Z",
+ "checked_at": "2026-12-07T13:39:05Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -14,7 +14,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "imperial"
+   "winner": "imperial",
+   "ps": 1789257,
+   "ps_t": 22378,
+   "ps_a": 3246,
+   "ps_b": 126377
   },
   {
    "id": "9z-vs-lynn-vision",
@@ -28,7 +32,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "lynn-vision"
+   "winner": "lynn-vision",
+   "ps": 1789254,
+   "ps_t": 22378,
+   "ps_a": 126709,
+   "ps_b": 126439
   },
   {
    "id": "nip-vs-m80",
@@ -42,7 +50,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "nip"
+   "winner": "nip",
+   "ps": 1789258,
+   "ps_t": 22378,
+   "ps_a": 3218,
+   "ps_b": 133435
   },
   {
    "id": "100-thieves-vs-chinggis-warriors",
@@ -56,7 +68,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "100-thieves"
+   "winner": "100-thieves",
+   "ps": 1789253,
+   "ps_t": 22378,
+   "ps_a": 126452,
+   "ps_b": 134264
   },
   {
    "id": "parivision-vs-dendele",
@@ -70,7 +86,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "parivision"
+   "winner": "parivision",
+   "ps": 1789259,
+   "ps_t": 22378,
+   "ps_a": 139565,
+   "ps_b": 138988
   },
   {
    "id": "liquid-vs-gosh",
@@ -84,7 +104,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "liquid"
+   "winner": "liquid",
+   "ps": 1789260,
+   "ps_t": 22378,
+   "ps_a": 3213,
+   "ps_b": 139562
   },
   {
    "id": "faze-vs-wildcard",
@@ -98,7 +122,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "wildcard"
+   "winner": "wildcard",
+   "ps": 1789256,
+   "ps_t": 22378,
+   "ps_a": 3212,
+   "ps_b": 135273
   },
   {
    "id": "eternal-fire-vs-flyquest",
@@ -112,7 +140,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "flyquest"
+   "winner": "flyquest",
+   "ps": 1789255,
+   "ps_t": 22378,
+   "ps_a": 129413,
+   "ps_b": 134746
   },
   {
    "id": "flyquest-vs-parivision",
@@ -126,7 +158,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "flyquest"
+   "winner": "flyquest",
+   "ps": 1816909,
+   "ps_t": 22378,
+   "ps_a": 134746,
+   "ps_b": 139565
   },
   {
    "id": "liquid-vs-wildcard",
@@ -140,7 +176,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "liquid"
+   "winner": "liquid",
+   "ps": 1816911,
+   "ps_t": 22378,
+   "ps_a": 3213,
+   "ps_b": 135273
   },
   {
    "id": "imperial-vs-100-thieves",
@@ -154,7 +194,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "imperial"
+   "winner": "imperial",
+   "ps": 1816907,
+   "ps_t": 22378,
+   "ps_a": 126377,
+   "ps_b": 126452
   },
   {
    "id": "nip-vs-lynn-vision",
@@ -168,7 +212,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "nip"
+   "winner": "nip",
+   "ps": 1816902,
+   "ps_t": 22378,
+   "ps_a": 3218,
+   "ps_b": 126439
   },
   {
    "id": "eternal-fire-vs-dendele",
@@ -182,7 +230,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "eternal-fire"
+   "winner": "eternal-fire",
+   "ps": 1816910,
+   "ps_t": 22378,
+   "ps_a": 129413,
+   "ps_b": 138988
   },
   {
    "id": "heroic-vs-chinggis-warriors",
@@ -196,7 +248,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "heroic"
+   "winner": "heroic",
+   "ps": 1816906,
+   "ps_t": 22378,
+   "ps_a": 3246,
+   "ps_b": 134264
   },
   {
    "id": "heroic-vs-m80",
@@ -210,7 +266,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "m80"
+   "winner": "m80",
+   "ps": 1816914,
+   "ps_t": 22378,
+   "ps_a": 3246,
+   "ps_b": 133435
   },
   {
    "id": "eternal-fire-vs-100-thieves",
@@ -224,7 +284,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "eternal-fire"
+   "winner": "eternal-fire",
+   "ps": 1816913,
+   "ps_t": 22378,
+   "ps_a": 129413,
+   "ps_b": 126452
   },
   {
    "id": "wildcard-vs-lynn-vision",
@@ -238,7 +302,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "lynn-vision"
+   "winner": "lynn-vision",
+   "ps": 1816915,
+   "ps_t": 22378,
+   "ps_a": 135273,
+   "ps_b": 126439
   },
   {
    "id": "parivision-vs-faze",
@@ -252,7 +320,11 @@
    "status": "finished",
    "score_a": null,
    "score_b": null,
-   "winner": "parivision"
+   "winner": "parivision",
+   "ps": 1816916,
+   "ps_t": 22378,
+   "ps_a": 139565,
+   "ps_b": 3212
   },
   {
    "id": "imperial-vs-flyquest",
@@ -266,7 +338,11 @@
    "status": "finished",
    "score_a": 0,
    "score_b": 2,
-   "winner": "flyquest"
+   "winner": "flyquest",
+   "ps": 1816917,
+   "ps_t": 22378,
+   "ps_a": 126377,
+   "ps_b": 134746
   },
   {
    "id": "nip-vs-liquid",
@@ -282,7 +358,11 @@
    "score_b": 0,
    "winner": "nip",
    "frozen_p": 0.5772,
-   "frozen_at": "2026-11-25T08:35:00Z"
+   "frozen_at": "2026-11-25T08:35:00Z",
+   "ps": 1816920,
+   "ps_t": 22378,
+   "ps_a": 3218,
+   "ps_b": 3213
   },
   {
    "a": "9z",
@@ -296,7 +376,11 @@
    "winner": "m80",
    "stage": 1,
    "round": 2,
-   "id": "9z-vs-m80"
+   "id": "9z-vs-m80",
+   "ps": 1816908,
+   "ps_t": 22378,
+   "ps_a": 126709,
+   "ps_b": 133435
   },
   {
    "a": "faze",
@@ -310,7 +394,11 @@
    "winner": "faze",
    "stage": 1,
    "round": 2,
-   "id": "faze-vs-gosh"
+   "id": "faze-vs-gosh",
+   "ps": 1816912,
+   "ps_t": 22378,
+   "ps_a": 3212,
+   "ps_b": 139562
   },
   {
    "a": "9z",
@@ -324,7 +412,11 @@
    "winner": "9z",
    "stage": 1,
    "round": 3,
-   "id": "9z-vs-dendele"
+   "id": "9z-vs-dendele",
+   "ps": 1816918,
+   "ps_t": 22378,
+   "ps_a": 126709,
+   "ps_b": 138988
   },
   {
    "a": "gosh",
@@ -338,7 +430,11 @@
    "winner": "chinggis-warriors",
    "stage": 1,
    "round": 3,
-   "id": "gosh-vs-chinggis-warriors"
+   "id": "gosh-vs-chinggis-warriors",
+   "ps": 1816919,
+   "ps_t": 22378,
+   "ps_a": 139562,
+   "ps_b": 134264
   },
   {
    "a": "m80",
@@ -354,7 +450,11 @@
    "round": 4,
    "id": "m80-vs-eternal-fire",
    "frozen_p": 0.4484,
-   "frozen_at": "2026-11-25T13:21:29Z"
+   "frozen_at": "2026-11-25T13:21:29Z",
+   "ps": 1816922,
+   "ps_t": 22378,
+   "ps_a": 133435,
+   "ps_b": 129413
   },
   {
    "a": "heroic",
@@ -370,7 +470,11 @@
    "round": 4,
    "id": "heroic-vs-faze",
    "frozen_p": 0.5194,
-   "frozen_at": "2026-11-25T14:31:53Z"
+   "frozen_at": "2026-11-25T14:31:53Z",
+   "ps": 1816921,
+   "ps_t": 22378,
+   "ps_a": 3246,
+   "ps_b": 3212
   },
   {
    "a": "100-thieves",
@@ -386,7 +490,11 @@
    "round": 4,
    "id": "100-thieves-vs-9z",
    "frozen_p": 0.5452,
-   "frozen_at": "2026-11-25T14:31:53Z"
+   "frozen_at": "2026-11-25T14:31:53Z",
+   "ps": 1816924,
+   "ps_t": 22378,
+   "ps_a": 126452,
+   "ps_b": 126709
   },
   {
    "a": "lynn-vision",
@@ -402,7 +510,11 @@
    "round": 4,
    "id": "lynn-vision-vs-parivision",
    "frozen_p": 0.0656,
-   "frozen_at": "2026-11-25T14:31:53Z"
+   "frozen_at": "2026-11-25T14:31:53Z",
+   "ps": 1816923,
+   "ps_t": 22378,
+   "ps_a": 126439,
+   "ps_b": 139565
   },
   {
    "a": "wildcard",
@@ -418,7 +530,11 @@
    "round": 4,
    "id": "wildcard-vs-chinggis-warriors",
    "frozen_p": 0.7383,
-   "frozen_at": "2026-11-25T14:31:53Z"
+   "frozen_at": "2026-11-25T14:31:53Z",
+   "ps": 1816926,
+   "ps_t": 22378,
+   "ps_a": 135273,
+   "ps_b": 134264
   },
   {
    "a": "imperial",
@@ -434,7 +550,11 @@
    "round": 4,
    "id": "imperial-vs-liquid",
    "frozen_p": 0.2566,
-   "frozen_at": "2026-11-25T14:31:53Z"
+   "frozen_at": "2026-11-25T14:31:53Z",
+   "ps": 1816925,
+   "ps_t": 22378,
+   "ps_a": 126377,
+   "ps_b": 3213
   },
   {
    "a": "lynn-vision",
@@ -450,7 +570,11 @@
    "round": 5,
    "id": "lynn-vision-vs-heroic",
    "frozen_p": 0.0731,
-   "frozen_at": "2026-11-26T15:41:17Z"
+   "frozen_at": "2026-11-26T15:41:17Z",
+   "ps": 1816927,
+   "ps_t": 22378,
+   "ps_a": 126439,
+   "ps_b": 3246
   },
   {
    "a": "imperial",
@@ -466,7 +590,11 @@
    "round": 5,
    "id": "imperial-vs-wildcard",
    "frozen_p": 0.5323,
-   "frozen_at": "2026-11-26T15:41:17Z"
+   "frozen_at": "2026-11-26T15:41:17Z",
+   "ps": 1816928,
+   "ps_t": 22378,
+   "ps_a": 126377,
+   "ps_b": 135273
   },
   {
    "a": "m80",
@@ -482,7 +610,11 @@
    "round": 5,
    "id": "m80-vs-100-thieves",
    "frozen_p": 0.4526,
-   "frozen_at": "2026-11-26T15:41:17Z"
+   "frozen_at": "2026-11-26T15:41:17Z",
+   "ps": 1816929,
+   "ps_t": 22378,
+   "ps_a": 133435,
+   "ps_b": 126452
   },
   {
    "a": "g2",
@@ -498,7 +630,11 @@
    "round": 1,
    "id": "g2-vs-liquid",
    "frozen_p": 0.624,
-   "frozen_at": "2026-11-27T10:19:47Z"
+   "frozen_at": "2026-11-27T10:19:47Z",
+   "ps": 1817101,
+   "ps_t": 22473,
+   "ps_a": 3210,
+   "ps_b": 3213
   },
   {
    "a": "navi",
@@ -514,7 +650,11 @@
    "round": 1,
    "id": "navi-vs-parivision",
    "frozen_p": 0.5416,
-   "frozen_at": "2026-11-27T10:19:47Z"
+   "frozen_at": "2026-11-27T10:19:47Z",
+   "ps": 1817102,
+   "ps_t": 22473,
+   "ps_a": 3216,
+   "ps_b": 139565
   },
   {
    "a": "fut",
@@ -530,7 +670,11 @@
    "round": 1,
    "id": "fut-vs-flyquest",
    "frozen_p": 0.9105,
-   "frozen_at": "2026-11-27T12:09:18Z"
+   "frozen_at": "2026-11-27T12:09:18Z",
+   "ps": 1817025,
+   "ps_t": 22473,
+   "ps_a": 136955,
+   "ps_b": 134746
   },
   {
    "a": "nemiga",
@@ -546,7 +690,11 @@
    "round": 1,
    "id": "nemiga-vs-nip",
    "frozen_p": 0.6213,
-   "frozen_at": "2026-11-27T12:09:18Z"
+   "frozen_at": "2026-11-27T12:09:18Z",
+   "ps": 1817024,
+   "ps_t": 22473,
+   "ps_a": 124522,
+   "ps_b": 3218
   },
   {
    "a": "astralis",
@@ -562,7 +710,11 @@
    "round": 1,
    "id": "astralis-vs-imperial",
    "frozen_p": 0.7222,
-   "frozen_at": "2026-11-27T12:14:36Z"
+   "frozen_at": "2026-11-27T12:14:36Z",
+   "ps": 1817103,
+   "ps_t": 22473,
+   "ps_a": 3209,
+   "ps_b": 126377
   },
   {
    "a": "mongolz",
@@ -578,7 +730,11 @@
    "round": 1,
    "id": "mongolz-vs-lynn-vision",
    "frozen_p": 0.8392,
-   "frozen_at": "2026-11-27T15:27:51Z"
+   "frozen_at": "2026-11-27T15:27:51Z",
+   "ps": 1817105,
+   "ps_t": 22473,
+   "ps_a": 3272,
+   "ps_b": 126439
   },
   {
    "a": "mibr",
@@ -594,7 +750,11 @@
    "round": 1,
    "id": "mibr-vs-100-thieves",
    "frozen_p": 0.5502,
-   "frozen_at": "2026-11-27T15:27:51Z"
+   "frozen_at": "2026-11-27T15:27:51Z",
+   "ps": 1817104,
+   "ps_t": 22473,
+   "ps_a": 3250,
+   "ps_b": 126452
   },
   {
    "a": "nemiga",
@@ -610,7 +770,11 @@
    "round": 2,
    "id": "nemiga-vs-lynn-vision",
    "frozen_p": 0.9007,
-   "frozen_at": "2026-11-28T08:39:54Z"
+   "frozen_at": "2026-11-28T08:39:54Z",
+   "ps": 1817107,
+   "ps_t": 22473,
+   "ps_a": 124522,
+   "ps_b": 126439
   },
   {
    "a": "g2",
@@ -626,7 +790,11 @@
    "round": 2,
    "id": "g2-vs-nip",
    "frozen_p": 0.5743,
-   "frozen_at": "2026-11-28T08:39:54Z"
+   "frozen_at": "2026-11-28T08:39:54Z",
+   "ps": 1817106,
+   "ps_t": 22473,
+   "ps_a": 3210,
+   "ps_b": 3218
   },
   {
    "a": "liquid",
@@ -642,7 +810,11 @@
    "round": 2,
    "id": "liquid-vs-eternal-fire",
    "frozen_p": 0.5216,
-   "frozen_at": "2026-11-28T08:39:54Z"
+   "frozen_at": "2026-11-28T08:39:54Z",
+   "ps": 1817109,
+   "ps_t": 22473,
+   "ps_a": 3213,
+   "ps_b": 129413
   },
   {
    "a": "mibr",
@@ -658,7 +830,11 @@
    "round": 2,
    "id": "mibr-vs-imperial",
    "frozen_p": 0.6912,
-   "frozen_at": "2026-11-28T08:39:54Z"
+   "frozen_at": "2026-11-28T08:39:54Z",
+   "ps": 1817111,
+   "ps_t": 22473,
+   "ps_a": 3250,
+   "ps_b": 126377
   },
   {
    "a": "fut",
@@ -674,7 +850,11 @@
    "round": 2,
    "id": "fut-vs-100-thieves",
    "frozen_p": 0.7701,
-   "frozen_at": "2026-11-28T08:39:54Z"
+   "frozen_at": "2026-11-28T08:39:54Z",
+   "ps": 1817110,
+   "ps_t": 22473,
+   "ps_a": 136955,
+   "ps_b": 126452
   },
   {
    "a": "flyquest",
@@ -690,7 +870,11 @@
    "round": 2,
    "id": "flyquest-vs-parivision-s2",
    "frozen_p": 0.1989,
-   "frozen_at": "2026-11-28T08:39:54Z"
+   "frozen_at": "2026-11-28T08:39:54Z",
+   "ps": 1817113,
+   "ps_t": 22473,
+   "ps_a": 134746,
+   "ps_b": 139565
   },
   {
    "a": "navi",
@@ -706,7 +890,11 @@
    "round": 2,
    "id": "navi-vs-astralis",
    "frozen_p": 0.5244,
-   "frozen_at": "2026-11-28T08:39:54Z"
+   "frozen_at": "2026-11-28T08:39:54Z",
+   "ps": 1817112,
+   "ps_t": 22473,
+   "ps_a": 3216,
+   "ps_b": 3209
   },
   {
    "a": "nip",
@@ -722,7 +910,11 @@
    "round": 3,
    "id": "nip-vs-mibr",
    "frozen_p": 0.5259,
-   "frozen_at": "2026-11-28T15:21:54Z"
+   "frozen_at": "2026-11-28T15:21:54Z",
+   "ps": 1817115,
+   "ps_t": 22473,
+   "ps_a": 3218,
+   "ps_b": 3250
   },
   {
    "a": "100-thieves",
@@ -738,7 +930,11 @@
    "round": 3,
    "id": "100-thieves-vs-nemiga",
    "frozen_p": 0.31,
-   "frozen_at": "2026-11-28T15:21:54Z"
+   "frozen_at": "2026-11-28T15:21:54Z",
+   "ps": 1817114,
+   "ps_t": 22473,
+   "ps_a": 126452,
+   "ps_b": 124522
   },
   {
    "a": "mongolz",
@@ -754,7 +950,11 @@
    "round": 3,
    "id": "mongolz-vs-flyquest",
    "frozen_p": 0.7955,
-   "frozen_at": "2026-11-28T15:21:54Z"
+   "frozen_at": "2026-11-28T15:21:54Z",
+   "ps": 1817117,
+   "ps_t": 22473,
+   "ps_a": 3272,
+   "ps_b": 134746
   },
   {
    "a": "navi",
@@ -770,7 +970,11 @@
    "round": 3,
    "id": "navi-vs-liquid",
    "frozen_p": 0.5869,
-   "frozen_at": "2026-11-28T15:21:54Z"
+   "frozen_at": "2026-11-28T15:21:54Z",
+   "ps": 1817116,
+   "ps_t": 22473,
+   "ps_a": 3216,
+   "ps_b": 3213
   },
   {
    "a": "eternal-fire",
@@ -786,7 +990,11 @@
    "round": 3,
    "id": "eternal-fire-vs-lynn-vision",
    "frozen_p": 0.9005,
-   "frozen_at": "2026-11-28T15:21:54Z"
+   "frozen_at": "2026-11-28T15:21:54Z",
+   "ps": 1817119,
+   "ps_t": 22473,
+   "ps_a": 129413,
+   "ps_b": 126439
   },
   {
    "a": "imperial",
@@ -802,7 +1010,11 @@
    "round": 3,
    "id": "imperial-vs-parivision",
    "frozen_p": 0.2058,
-   "frozen_at": "2026-11-28T15:21:54Z"
+   "frozen_at": "2026-11-28T15:21:54Z",
+   "ps": 1817121,
+   "ps_t": 22473,
+   "ps_a": 126377,
+   "ps_b": 139565
   },
   {
    "a": "fut",
@@ -818,7 +1030,11 @@
    "round": 3,
    "id": "fut-vs-astralis",
    "frozen_p": 0.7867,
-   "frozen_at": "2026-11-28T15:21:54Z"
+   "frozen_at": "2026-11-28T15:21:54Z",
+   "ps": 1817120,
+   "ps_t": 22473,
+   "ps_a": 136955,
+   "ps_b": 3209
   },
   {
    "a": "liquid",
@@ -834,7 +1050,11 @@
    "round": 4,
    "id": "liquid-vs-mibr",
    "frozen_p": 0.4612,
-   "frozen_at": "2026-11-29T13:53:41Z"
+   "frozen_at": "2026-11-29T13:53:41Z",
+   "ps": 1817123,
+   "ps_t": 22473,
+   "ps_a": 3213,
+   "ps_b": 3250
   },
   {
    "a": "flyquest",
@@ -850,7 +1070,11 @@
    "round": 4,
    "id": "flyquest-vs-eternal-fire",
    "frozen_p": 0.1513,
-   "frozen_at": "2026-11-29T13:53:41Z"
+   "frozen_at": "2026-11-29T13:53:41Z",
+   "ps": 1817125,
+   "ps_t": 22473,
+   "ps_a": 134746,
+   "ps_b": 129413
   },
   {
    "a": "astralis",
@@ -866,7 +1090,11 @@
    "round": 4,
    "id": "astralis-vs-mongolz",
    "frozen_p": 0.5388,
-   "frozen_at": "2026-11-29T13:53:41Z"
+   "frozen_at": "2026-11-29T13:53:41Z",
+   "ps": 1817124,
+   "ps_t": 22473,
+   "ps_a": 3209,
+   "ps_b": 3272
   },
   {
    "a": "nip",
@@ -882,7 +1110,11 @@
    "round": 4,
    "id": "nip-vs-navi",
    "frozen_p": 0.4462,
-   "frozen_at": "2026-11-29T13:53:41Z"
+   "frozen_at": "2026-11-29T13:53:41Z",
+   "ps": 1817127,
+   "ps_t": 22473,
+   "ps_a": 3218,
+   "ps_b": 3216
   },
   {
    "a": "100-thieves",
@@ -898,7 +1130,11 @@
    "round": 4,
    "id": "100-thieves-vs-parivision",
    "frozen_p": 0.3956,
-   "frozen_at": "2026-11-29T13:53:41Z"
+   "frozen_at": "2026-11-29T13:53:41Z",
+   "ps": 1817126,
+   "ps_t": 22473,
+   "ps_a": 126452,
+   "ps_b": 139565
   },
   {
    "id": "1win-vs-eternal-fire",
@@ -913,7 +1149,11 @@
    "score_a": 13,
    "score_b": 10,
    "winner": "1win",
-   "source_url": "https://www.hltv.org/events/9304/pgl-major-singapore-2026-stage-2"
+   "source_url": "https://www.hltv.org/events/9304/pgl-major-singapore-2026-stage-2",
+   "ps": 1817100,
+   "ps_t": 22473,
+   "ps_a": 139563,
+   "ps_b": 129413
   },
   {
    "id": "1win-vs-mongolz",
@@ -928,7 +1168,11 @@
    "score_a": 13,
    "score_b": 10,
    "winner": "1win",
-   "source_url": "https://www.hltv.org/events/9304/pgl-major-singapore-2026-stage-2"
+   "source_url": "https://www.hltv.org/events/9304/pgl-major-singapore-2026-stage-2",
+   "ps": 1817108,
+   "ps_t": 22473,
+   "ps_a": 139563,
+   "ps_b": 3272
   },
   {
    "id": "1win-vs-g2",
@@ -943,7 +1187,11 @@
    "score_a": 0,
    "score_b": 2,
    "winner": "g2",
-   "source_url": "https://www.hltv.org/events/9304/pgl-major-singapore-2026-stage-2"
+   "source_url": "https://www.hltv.org/events/9304/pgl-major-singapore-2026-stage-2",
+   "ps": 1817118,
+   "ps_t": 22473,
+   "ps_a": 139563,
+   "ps_b": 3210
   },
   {
    "id": "1win-vs-nemiga",
@@ -960,7 +1208,11 @@
    "winner": "1win",
    "source_url": "https://www.hltv.org/events/9304/pgl-major-singapore-2026-stage-2",
    "frozen_p": 0.3894,
-   "frozen_at": "2026-11-29T23:35:20Z"
+   "frozen_at": "2026-11-29T23:35:20Z",
+   "ps": 1817122,
+   "ps_t": 22473,
+   "ps_a": 139563,
+   "ps_b": 124522
   },
   {
    "a": "nemiga",
@@ -976,7 +1228,11 @@
    "round": 5,
    "id": "nemiga-vs-mibr",
    "frozen_p": 0.7119,
-   "frozen_at": "2026-11-30T15:49:57Z"
+   "frozen_at": "2026-11-30T15:49:57Z",
+   "ps": 1817128,
+   "ps_t": 22473,
+   "ps_a": 124522,
+   "ps_b": 3250
   },
   {
    "a": "100-thieves",
@@ -992,7 +1248,11 @@
    "round": 5,
    "id": "100-thieves-vs-flyquest",
    "frozen_p": 0.8463,
-   "frozen_at": "2026-11-30T15:49:57Z"
+   "frozen_at": "2026-11-30T15:49:57Z",
+   "ps": 1817130,
+   "ps_t": 22473,
+   "ps_a": 126452,
+   "ps_b": 134746
   },
   {
    "a": "mongolz",
@@ -1008,7 +1268,11 @@
    "round": 5,
    "id": "mongolz-vs-navi",
    "frozen_p": 0.425,
-   "frozen_at": "2026-11-30T15:49:57Z"
+   "frozen_at": "2026-11-30T15:49:57Z",
+   "ps": 1817129,
+   "ps_t": 22473,
+   "ps_a": 3272,
+   "ps_b": 3216
   },
   {
    "a": "mouz",
@@ -1024,7 +1288,11 @@
    "round": 1,
    "id": "mouz-vs-fut",
    "frozen_p": 0.8944,
-   "frozen_at": "2026-12-01T09:54:04Z"
+   "frozen_at": "2026-12-01T09:54:04Z",
+   "ps": 1817137,
+   "ps_t": 22475,
+   "ps_a": 3240,
+   "ps_b": 136955
   },
   {
    "a": "vitality",
@@ -1040,7 +1308,11 @@
    "round": 1,
    "id": "vitality-vs-g2",
    "frozen_p": 0.9418,
-   "frozen_at": "2026-12-01T09:54:04Z"
+   "frozen_at": "2026-12-01T09:54:04Z",
+   "ps": 1817136,
+   "ps_t": 22475,
+   "ps_a": 3455,
+   "ps_b": 3210
   },
   {
    "a": "spirit",
@@ -1056,7 +1328,11 @@
    "round": 1,
    "id": "spirit-vs-astralis",
    "frozen_p": 0.9193,
-   "frozen_at": "2026-12-01T10:04:12Z"
+   "frozen_at": "2026-12-01T10:04:12Z",
+   "ps": 1817141,
+   "ps_t": 22475,
+   "ps_a": 124523,
+   "ps_b": 3209
   },
   {
    "a": "falcons",
@@ -1072,7 +1348,11 @@
    "round": 1,
    "id": "falcons-vs-100-thieves",
    "frozen_p": 0.9063,
-   "frozen_at": "2026-12-01T11:14:07Z"
+   "frozen_at": "2026-12-01T11:14:07Z",
+   "ps": 1817143,
+   "ps_t": 22475,
+   "ps_a": 130564,
+   "ps_b": 126452
   },
   {
    "a": "betboom",
@@ -1088,7 +1368,11 @@
    "round": 1,
    "id": "betboom-vs-nemiga",
    "frozen_p": 0.7665,
-   "frozen_at": "2026-12-01T12:14:03Z"
+   "frozen_at": "2026-12-01T12:14:03Z",
+   "ps": 1817140,
+   "ps_t": 22475,
+   "ps_a": 139564,
+   "ps_b": 124522
   },
   {
    "a": "legacy",
@@ -1104,7 +1388,11 @@
    "round": 1,
    "id": "legacy-vs-navi",
    "frozen_p": 0.6531,
-   "frozen_at": "2026-12-01T15:44:02Z"
+   "frozen_at": "2026-12-01T15:44:02Z",
+   "ps": 1817142,
+   "ps_t": 22475,
+   "ps_a": 133708,
+   "ps_b": 3216
   },
   {
    "a": "aurora",
@@ -1120,7 +1408,11 @@
    "round": 1,
    "id": "aurora-vs-1win",
    "frozen_p": 0.9134,
-   "frozen_at": "2026-12-01T15:44:02Z"
+   "frozen_at": "2026-12-01T15:44:02Z",
+   "ps": 1817139,
+   "ps_t": 22475,
+   "ps_a": 131505,
+   "ps_b": 139563
   },
   {
    "a": "furia",
@@ -1136,7 +1428,11 @@
    "round": 1,
    "id": "furia-vs-nip",
    "frozen_p": 0.961,
-   "frozen_at": "2026-12-01T15:44:02Z"
+   "frozen_at": "2026-12-01T15:44:02Z",
+   "ps": 1817138,
+   "ps_t": 22475,
+   "ps_a": 124530,
+   "ps_b": 3218
   },
   {
    "a": "vitality",
@@ -1152,7 +1448,11 @@
    "round": 2,
    "id": "vitality-vs-astralis",
    "frozen_p": 0.9617,
-   "frozen_at": "2026-12-02T14:54:02Z"
+   "frozen_at": "2026-12-02T14:54:02Z",
+   "ps": 1817145,
+   "ps_t": 22475,
+   "ps_a": 3455,
+   "ps_b": 3209
   },
   {
    "a": "mouz",
@@ -1168,7 +1468,11 @@
    "round": 2,
    "id": "mouz-vs-100-thieves",
    "frozen_p": 0.9859,
-   "frozen_at": "2026-12-02T14:54:02Z"
+   "frozen_at": "2026-12-02T14:54:02Z",
+   "ps": 1817144,
+   "ps_t": 22475,
+   "ps_a": 3240,
+   "ps_b": 126452
   },
   {
    "a": "spirit",
@@ -1184,7 +1488,11 @@
    "round": 2,
    "id": "spirit-vs-nemiga",
    "frozen_p": 0.8451,
-   "frozen_at": "2026-12-02T15:53:58Z"
+   "frozen_at": "2026-12-02T15:53:58Z",
+   "ps": 1817154,
+   "ps_t": 22475,
+   "ps_a": 124523,
+   "ps_b": 124522
   },
   {
    "a": "fut",
@@ -1200,7 +1508,11 @@
    "round": 2,
    "id": "fut-vs-g2",
    "frozen_p": 0.7137,
-   "frozen_at": "2026-12-02T15:53:58Z"
+   "frozen_at": "2026-12-02T15:53:58Z",
+   "ps": 1817155,
+   "ps_t": 22475,
+   "ps_a": 136955,
+   "ps_b": 3210
   },
   {
    "a": "betboom",
@@ -1216,7 +1528,11 @@
    "round": 2,
    "id": "betboom-vs-legacy",
    "frozen_p": 0.7468,
-   "frozen_at": "2026-12-02T15:53:58Z"
+   "frozen_at": "2026-12-02T15:53:58Z",
+   "ps": 1817146,
+   "ps_t": 22475,
+   "ps_a": 139564,
+   "ps_b": 133708
   },
   {
    "a": "falcons",
@@ -1232,7 +1548,11 @@
    "round": 2,
    "id": "falcons-vs-1win",
    "frozen_p": 0.8114,
-   "frozen_at": "2026-12-02T15:53:58Z"
+   "frozen_at": "2026-12-02T15:53:58Z",
+   "ps": 1817156,
+   "ps_t": 22475,
+   "ps_a": 130564,
+   "ps_b": 139563
   },
   {
    "a": "furia",
@@ -1248,7 +1568,11 @@
    "round": 2,
    "id": "furia-vs-navi",
    "frozen_p": 0.9504,
-   "frozen_at": "2026-12-02T15:53:58Z"
+   "frozen_at": "2026-12-02T15:53:58Z",
+   "ps": 1817150,
+   "ps_t": 22475,
+   "ps_a": 124530,
+   "ps_b": 3216
   },
   {
    "a": "aurora",
@@ -1264,7 +1588,11 @@
    "round": 2,
    "id": "aurora-vs-nip",
    "frozen_p": 0.9362,
-   "frozen_at": "2026-12-02T15:53:58Z"
+   "frozen_at": "2026-12-02T15:53:58Z",
+   "ps": 1817147,
+   "ps_t": 22475,
+   "ps_a": 131505,
+   "ps_b": 3218
   },
   {
    "a": "furia",
@@ -1280,7 +1608,11 @@
    "round": 3,
    "id": "furia-vs-1win",
    "frozen_p": 0.946,
-   "frozen_at": "2026-12-03T14:44:00Z"
+   "frozen_at": "2026-12-03T14:44:00Z",
+   "ps": 1817158,
+   "ps_t": 22475,
+   "ps_a": 124530,
+   "ps_b": 139563
   },
   {
    "a": "fut",
@@ -1296,7 +1628,11 @@
    "round": 3,
    "id": "fut-vs-spirit",
    "frozen_p": 0.2583,
-   "frozen_at": "2026-12-03T14:44:00Z"
+   "frozen_at": "2026-12-03T14:44:00Z",
+   "ps": 1817157,
+   "ps_t": 22475,
+   "ps_a": 136955,
+   "ps_b": 124523
   },
   {
    "a": "navi",
@@ -1312,7 +1648,11 @@
    "round": 3,
    "id": "navi-vs-vitality",
    "frozen_p": 0.0451,
-   "frozen_at": "2026-12-03T14:44:00Z"
+   "frozen_at": "2026-12-03T14:44:00Z",
+   "ps": 1817160,
+   "ps_t": 22475,
+   "ps_a": 3216,
+   "ps_b": 3455
   },
   {
    "a": "g2",
@@ -1328,7 +1668,11 @@
    "round": 3,
    "id": "g2-vs-legacy",
    "frozen_p": 0.4018,
-   "frozen_at": "2026-12-03T14:44:00Z"
+   "frozen_at": "2026-12-03T14:44:00Z",
+   "ps": 1817159,
+   "ps_t": 22475,
+   "ps_a": 3210,
+   "ps_b": 133708
   },
   {
    "a": "mouz",
@@ -1344,7 +1688,11 @@
    "round": 3,
    "id": "mouz-vs-nemiga",
    "frozen_p": 0.944,
-   "frozen_at": "2026-12-03T14:44:00Z"
+   "frozen_at": "2026-12-03T14:44:00Z",
+   "ps": 1817162,
+   "ps_t": 22475,
+   "ps_a": 3240,
+   "ps_b": 124522
   },
   {
    "a": "astralis",
@@ -1360,7 +1708,11 @@
    "round": 3,
    "id": "astralis-vs-betboom",
    "frozen_p": 0.13,
-   "frozen_at": "2026-12-03T14:44:00Z"
+   "frozen_at": "2026-12-03T14:44:00Z",
+   "ps": 1817163,
+   "ps_t": 22475,
+   "ps_a": 3209,
+   "ps_b": 139564
   },
   {
    "a": "falcons",
@@ -1376,7 +1728,11 @@
    "round": 3,
    "id": "falcons-vs-nip",
    "frozen_p": 0.8546,
-   "frozen_at": "2026-12-03T16:43:58Z"
+   "frozen_at": "2026-12-03T16:43:58Z",
+   "ps": 1817161,
+   "ps_t": 22475,
+   "ps_a": 130564,
+   "ps_b": 3218
   },
   {
    "a": "aurora",
@@ -1392,7 +1748,11 @@
    "round": 3,
    "id": "aurora-vs-100-thieves",
    "frozen_p": 0.9614,
-   "frozen_at": "2026-12-03T16:43:58Z"
+   "frozen_at": "2026-12-03T16:43:58Z",
+   "ps": 1817164,
+   "ps_t": 22475,
+   "ps_a": 131505,
+   "ps_b": 126452
   },
   {
    "a": "nemiga",
@@ -1408,7 +1768,11 @@
    "round": 4,
    "id": "nemiga-vs-legacy",
    "frozen_p": 0.4741,
-   "frozen_at": "2026-12-04T16:35:39Z"
+   "frozen_at": "2026-12-04T16:35:39Z",
+   "ps": 1817168,
+   "ps_t": 22475,
+   "ps_a": 124522,
+   "ps_b": 133708
   },
   {
    "a": "nip",
@@ -1424,7 +1788,11 @@
    "round": 4,
    "id": "nip-vs-vitality",
    "frozen_p": 0.0354,
-   "frozen_at": "2026-12-04T16:35:39Z"
+   "frozen_at": "2026-12-04T16:35:39Z",
+   "ps": 1817167,
+   "ps_t": 22475,
+   "ps_a": 3218,
+   "ps_b": 3455
   },
   {
    "a": "1win",
@@ -1440,7 +1808,11 @@
    "round": 4,
    "id": "1win-vs-mouz",
    "frozen_p": 0.034,
-   "frozen_at": "2026-12-04T16:35:39Z"
+   "frozen_at": "2026-12-04T16:35:39Z",
+   "ps": 1817170,
+   "ps_t": 22475,
+   "ps_a": 139563,
+   "ps_b": 3240
   },
   {
    "a": "navi",
@@ -1456,7 +1828,11 @@
    "round": 4,
    "id": "navi-vs-betboom",
    "frozen_p": 0.1489,
-   "frozen_at": "2026-12-04T16:35:39Z"
+   "frozen_at": "2026-12-04T16:35:39Z",
+   "ps": 1817166,
+   "ps_t": 22475,
+   "ps_a": 3216,
+   "ps_b": 139564
   },
   {
    "a": "aurora",
@@ -1472,7 +1848,11 @@
    "round": 4,
    "id": "aurora-vs-falcons",
    "frozen_p": 0.6972,
-   "frozen_at": "2026-12-04T16:35:39Z"
+   "frozen_at": "2026-12-04T16:35:39Z",
+   "ps": 1817169,
+   "ps_t": 22475,
+   "ps_a": 131505,
+   "ps_b": 130564
   },
   {
    "a": "g2",
@@ -1488,7 +1868,11 @@
    "round": 4,
    "id": "g2-vs-spirit",
    "frozen_p": 0.1178,
-   "frozen_at": "2026-12-04T16:35:39Z"
+   "frozen_at": "2026-12-04T16:35:39Z",
+   "ps": 1817165,
+   "ps_t": 22475,
+   "ps_a": 3210,
+   "ps_b": 124523
   },
   {
    "a": "nip",
@@ -1504,7 +1888,11 @@
    "round": 5,
    "id": "nip-vs-legacy",
    "frozen_p": 0.2991,
-   "frozen_at": "2026-12-05T15:20:21Z"
+   "frozen_at": "2026-12-05T15:20:21Z",
+   "ps": 1817171,
+   "ps_t": 22475,
+   "ps_a": 3218,
+   "ps_b": 133708
   },
   {
    "a": "navi",
@@ -1520,7 +1908,11 @@
    "round": 5,
    "id": "navi-vs-aurora",
    "frozen_p": 0.08,
-   "frozen_at": "2026-12-05T15:20:21Z"
+   "frozen_at": "2026-12-05T15:20:21Z",
+   "ps": 1817172,
+   "ps_t": 22475,
+   "ps_a": 3216,
+   "ps_b": 131505
   },
   {
    "a": "mouz",
@@ -1536,7 +1928,11 @@
    "round": 5,
    "id": "mouz-vs-spirit",
    "frozen_p": 0.7366,
-   "frozen_at": "2026-12-05T15:20:21Z"
+   "frozen_at": "2026-12-05T15:20:21Z",
+   "ps": 1817173,
+   "ps_t": 22475,
+   "ps_a": 3240,
+   "ps_b": 124523
   },
   {
    "a": "1win",
@@ -1553,7 +1949,11 @@
    "label": "Quarterfinal 2",
    "id": "1win-vs-vitality",
    "frozen_p": 0.0491,
-   "frozen_at": "2026-12-06T12:29:12Z"
+   "frozen_at": "2026-12-06T12:29:12Z",
+   "ps": 1817175,
+   "ps_t": 22476,
+   "ps_a": 139563,
+   "ps_b": 3455
   },
   {
    "a": "g2",
@@ -1570,7 +1970,11 @@
    "label": "Quarterfinal 3",
    "id": "g2-vs-nip-s4",
    "frozen_p": 0.6106,
-   "frozen_at": "2026-12-06T12:29:12Z"
+   "frozen_at": "2026-12-06T12:29:12Z",
+   "ps": 1817176,
+   "ps_t": 22476,
+   "ps_a": 3210,
+   "ps_b": 3218
   },
   {
    "a": "fut",
@@ -1587,7 +1991,11 @@
    "label": "Quarterfinal 4",
    "id": "fut-vs-navi",
    "frozen_p": 0.7601,
-   "frozen_at": "2026-12-06T12:29:12Z"
+   "frozen_at": "2026-12-06T12:29:12Z",
+   "ps": 1817177,
+   "ps_t": 22476,
+   "ps_a": 136955,
+   "ps_b": 3216
   },
   {
    "a": "furia",
@@ -1604,7 +2012,11 @@
    "label": "Quarterfinal 1",
    "id": "furia-vs-spirit",
    "frozen_p": 0.6471,
-   "frozen_at": "2026-12-06T15:24:04Z"
+   "frozen_at": "2026-12-06T15:24:04Z",
+   "ps": 1817174,
+   "ps_t": 22476,
+   "ps_a": 124530,
+   "ps_b": 124523
   }
  ],
  "recent_changes": [
@@ -5352,7 +5764,63 @@
     }
    ],
    "model": "V23"
+  },
+  {
+   "updated": "2026-12-07T13:39:05Z",
+   "stage": 4,
+   "n": 20000,
+   "rows": [
+    {
+     "slug": "vitality",
+     "title": 0.57585,
+     "final": 0.9022,
+     "semi": 0.9504
+    },
+    {
+     "slug": "furia",
+     "title": 0.2935,
+     "final": 0.55925,
+     "semi": 0.6457
+    },
+    {
+     "slug": "spirit",
+     "title": 0.1013,
+     "final": 0.2784,
+     "semi": 0.3543
+    },
+    {
+     "slug": "fut",
+     "title": 0.0221,
+     "final": 0.14725,
+     "semi": 0.75975
+    },
+    {
+     "slug": "g2",
+     "title": 0.0037,
+     "final": 0.04925,
+     "semi": 0.6111
+    },
+    {
+     "slug": "1win",
+     "title": 0.0017,
+     "final": 0.02595,
+     "semi": 0.0496
+    },
+    {
+     "slug": "nip",
+     "title": 0.0011,
+     "final": 0.0226,
+     "semi": 0.3889
+    },
+    {
+     "slug": "navi",
+     "title": 0.00075,
+     "final": 0.0151,
+     "semi": 0.24025
+    }
+   ],
+   "model": "V23"
   }
  ],
- "published_at": "2026-12-07T12:35:36Z"
+ "published_at": "2026-12-07T13:44:30Z"
 }
