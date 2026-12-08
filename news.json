@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-08T16:08:46Z",
+ "generated": "2026-12-08T16:34:34Z",
  "langs": {
   "en": {
    "labels": {
@@ -10,6 +10,17 @@
     "all_url": "/news/"
    },
    "items": [
+    {
+     "slug": "blast-premier-open-singapore-2027-format-prize-pool-and-dates",
+     "url": "/news/blast-premier-open-singapore-2027-format-prize-pool-and-dates/",
+     "title": "BLAST Premier Open Singapore 2027: 16 Teams, $1,250,000 Prize Pool and Dates",
+     "summary": "BLAST's event page for Open Singapore 2027 lists 16 teams, a $1,250,000 prize pool and the dates 22–28 March. The teams, bracket and match formats are not published yet.",
+     "category": "Tournaments",
+     "date": "2026-12-08T16:33:50Z",
+     "date_label": "8 Dec 2026",
+     "image": "/news-assets/img/blast-open-singapore-2027-sm.jpg",
+     "image_alt": "Graphic: BLAST Premier Open Singapore 2027 – play-ins from 22 March, playoffs from 26 March, 16 teams"
+    },
     {
      "slug": "iem-krakow-2027-format-prize-pool-and-dates",
      "url": "/news/iem-krakow-2027-format-prize-pool-and-dates/",
@@ -64,17 +75,6 @@
      "date_label": "8 Dec 2026",
      "image": "/news-assets/img/pickem-sm.jpg",
      "image_alt": "Graphic: Playoffs Pick'Em for the Singapore Major"
-    },
-    {
-     "slug": "singapore-major-playoffs-quarterfinals-preview",
-     "url": "/news/singapore-major-playoffs-quarterfinals-preview/",
-     "title": "Singapore Major Playoffs: Quarterfinal Schedule and Model Forecasts",
-     "summary": "Eight teams are left at the PGL Singapore Major 2026. The quarterfinals are on 10 and 11 December; here are the pairings, the start times and the model's view of each series.",
-     "category": "Tournaments",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "8 Dec 2026",
-     "image": "/news-assets/img/quarterfinals-sm.jpg",
-     "image_alt": "Graphic: Singapore Major playoffs quarterfinals with the four pairings"
     }
    ]
   },
@@ -86,6 +86,17 @@
     "all_url": "/pt-br/news/"
    },
    "items": [
+    {
+     "slug": "blast-premier-open-singapore-2027-format-prize-pool-and-dates",
+     "url": "/pt-br/news/blast-premier-open-singapore-2027-format-prize-pool-and-dates/",
+     "title": "BLAST Premier Open Singapore 2027: 16 times, premiação de $1,250,000 e datas",
+     "summary": "A página oficial da BLAST sobre o Open Singapore 2027 lista 16 times, $1,250,000 em prêmios e as datas de 22 a 28 de março. Times, chave e formatos de partida ainda não foram publicados.",
+     "category": "Torneios",
+     "date": "2026-12-08T16:33:50Z",
+     "date_label": "08/12/2026",
+     "image": "/news-assets/img/blast-open-singapore-2027-sm.jpg",
+     "image_alt": "Gráfico: BLAST Premier Open Singapore 2027 – play-ins em 22 de março, playoffs em 26 de março, 16 times"
+    },
     {
      "slug": "iem-krakow-2027-format-prize-pool-and-dates",
      "url": "/pt-br/news/iem-krakow-2027-format-prize-pool-and-dates/",
@@ -140,17 +151,6 @@
      "date_label": "08/12/2026",
      "image": "/news-assets/img/pickem-sm.jpg",
      "image_alt": "Gráfico: Pick'Em dos playoffs do Singapore Major"
-    },
-    {
-     "slug": "singapore-major-playoffs-quarterfinals-preview",
-     "url": "/pt-br/news/singapore-major-playoffs-quarterfinals-preview/",
-     "title": "Playoffs do Singapore Major: calendário das quartas e previsões do modelo",
-     "summary": "Restam oito times no PGL Singapore Major 2026. As quartas acontecem em 10 e 11 de dezembro: veja os confrontos, os horários e a visão do modelo sobre cada série.",
-     "category": "Torneios",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08/12/2026",
-     "image": "/news-assets/img/quarterfinals-sm.jpg",
-     "image_alt": "Gráfico: quartas de final dos playoffs do Singapore Major com os quatro confrontos"
     }
    ]
   },
@@ -162,6 +162,17 @@
     "all_url": "/ru/news/"
    },
    "items": [
+    {
+     "slug": "blast-premier-open-singapore-2027-format-prize-pool-and-dates",
+     "url": "/ru/news/blast-premier-open-singapore-2027-format-prize-pool-and-dates/",
+     "title": "BLAST Premier Open Singapore 2027: 16 команд, призовой фонд $1,250,000 и даты",
+     "summary": "Страница турнира BLAST Open Singapore 2027 называет 16 команд, призовой фонд $1,250,000 и даты 22–28 марта. Участники, сетка и форматы матчей пока не опубликованы.",
+     "category": "Турниры",
+     "date": "2026-12-08T16:33:50Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/blast-open-singapore-2027-sm.jpg",
+     "image_alt": "Графика: BLAST Premier Open Singapore 2027 – плей-ины с 22 марта, плей-офф с 26 марта, 16 команд"
+    },
     {
      "slug": "iem-krakow-2027-format-prize-pool-and-dates",
      "url": "/ru/news/iem-krakow-2027-format-prize-pool-and-dates/",
@@ -216,17 +227,6 @@
      "date_label": "08.12.2026",
      "image": "/news-assets/img/pickem-sm.jpg",
      "image_alt": "Графика: Pick'Em плей-офф Singapore Major"
-    },
-    {
-     "slug": "singapore-major-playoffs-quarterfinals-preview",
-     "url": "/ru/news/singapore-major-playoffs-quarterfinals-preview/",
-     "title": "Плей-офф Singapore Major: расписание четвертьфиналов и прогнозы модели",
-     "summary": "На PGL Singapore Major 2026 осталось восемь команд. Четвертьфиналы пройдут 10 и 11 декабря: вот пары, время начала и взгляд модели на каждую серию.",
-     "category": "Турниры",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/quarterfinals-sm.jpg",
-     "image_alt": "Графика: четвертьфиналы плей-офф Singapore Major, четыре пары"
     }
    ]
   },
@@ -238,6 +238,17 @@
     "all_url": "/uk/news/"
    },
    "items": [
+    {
+     "slug": "blast-premier-open-singapore-2027-format-prize-pool-and-dates",
+     "url": "/uk/news/blast-premier-open-singapore-2027-format-prize-pool-and-dates/",
+     "title": "BLAST Premier Open Singapore 2027: 16 команд, призовий фонд $1,250,000 і дати",
+     "summary": "Сторінка турніру BLAST Open Singapore 2027 називає 16 команд, призовий фонд $1,250,000 і дати 22–28 березня. Учасники, сітка й формати матчів поки не опубліковані.",
+     "category": "Турніри",
+     "date": "2026-12-08T16:33:50Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/blast-open-singapore-2027-sm.jpg",
+     "image_alt": "Графіка: BLAST Premier Open Singapore 2027 – плей-іни з 22 березня, плей-оф з 26 березня, 16 команд"
+    },
     {
      "slug": "iem-krakow-2027-format-prize-pool-and-dates",
      "url": "/uk/news/iem-krakow-2027-format-prize-pool-and-dates/",
@@ -292,17 +303,6 @@
      "date_label": "08.12.2026",
      "image": "/news-assets/img/pickem-sm.jpg",
      "image_alt": "Графіка: Pick'Em плей-оф Singapore Major"
-    },
-    {
-     "slug": "singapore-major-playoffs-quarterfinals-preview",
-     "url": "/uk/news/singapore-major-playoffs-quarterfinals-preview/",
-     "title": "Плей-оф Singapore Major: розклад чвертьфіналів і прогнози моделі",
-     "summary": "На PGL Singapore Major 2026 лишилося вісім команд. Чвертьфінали відбудуться 10 і 11 грудня: ось пари, час початку та погляд моделі на кожну серію.",
-     "category": "Турніри",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/quarterfinals-sm.jpg",
-     "image_alt": "Графіка: чвертьфінали плей-оф Singapore Major, чотири пари"
     }
    ]
   },
@@ -314,6 +314,17 @@
     "all_url": "/pl/news/"
    },
    "items": [
+    {
+     "slug": "blast-premier-open-singapore-2027-format-prize-pool-and-dates",
+     "url": "/pl/news/blast-premier-open-singapore-2027-format-prize-pool-and-dates/",
+     "title": "BLAST Premier Open Singapore 2027: 16 drużyn, pula $1,250,000 i terminy",
+     "summary": "Strona wydarzenia BLAST o Open Singapore 2027 podaje 16 drużyn, pulę $1,250,000 i terminy 22–28 marca. Drużyny, drabinka i formaty meczów nie zostały jeszcze opublikowane.",
+     "category": "Turnieje",
+     "date": "2026-12-08T16:33:50Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/blast-open-singapore-2027-sm.jpg",
+     "image_alt": "Grafika: BLAST Premier Open Singapore 2027 – play-iny od 22 marca, play-off od 26 marca, 16 drużyn"
+    },
     {
      "slug": "iem-krakow-2027-format-prize-pool-and-dates",
      "url": "/pl/news/iem-krakow-2027-format-prize-pool-and-dates/",
@@ -368,17 +379,6 @@
      "date_label": "08.12.2026",
      "image": "/news-assets/img/pickem-sm.jpg",
      "image_alt": "Grafika: Pick'Em w playoffach Singapore Major"
-    },
-    {
-     "slug": "singapore-major-playoffs-quarterfinals-preview",
-     "url": "/pl/news/singapore-major-playoffs-quarterfinals-preview/",
-     "title": "Play-offy Singapore Major: terminarz ćwierćfinałów i prognozy modelu",
-     "summary": "Na PGL Singapore Major 2026 zostało osiem drużyn. Ćwierćfinały odbędą się 10 i 11 grudnia: oto pary, godziny rozpoczęcia i ocena modelu dla każdej serii.",
-     "category": "Turnieje",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/quarterfinals-sm.jpg",
-     "image_alt": "Grafika: ćwierćfinały playoffów Singapore Major, cztery pary"
     }
    ]
   },
@@ -390,6 +390,17 @@
     "all_url": "/de/news/"
    },
    "items": [
+    {
+     "slug": "blast-premier-open-singapore-2027-format-prize-pool-and-dates",
+     "url": "/de/news/blast-premier-open-singapore-2027-format-prize-pool-and-dates/",
+     "title": "BLAST Premier Open Singapore 2027: 16 Teams, $1,250,000 Preisgeld und Termine",
+     "summary": "Die BLAST-Eventseite zum Open Singapore 2027 nennt 16 Teams, $1,250,000 Preisgeld und die Termine 22.–28. März. Teams, Turnierbaum und Matchformate sind noch nicht veröffentlicht.",
+     "category": "Turniere",
+     "date": "2026-12-08T16:33:50Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/blast-open-singapore-2027-sm.jpg",
+     "image_alt": "Grafik: BLAST Premier Open Singapore 2027 – Play-ins ab 22. März, Playoffs ab 26. März, 16 Teams"
+    },
     {
      "slug": "iem-krakow-2027-format-prize-pool-and-dates",
      "url": "/de/news/iem-krakow-2027-format-prize-pool-and-dates/",
@@ -444,17 +455,6 @@
      "date_label": "08.12.2026",
      "image": "/news-assets/img/pickem-sm.jpg",
      "image_alt": "Grafik: Playoff-Pick'Em zum Singapore Major"
-    },
-    {
-     "slug": "singapore-major-playoffs-quarterfinals-preview",
-     "url": "/de/news/singapore-major-playoffs-quarterfinals-preview/",
-     "title": "Singapore Major Playoffs: Viertelfinal-Spielplan und Modellprognosen",
-     "summary": "Beim PGL Singapore Major 2026 sind noch acht Teams übrig. Die Viertelfinals laufen am 10. und 11. Dezember: hier die Paarungen, die Startzeiten und die Sicht des Modells auf jede Serie.",
-     "category": "Turniere",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/quarterfinals-sm.jpg",
-     "image_alt": "Grafik: Viertelfinale der Singapore-Major-Playoffs mit den vier Paarungen"
     }
    ]
   },
@@ -466,6 +466,17 @@
     "all_url": "/fr/news/"
    },
    "items": [
+    {
+     "slug": "blast-premier-open-singapore-2027-format-prize-pool-and-dates",
+     "url": "/fr/news/blast-premier-open-singapore-2027-format-prize-pool-and-dates/",
+     "title": "BLAST Premier Open Singapore 2027 : 16 équipes, dotation de $1,250,000 et dates",
+     "summary": "La page officielle de BLAST sur l'Open Singapore 2027 annonce 16 équipes, $1,250,000 de dotation et les dates du 22 au 28 mars. Les équipes, le tableau et les formats de match ne sont pas encore publiés.",
+     "category": "Tournois",
+     "date": "2026-12-08T16:33:50Z",
+     "date_label": "08/12/2026",
+     "image": "/news-assets/img/blast-open-singapore-2027-sm.jpg",
+     "image_alt": "Visuel : BLAST Premier Open Singapore 2027 – play-ins dès le 22 mars, playoffs dès le 26 mars, 16 équipes"
+    },
     {
      "slug": "iem-krakow-2027-format-prize-pool-and-dates",
      "url": "/fr/news/iem-krakow-2027-format-prize-pool-and-dates/",
@@ -520,17 +531,6 @@
      "date_label": "08/12/2026",
      "image": "/news-assets/img/pickem-sm.jpg",
      "image_alt": "Visuel : Pick'Em des playoffs du Singapore Major"
-    },
-    {
-     "slug": "singapore-major-playoffs-quarterfinals-preview",
-     "url": "/fr/news/singapore-major-playoffs-quarterfinals-preview/",
-     "title": "Playoffs du Singapore Major : calendrier des quarts et pronostics du modèle",
-     "summary": "Il reste huit équipes au PGL Singapore Major 2026. Les quarts ont lieu les 10 et 11 décembre : voici les affiches, les horaires et le regard du modèle sur chaque série.",
-     "category": "Tournois",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08/12/2026",
-     "image": "/news-assets/img/quarterfinals-sm.jpg",
-     "image_alt": "Visuel : quarts de finale des playoffs du Singapore Major, quatre affiches"
     }
    ]
   },
@@ -542,6 +542,17 @@
     "all_url": "/fi/news/"
    },
    "items": [
+    {
+     "slug": "blast-premier-open-singapore-2027-format-prize-pool-and-dates",
+     "url": "/fi/news/blast-premier-open-singapore-2027-format-prize-pool-and-dates/",
+     "title": "BLAST Premier Open Singapore 2027: 16 joukkuetta, $1,250,000 palkintopotti ja ajankohdat",
+     "summary": "BLASTin tapahtumasivu kertoo Open Singapore 2027 -turnauksesta: 16 joukkuetta, $1,250,000 palkintopotti ja ajankohta 22.–28. maaliskuuta. Joukkueita, kaaviota ja otteluformaatteja ei ole vielä julkaistu.",
+     "category": "Turnaukset",
+     "date": "2026-12-08T16:33:50Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/blast-open-singapore-2027-sm.jpg",
+     "image_alt": "Grafiikka: BLAST Premier Open Singapore 2027 – play-init 22. maaliskuuta, pudotuspelit 26. maaliskuuta, 16 joukkuetta"
+    },
     {
      "slug": "iem-krakow-2027-format-prize-pool-and-dates",
      "url": "/fi/news/iem-krakow-2027-format-prize-pool-and-dates/",
@@ -596,17 +607,6 @@
      "date_label": "08.12.2026",
      "image": "/news-assets/img/pickem-sm.jpg",
      "image_alt": "Grafiikka: Singapore Majorin pudotuspelien Pick'Em"
-    },
-    {
-     "slug": "singapore-major-playoffs-quarterfinals-preview",
-     "url": "/fi/news/singapore-major-playoffs-quarterfinals-preview/",
-     "title": "Singapore Majorin pudotuspelit: puolivälierien aikataulu ja mallin ennusteet",
-     "summary": "PGL Singapore Major 2026:ssa on jäljellä kahdeksan joukkuetta. Puolivälierät pelataan 10. ja 11. joulukuuta: tässä ottelaitokset, alkamisajat ja mallin näkemys jokaisesta sarjasta.",
-     "category": "Turnaukset",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/quarterfinals-sm.jpg",
-     "image_alt": "Grafiikka: Singapore Majorin pudotuspelien puolivälierät ja neljä paria"
     }
    ]
   }
