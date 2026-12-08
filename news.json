@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-08T10:59:43Z",
+ "generated": "2026-12-08T11:35:30Z",
  "langs": {
   "en": {
    "labels": {
@@ -17,7 +17,9 @@
      "summary": "If you predict the playoffs, some choices are easy and some are close to a coin flip. Here is the order the model puts the four quarterfinals in, from safest to riskiest.",
      "category": "Analysis",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "8 Dec 2026"
+     "date_label": "8 Dec 2026",
+     "image": "/news-assets/img/pickem-sm.jpg",
+     "image_alt": "Graphic: Playoffs Pick'Em for the Singapore Major"
     },
     {
      "slug": "singapore-major-playoffs-quarterfinals-preview",
@@ -26,7 +28,9 @@
      "summary": "Eight teams are left at the PGL Singapore Major 2026. The quarterfinals are on 10 and 11 December; here are the pairings, the start times and the model's view of each series.",
      "category": "Tournaments",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "8 Dec 2026"
+     "date_label": "8 Dec 2026",
+     "image": "/news-assets/img/quarterfinals-sm.jpg",
+     "image_alt": "Graphic: Singapore Major playoffs quarterfinals with the four pairings"
     },
     {
      "slug": "singapore-major-stage-3-biggest-upsets",
@@ -35,7 +39,9 @@
      "summary": "1win beating MOUZ was the result our model liked least in Stage 3. Here are the six biggest surprises.",
      "category": "Analysis",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "8 Dec 2026"
+     "date_label": "8 Dec 2026",
+     "image": "/news-assets/img/upsets-sm.jpg",
+     "image_alt": "Graphic: the biggest upsets of Stage 3 at the Singapore Major"
     },
     {
      "slug": "singapore-major-stage-3-final-day-recap",
@@ -44,7 +50,9 @@
      "summary": "The last day of Stage 3 was three matches with one prize each: a playoff spot. This is how 6 December went and how the eight quarterfinalists were decided.",
      "category": "Daily recap",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "8 Dec 2026"
+     "date_label": "8 Dec 2026",
+     "image": "/news-assets/img/recap-sm.jpg",
+     "image_alt": "Graphic: Stage 3 final day recap, 6 December"
     }
    ]
   },
@@ -63,7 +71,9 @@
      "summary": "Se você palpita os playoffs, algumas escolhas são fáceis e outras ficam perto de cara ou coroa. Esta é a ordem das quatro quartas segundo o modelo, da mais segura à mais arriscada.",
      "category": "Análises",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08/12/2026"
+     "date_label": "08/12/2026",
+     "image": "/news-assets/img/pickem-sm.jpg",
+     "image_alt": "Gráfico: Pick'Em dos playoffs do Singapore Major"
     },
     {
      "slug": "singapore-major-playoffs-quarterfinals-preview",
@@ -72,7 +82,9 @@
      "summary": "Restam oito times no PGL Singapore Major 2026. As quartas acontecem em 10 e 11 de dezembro: veja os confrontos, os horários e a visão do modelo sobre cada série.",
      "category": "Torneios",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08/12/2026"
+     "date_label": "08/12/2026",
+     "image": "/news-assets/img/quarterfinals-sm.jpg",
+     "image_alt": "Gráfico: quartas de final dos playoffs do Singapore Major com os quatro confrontos"
     },
     {
      "slug": "singapore-major-stage-3-biggest-upsets",
@@ -81,7 +93,9 @@
      "summary": "1win vencer MOUZ foi o resultado de que nosso modelo menos gostou no Stage 3. Aqui estão as seis maiores surpresas.",
      "category": "Análises",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08/12/2026"
+     "date_label": "08/12/2026",
+     "image": "/news-assets/img/upsets-sm.jpg",
+     "image_alt": "Gráfico: as maiores zebras da Fase 3 do Singapore Major"
     },
     {
      "slug": "singapore-major-stage-3-final-day-recap",
@@ -90,7 +104,9 @@
      "summary": "O último dia do Stage 3 teve três partidas com um prêmio: a vaga nos playoffs. Veja como foi o dia 6 de dezembro e como os oito times das quartas foram definidos.",
      "category": "Resumo do dia",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08/12/2026"
+     "date_label": "08/12/2026",
+     "image": "/news-assets/img/recap-sm.jpg",
+     "image_alt": "Gráfico: resumo do último dia da Fase 3, 6 de dezembro"
     }
    ]
   },
@@ -109,7 +125,9 @@
      "summary": "Если вы прогнозируете плей-офф, одни выборы просты, а другие близки к подбрасыванию монеты. Вот порядок четырёх четвертьфиналов по модели: от самого надёжного к самому рискованному.",
      "category": "Аналитика",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/pickem-sm.jpg",
+     "image_alt": "Графика: Pick'Em плей-офф Singapore Major"
     },
     {
      "slug": "singapore-major-playoffs-quarterfinals-preview",
@@ -118,7 +136,9 @@
      "summary": "На PGL Singapore Major 2026 осталось восемь команд. Четвертьфиналы пройдут 10 и 11 декабря: вот пары, время начала и взгляд модели на каждую серию.",
      "category": "Турниры",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/quarterfinals-sm.jpg",
+     "image_alt": "Графика: четвертьфиналы плей-офф Singapore Major, четыре пары"
     },
     {
      "slug": "singapore-major-stage-3-biggest-upsets",
@@ -127,7 +147,9 @@
      "summary": "Победа 1win над MOUZ — результат, который наша модель в Stage 3 считала наименее вероятным. Вот шесть самых больших сюрпризов.",
      "category": "Аналитика",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/upsets-sm.jpg",
+     "image_alt": "Графика: главные сенсации 3-й стадии Singapore Major"
     },
     {
      "slug": "singapore-major-stage-3-final-day-recap",
@@ -136,7 +158,9 @@
      "summary": "Последний день Stage 3 — три матча с одним призом: местом в плей-офф. Вот как прошло 6 декабря и как определились восемь четвертьфиналистов.",
      "category": "Итоги дня",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/recap-sm.jpg",
+     "image_alt": "Графика: итоги заключительного дня 3-й стадии, 6 декабря"
     }
    ]
   },
@@ -155,7 +179,9 @@
      "summary": "Якщо ви прогнозуєте плей-оф, одні вибори легкі, а інші близькі до підкидання монети. Ось порядок чотирьох чвертьфіналів за моделлю: від найнадійнішого до найризикованішого.",
      "category": "Аналітика",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/pickem-sm.jpg",
+     "image_alt": "Графіка: Pick'Em плей-оф Singapore Major"
     },
     {
      "slug": "singapore-major-playoffs-quarterfinals-preview",
@@ -164,7 +190,9 @@
      "summary": "На PGL Singapore Major 2026 лишилося вісім команд. Чвертьфінали відбудуться 10 і 11 грудня: ось пари, час початку та погляд моделі на кожну серію.",
      "category": "Турніри",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/quarterfinals-sm.jpg",
+     "image_alt": "Графіка: чвертьфінали плей-оф Singapore Major, чотири пари"
     },
     {
      "slug": "singapore-major-stage-3-biggest-upsets",
@@ -173,7 +201,9 @@
      "summary": "Перемога 1win над MOUZ — результат, який наша модель у Stage 3 вважала найменш імовірним. Ось шість найбільших сюрпризів.",
      "category": "Аналітика",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/upsets-sm.jpg",
+     "image_alt": "Графіка: найбільші сенсації 3-ї стадії Singapore Major"
     },
     {
      "slug": "singapore-major-stage-3-final-day-recap",
@@ -182,7 +212,9 @@
      "summary": "Останній день Stage 3 — три матчі з однією нагородою: місцем у плей-оф. Ось як минуло 6 грудня й як визначилися вісім чвертьфіналістів.",
      "category": "Підсумки дня",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/recap-sm.jpg",
+     "image_alt": "Графіка: підсумки завершального дня 3-ї стадії, 6 грудня"
     }
    ]
   },
@@ -201,7 +233,9 @@
      "summary": "Jeśli typujesz play-offy, jedne wybory są łatwe, a inne bliskie rzutowi monetą. Oto kolejność czterech ćwierćfinałów według modelu: od najbezpieczniejszego do najbardziej ryzykownego.",
      "category": "Analizy",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/pickem-sm.jpg",
+     "image_alt": "Grafika: Pick'Em w playoffach Singapore Major"
     },
     {
      "slug": "singapore-major-playoffs-quarterfinals-preview",
@@ -210,7 +244,9 @@
      "summary": "Na PGL Singapore Major 2026 zostało osiem drużyn. Ćwierćfinały odbędą się 10 i 11 grudnia: oto pary, godziny rozpoczęcia i ocena modelu dla każdej serii.",
      "category": "Turnieje",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/quarterfinals-sm.jpg",
+     "image_alt": "Grafika: ćwierćfinały playoffów Singapore Major, cztery pary"
     },
     {
      "slug": "singapore-major-stage-3-biggest-upsets",
@@ -219,7 +255,9 @@
      "summary": "Wygrana 1win z MOUZ to wynik, który nasz model w Stage 3 lubił najmniej. Oto sześć największych niespodzianek.",
      "category": "Analizy",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/upsets-sm.jpg",
+     "image_alt": "Grafika: największe niespodzianki fazy 3 Singapore Major"
     },
     {
      "slug": "singapore-major-stage-3-final-day-recap",
@@ -228,7 +266,9 @@
      "summary": "Ostatni dzień Stage 3 to trzy mecze z jedną nagrodą: miejscem w play-offach. Tak minął 6 grudnia i tak wyłoniono ośmiu ćwierćfinalistów.",
      "category": "Podsumowanie dnia",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/recap-sm.jpg",
+     "image_alt": "Grafika: podsumowanie ostatniego dnia fazy 3, 6 grudnia"
     }
    ]
   },
@@ -247,7 +287,9 @@
      "summary": "Wer die Playoffs tippt, hat einfache Entscheidungen und solche nahe am Münzwurf. Hier die Reihenfolge der vier Viertelfinals laut Modell, vom sichersten zum riskantesten.",
      "category": "Analysen",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/pickem-sm.jpg",
+     "image_alt": "Grafik: Playoff-Pick'Em zum Singapore Major"
     },
     {
      "slug": "singapore-major-playoffs-quarterfinals-preview",
@@ -256,7 +298,9 @@
      "summary": "Beim PGL Singapore Major 2026 sind noch acht Teams übrig. Die Viertelfinals laufen am 10. und 11. Dezember: hier die Paarungen, die Startzeiten und die Sicht des Modells auf jede Serie.",
      "category": "Turniere",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/quarterfinals-sm.jpg",
+     "image_alt": "Grafik: Viertelfinale der Singapore-Major-Playoffs mit den vier Paarungen"
     },
     {
      "slug": "singapore-major-stage-3-biggest-upsets",
@@ -265,7 +309,9 @@
      "summary": "1win gegen MOUZ war das Ergebnis, das unser Modell in Stage 3 am wenigsten erwartete. Hier die sechs größten Überraschungen.",
      "category": "Analysen",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/upsets-sm.jpg",
+     "image_alt": "Grafik: die größten Überraschungen der Stage 3 beim Singapore Major"
     },
     {
      "slug": "singapore-major-stage-3-final-day-recap",
@@ -274,7 +320,9 @@
      "summary": "Der letzte Tag von Stage 3 bestand aus drei Spielen mit einem Preis: dem Playoff-Platz. So lief der 6. Dezember und so wurden die acht Viertelfinalisten ermittelt.",
      "category": "Tagesrückblick",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/recap-sm.jpg",
+     "image_alt": "Grafik: Rückblick auf den letzten Tag der Stage 3, 6. Dezember"
     }
    ]
   },
@@ -293,7 +341,9 @@
      "summary": "Si vous pronostiquez les playoffs, certains choix sont faciles et d'autres proches du pile ou face. Voici l'ordre des quatre quarts selon le modèle, du plus sûr au plus risqué.",
      "category": "Analyses",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08/12/2026"
+     "date_label": "08/12/2026",
+     "image": "/news-assets/img/pickem-sm.jpg",
+     "image_alt": "Visuel : Pick'Em des playoffs du Singapore Major"
     },
     {
      "slug": "singapore-major-playoffs-quarterfinals-preview",
@@ -302,7 +352,9 @@
      "summary": "Il reste huit équipes au PGL Singapore Major 2026. Les quarts ont lieu les 10 et 11 décembre : voici les affiches, les horaires et le regard du modèle sur chaque série.",
      "category": "Tournois",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08/12/2026"
+     "date_label": "08/12/2026",
+     "image": "/news-assets/img/quarterfinals-sm.jpg",
+     "image_alt": "Visuel : quarts de finale des playoffs du Singapore Major, quatre affiches"
     },
     {
      "slug": "singapore-major-stage-3-biggest-upsets",
@@ -311,7 +363,9 @@
      "summary": "1win battant MOUZ est le résultat que notre modèle aimait le moins au Stage 3. Voici les six plus grosses surprises.",
      "category": "Analyses",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08/12/2026"
+     "date_label": "08/12/2026",
+     "image": "/news-assets/img/upsets-sm.jpg",
+     "image_alt": "Visuel : les plus grosses surprises de la Stage 3 du Singapore Major"
     },
     {
      "slug": "singapore-major-stage-3-final-day-recap",
@@ -320,7 +374,9 @@
      "summary": "Le dernier jour du Stage 3, ce sont trois matchs avec un seul prix : une place en playoffs. Voici comment s'est passé le 6 décembre et comment les huit quarts de finalistes ont été fixés.",
      "category": "Résumé du jour",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08/12/2026"
+     "date_label": "08/12/2026",
+     "image": "/news-assets/img/recap-sm.jpg",
+     "image_alt": "Visuel : bilan de la dernière journée de la Stage 3, 6 décembre"
     }
    ]
   },
@@ -339,7 +395,9 @@
      "summary": "Jos ennustat pudotuspelit, osa valinnoista on helppoja ja osa lähellä kolikonheittoa. Tässä neljän puolivälierän järjestys mallin mukaan, varmimmasta riskialtteimpaan.",
      "category": "Analyysit",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/pickem-sm.jpg",
+     "image_alt": "Grafiikka: Singapore Majorin pudotuspelien Pick'Em"
     },
     {
      "slug": "singapore-major-playoffs-quarterfinals-preview",
@@ -348,7 +406,9 @@
      "summary": "PGL Singapore Major 2026:ssa on jäljellä kahdeksan joukkuetta. Puolivälierät pelataan 10. ja 11. joulukuuta: tässä ottelaitokset, alkamisajat ja mallin näkemys jokaisesta sarjasta.",
      "category": "Turnaukset",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/quarterfinals-sm.jpg",
+     "image_alt": "Grafiikka: Singapore Majorin pudotuspelien puolivälierät ja neljä paria"
     },
     {
      "slug": "singapore-major-stage-3-biggest-upsets",
@@ -357,7 +417,9 @@
      "summary": "1win voitti joukkueen MOUZ: tätä tulosta mallimme piti Stage 3:ssa epätodennäköisimpänä. Tässä kuusi suurinta yllätystä.",
      "category": "Analyysit",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/upsets-sm.jpg",
+     "image_alt": "Grafiikka: Singapore Majorin vaiheen 3 suurimmat yllätykset"
     },
     {
      "slug": "singapore-major-stage-3-final-day-recap",
@@ -366,7 +428,9 @@
      "summary": "Stage 3:n viimeisenä päivänä pelattiin kolme ottelua, joissa palkintona oli yksi paikka pudotuspeleissä. Näin 6. joulukuuta eteni ja näin kahdeksan puolivälieräjoukkuetta ratkesi.",
      "category": "Päiväkatsaus",
      "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026"
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/recap-sm.jpg",
+     "image_alt": "Grafiikka: vaiheen 3 viimeisen päivän yhteenveto, 6. joulukuuta"
     }
    ]
   }
