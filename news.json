@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-08T11:55:50Z",
+ "generated": "2026-12-08T13:19:42Z",
  "langs": {
   "en": {
    "labels": {
@@ -10,6 +10,39 @@
     "all_url": "/news/"
    },
    "items": [
+    {
+     "slug": "cs2-tournaments-after-the-singapore-major",
+     "url": "/news/cs2-tournaments-after-the-singapore-major/",
+     "title": "CS2 After the Singapore Major: The Tournaments Announced for 2027",
+     "summary": "The Major ends on 13 December, but the calendar does not stop. These are the tournaments the organisers have announced for 2027, with dates as precise as the organisers made them.",
+     "category": "Tournaments",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "8 Dec 2026",
+     "image": "/news-assets/img/tournaments-sm.jpg",
+     "image_alt": "Graphic: CS2 tournaments of 2027 after the Singapore Major"
+    },
+    {
+     "slug": "singapore-major-bracket-analysis",
+     "url": "/news/singapore-major-bracket-analysis/",
+     "title": "Bracket Analysis: Which Playoff Path Is the Hardest at the Singapore Major?",
+     "summary": "A bracket is a set of paths. With the rating model behind our predictions page we look at which quarterfinals are close, which are not and where the favourites could meet.",
+     "category": "Analysis",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "8 Dec 2026",
+     "image": "/news-assets/img/bracket-sm.jpg",
+     "image_alt": "Graphic: analysis of the Singapore Major playoff bracket"
+    },
+    {
+     "slug": "singapore-major-title-odds-model",
+     "url": "/news/singapore-major-title-odds-model/",
+     "title": "Who Wins the Singapore Major? Title Probabilities From Our Model",
+     "summary": "With eight teams left, our model gives Team Vitality 51.1% to win the Major and FURIA 30.2%. This is how the numbers are made and what they leave out.",
+     "category": "Analysis",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "8 Dec 2026",
+     "image": "/news-assets/img/odds-sm.jpg",
+     "image_alt": "Graphic: model forecast of title odds for the Singapore Major"
+    },
     {
      "slug": "singapore-major-playoffs-pickem-analysis",
      "url": "/news/singapore-major-playoffs-pickem-analysis/",
@@ -42,17 +75,6 @@
      "date_label": "8 Dec 2026",
      "image": "/news-assets/img/upsets-sm.jpg",
      "image_alt": "Graphic: the biggest upsets of Stage 3 at the Singapore Major"
-    },
-    {
-     "slug": "singapore-major-stage-3-final-day-recap",
-     "url": "/news/singapore-major-stage-3-final-day-recap/",
-     "title": "Singapore Major Stage 3, Day 5 Recap: Who Joined the Playoffs",
-     "summary": "The last day of Stage 3 was three matches with one prize each: a playoff spot. This is how 6 December went and how the eight quarterfinalists were decided.",
-     "category": "Daily recap",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "8 Dec 2026",
-     "image": "/news-assets/img/recap-sm.jpg",
-     "image_alt": "Graphic: Stage 3 final day recap, 6 December"
     }
    ]
   },
@@ -64,6 +86,39 @@
     "all_url": "/pt-br/news/"
    },
    "items": [
+    {
+     "slug": "cs2-tournaments-after-the-singapore-major",
+     "url": "/pt-br/news/cs2-tournaments-after-the-singapore-major/",
+     "title": "CS2 depois do Singapore Major: os torneios anunciados para 2027",
+     "summary": "O Major termina em 13 de dezembro, mas o calendário não para. Estes são os torneios que os organizadores anunciaram para 2027, com datas tão precisas quanto as que eles divulgaram.",
+     "category": "Torneios",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08/12/2026",
+     "image": "/news-assets/img/tournaments-sm.jpg",
+     "image_alt": "Gráfico: torneios de CS2 em 2027 depois do Singapore Major"
+    },
+    {
+     "slug": "singapore-major-bracket-analysis",
+     "url": "/pt-br/news/singapore-major-bracket-analysis/",
+     "title": "Análise da chave: qual é o caminho mais difícil nos playoffs do Singapore Major?",
+     "summary": "Uma chave é um conjunto de caminhos. Com o modelo por trás da nossa página de previsões, vemos quais quartas são parelhas, quais não são e onde os favoritos podem se encontrar.",
+     "category": "Análises",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08/12/2026",
+     "image": "/news-assets/img/bracket-sm.jpg",
+     "image_alt": "Gráfico: análise da chave dos playoffs do Singapore Major"
+    },
+    {
+     "slug": "singapore-major-title-odds-model",
+     "url": "/pt-br/news/singapore-major-title-odds-model/",
+     "title": "Quem vence o Singapore Major? As probabilidades de título do nosso modelo",
+     "summary": "Com oito times restantes, nosso modelo dá 51,1% de chance de título à Team Vitality e 30,2% à FURIA. Veja como os números são feitos e o que eles deixam de fora.",
+     "category": "Análises",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08/12/2026",
+     "image": "/news-assets/img/odds-sm.jpg",
+     "image_alt": "Gráfico: previsão do modelo para o título do Singapore Major"
+    },
     {
      "slug": "singapore-major-playoffs-pickem-analysis",
      "url": "/pt-br/news/singapore-major-playoffs-pickem-analysis/",
@@ -96,17 +151,6 @@
      "date_label": "08/12/2026",
      "image": "/news-assets/img/upsets-sm.jpg",
      "image_alt": "Gráfico: as maiores zebras da Fase 3 do Singapore Major"
-    },
-    {
-     "slug": "singapore-major-stage-3-final-day-recap",
-     "url": "/pt-br/news/singapore-major-stage-3-final-day-recap/",
-     "title": "Singapore Major, Stage 3, dia 5: quem entrou nos playoffs",
-     "summary": "O último dia do Stage 3 teve três partidas com um prêmio: a vaga nos playoffs. Veja como foi o dia 6 de dezembro e como os oito times das quartas foram definidos.",
-     "category": "Resumo do dia",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08/12/2026",
-     "image": "/news-assets/img/recap-sm.jpg",
-     "image_alt": "Gráfico: resumo do último dia da Fase 3, 6 de dezembro"
     }
    ]
   },
@@ -118,6 +162,39 @@
     "all_url": "/ru/news/"
    },
    "items": [
+    {
+     "slug": "cs2-tournaments-after-the-singapore-major",
+     "url": "/ru/news/cs2-tournaments-after-the-singapore-major/",
+     "title": "CS2 после Singapore Major: турниры, объявленные на 2027 год",
+     "summary": "Major завершается 13 декабря, но календарь не останавливается. Вот турниры, которые организаторы объявили на 2027 год, с датами настолько точными, насколько их назвали организаторы.",
+     "category": "Турниры",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/tournaments-sm.jpg",
+     "image_alt": "Графика: турниры CS2 в 2027 году после Singapore Major"
+    },
+    {
+     "slug": "singapore-major-bracket-analysis",
+     "url": "/ru/news/singapore-major-bracket-analysis/",
+     "title": "Анализ сетки: какой путь в плей-офф Singapore Major самый трудный?",
+     "summary": "Сетка — это набор путей. С помощью модели со страницы прогнозов смотрим, какие четвертьфиналы равны, какие нет и где могут встретиться фавориты.",
+     "category": "Аналитика",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/bracket-sm.jpg",
+     "image_alt": "Графика: разбор сетки плей-офф Singapore Major"
+    },
+    {
+     "slug": "singapore-major-title-odds-model",
+     "url": "/ru/news/singapore-major-title-odds-model/",
+     "title": "Кто выиграет Singapore Major? Вероятности титула по нашей модели",
+     "summary": "Осталось восемь команд: модель даёт Team Vitality 51,1% на победу в Major, а FURIA — 30,2%. Вот как получаются эти числа и чего они не учитывают.",
+     "category": "Аналитика",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/odds-sm.jpg",
+     "image_alt": "Графика: прогноз модели на титул Singapore Major"
+    },
     {
      "slug": "singapore-major-playoffs-pickem-analysis",
      "url": "/ru/news/singapore-major-playoffs-pickem-analysis/",
@@ -150,17 +227,6 @@
      "date_label": "08.12.2026",
      "image": "/news-assets/img/upsets-sm.jpg",
      "image_alt": "Графика: главные сенсации 3-й стадии Singapore Major"
-    },
-    {
-     "slug": "singapore-major-stage-3-final-day-recap",
-     "url": "/ru/news/singapore-major-stage-3-final-day-recap/",
-     "title": "Singapore Major, Stage 3, день 5: кто попал в плей-офф",
-     "summary": "Последний день Stage 3 — три матча с одним призом: местом в плей-офф. Вот как прошло 6 декабря и как определились восемь четвертьфиналистов.",
-     "category": "Итоги дня",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/recap-sm.jpg",
-     "image_alt": "Графика: итоги заключительного дня 3-й стадии, 6 декабря"
     }
    ]
   },
@@ -172,6 +238,39 @@
     "all_url": "/uk/news/"
    },
    "items": [
+    {
+     "slug": "cs2-tournaments-after-the-singapore-major",
+     "url": "/uk/news/cs2-tournaments-after-the-singapore-major/",
+     "title": "CS2 після Singapore Major: турніри, оголошені на 2027 рік",
+     "summary": "Major завершується 13 грудня, але календар не зупиняється. Ось турніри, які організатори оголосили на 2027 рік, із датами настільки точними, наскільки їх назвали організатори.",
+     "category": "Турніри",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/tournaments-sm.jpg",
+     "image_alt": "Графіка: турніри CS2 у 2027 році після Singapore Major"
+    },
+    {
+     "slug": "singapore-major-bracket-analysis",
+     "url": "/uk/news/singapore-major-bracket-analysis/",
+     "title": "Аналіз сітки: який шлях плей-оф Singapore Major найважчий?",
+     "summary": "Сітка — це набір шляхів. За допомогою моделі зі сторінки прогнозів дивимося, які чвертьфінали рівні, які ні та де можуть зустрітися фаворити.",
+     "category": "Аналітика",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/bracket-sm.jpg",
+     "image_alt": "Графіка: розбір сітки плей-оф Singapore Major"
+    },
+    {
+     "slug": "singapore-major-title-odds-model",
+     "url": "/uk/news/singapore-major-title-odds-model/",
+     "title": "Хто виграє Singapore Major? Імовірності титулу за нашою моделлю",
+     "summary": "Лишилося вісім команд: модель дає Team Vitality 51,1% на перемогу в Major, а FURIA — 30,2%. Ось як ці числа виходять і чого вони не враховують.",
+     "category": "Аналітика",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/odds-sm.jpg",
+     "image_alt": "Графіка: прогноз моделі на титул Singapore Major"
+    },
     {
      "slug": "singapore-major-playoffs-pickem-analysis",
      "url": "/uk/news/singapore-major-playoffs-pickem-analysis/",
@@ -204,17 +303,6 @@
      "date_label": "08.12.2026",
      "image": "/news-assets/img/upsets-sm.jpg",
      "image_alt": "Графіка: найбільші сенсації 3-ї стадії Singapore Major"
-    },
-    {
-     "slug": "singapore-major-stage-3-final-day-recap",
-     "url": "/uk/news/singapore-major-stage-3-final-day-recap/",
-     "title": "Singapore Major, Stage 3, день 5: хто потрапив у плей-оф",
-     "summary": "Останній день Stage 3 — три матчі з однією нагородою: місцем у плей-оф. Ось як минуло 6 грудня й як визначилися вісім чвертьфіналістів.",
-     "category": "Підсумки дня",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/recap-sm.jpg",
-     "image_alt": "Графіка: підсумки завершального дня 3-ї стадії, 6 грудня"
     }
    ]
   },
@@ -226,6 +314,39 @@
     "all_url": "/pl/news/"
    },
    "items": [
+    {
+     "slug": "cs2-tournaments-after-the-singapore-major",
+     "url": "/pl/news/cs2-tournaments-after-the-singapore-major/",
+     "title": "CS2 po Singapore Major: turnieje ogłoszone na 2027 rok",
+     "summary": "Major kończy się 13 grudnia, ale kalendarz się nie zatrzymuje. Oto turnieje ogłoszone przez organizatorów na 2027 rok, z datami tak dokładnymi, jak podali organizatorzy.",
+     "category": "Turnieje",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/tournaments-sm.jpg",
+     "image_alt": "Grafika: turnieje CS2 w 2027 roku po Singapore Major"
+    },
+    {
+     "slug": "singapore-major-bracket-analysis",
+     "url": "/pl/news/singapore-major-bracket-analysis/",
+     "title": "Analiza drabinki: która ścieżka w play-offach Singapore Major jest najtrudniejsza?",
+     "summary": "Drabinka to zbiór ścieżek. Modelem ze strony prognoz sprawdzamy, które ćwierćfinały są wyrównane, które nie i gdzie mogą się spotkać faworyci.",
+     "category": "Analizy",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/bracket-sm.jpg",
+     "image_alt": "Grafika: analiza drabinki playoffów Singapore Major"
+    },
+    {
+     "slug": "singapore-major-title-odds-model",
+     "url": "/pl/news/singapore-major-title-odds-model/",
+     "title": "Kto wygra Singapore Major? Szanse na tytuł według naszego modelu",
+     "summary": "Zostało osiem drużyn: model daje Team Vitality 51,1% na zwycięstwo w Major, a FURIA 30,2%. Tak powstają te liczby i tego nie uwzględniają.",
+     "category": "Analizy",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/odds-sm.jpg",
+     "image_alt": "Grafika: prognoza modelu na tytuł Singapore Major"
+    },
     {
      "slug": "singapore-major-playoffs-pickem-analysis",
      "url": "/pl/news/singapore-major-playoffs-pickem-analysis/",
@@ -258,17 +379,6 @@
      "date_label": "08.12.2026",
      "image": "/news-assets/img/upsets-sm.jpg",
      "image_alt": "Grafika: największe niespodzianki fazy 3 Singapore Major"
-    },
-    {
-     "slug": "singapore-major-stage-3-final-day-recap",
-     "url": "/pl/news/singapore-major-stage-3-final-day-recap/",
-     "title": "Singapore Major, Stage 3, dzień 5: kto wszedł do play-offów",
-     "summary": "Ostatni dzień Stage 3 to trzy mecze z jedną nagrodą: miejscem w play-offach. Tak minął 6 grudnia i tak wyłoniono ośmiu ćwierćfinalistów.",
-     "category": "Podsumowanie dnia",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/recap-sm.jpg",
-     "image_alt": "Grafika: podsumowanie ostatniego dnia fazy 3, 6 grudnia"
     }
    ]
   },
@@ -280,6 +390,39 @@
     "all_url": "/de/news/"
    },
    "items": [
+    {
+     "slug": "cs2-tournaments-after-the-singapore-major",
+     "url": "/de/news/cs2-tournaments-after-the-singapore-major/",
+     "title": "CS2 nach dem Singapore Major: Die für 2027 angekündigten Turniere",
+     "summary": "Das Major endet am 13. Dezember, doch der Kalender steht nicht still. Das sind die Turniere, die die Veranstalter für 2027 angekündigt haben, mit so genauen Terminen, wie sie genannt wurden.",
+     "category": "Turniere",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/tournaments-sm.jpg",
+     "image_alt": "Grafik: CS2-Turniere 2027 nach dem Singapore Major"
+    },
+    {
+     "slug": "singapore-major-bracket-analysis",
+     "url": "/de/news/singapore-major-bracket-analysis/",
+     "title": "Bracket-Analyse: Welcher Playoff-Weg beim Singapore Major ist der schwerste?",
+     "summary": "Ein Bracket ist eine Menge von Wegen. Mit dem Ratingmodell hinter unserer Prognoseseite prüfen wir, welche Viertelfinals eng sind, welche nicht und wo die Favoriten aufeinandertreffen könnten.",
+     "category": "Analysen",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/bracket-sm.jpg",
+     "image_alt": "Grafik: Analyse des Playoff-Baums beim Singapore Major"
+    },
+    {
+     "slug": "singapore-major-title-odds-model",
+     "url": "/de/news/singapore-major-title-odds-model/",
+     "title": "Wer gewinnt das Singapore Major? Titelwahrscheinlichkeiten unseres Modells",
+     "summary": "Mit acht verbleibenden Teams gibt unser Modell Team Vitality 51,1 % auf den Major-Titel und FURIA 30,2 %. So entstehen die Zahlen und das lassen sie aus.",
+     "category": "Analysen",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/odds-sm.jpg",
+     "image_alt": "Grafik: Modellprognose zu den Titelchancen beim Singapore Major"
+    },
     {
      "slug": "singapore-major-playoffs-pickem-analysis",
      "url": "/de/news/singapore-major-playoffs-pickem-analysis/",
@@ -312,17 +455,6 @@
      "date_label": "08.12.2026",
      "image": "/news-assets/img/upsets-sm.jpg",
      "image_alt": "Grafik: die größten Überraschungen der Stage 3 beim Singapore Major"
-    },
-    {
-     "slug": "singapore-major-stage-3-final-day-recap",
-     "url": "/de/news/singapore-major-stage-3-final-day-recap/",
-     "title": "Singapore Major, Stage 3, Tag 5: Wer in die Playoffs einzog",
-     "summary": "Der letzte Tag von Stage 3 bestand aus drei Spielen mit einem Preis: dem Playoff-Platz. So lief der 6. Dezember und so wurden die acht Viertelfinalisten ermittelt.",
-     "category": "Tagesrückblick",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/recap-sm.jpg",
-     "image_alt": "Grafik: Rückblick auf den letzten Tag der Stage 3, 6. Dezember"
     }
    ]
   },
@@ -334,6 +466,39 @@
     "all_url": "/fr/news/"
    },
    "items": [
+    {
+     "slug": "cs2-tournaments-after-the-singapore-major",
+     "url": "/fr/news/cs2-tournaments-after-the-singapore-major/",
+     "title": "Le CS2 après le Singapore Major : les tournois annoncés pour 2027",
+     "summary": "Le Major s'achève le 13 décembre, mais le calendrier ne s'arrête pas. Voici les tournois annoncés par les organisateurs pour 2027, avec des dates aussi précises que celles qu'ils ont données.",
+     "category": "Tournois",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08/12/2026",
+     "image": "/news-assets/img/tournaments-sm.jpg",
+     "image_alt": "Visuel : tournois CS2 de 2027 après le Singapore Major"
+    },
+    {
+     "slug": "singapore-major-bracket-analysis",
+     "url": "/fr/news/singapore-major-bracket-analysis/",
+     "title": "Analyse du tableau : quel chemin est le plus dur aux playoffs du Singapore Major ?",
+     "summary": "Un tableau est un ensemble de chemins. Avec le modèle derrière notre page de pronostics, nous voyons quels quarts sont serrés, lesquels ne le sont pas et où les favoris pourraient se croiser.",
+     "category": "Analyses",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08/12/2026",
+     "image": "/news-assets/img/bracket-sm.jpg",
+     "image_alt": "Visuel : analyse du tableau des playoffs du Singapore Major"
+    },
+    {
+     "slug": "singapore-major-title-odds-model",
+     "url": "/fr/news/singapore-major-title-odds-model/",
+     "title": "Qui gagne le Singapore Major ? Les probabilités de titre de notre modèle",
+     "summary": "Avec huit équipes restantes, notre modèle donne Team Vitality à 51,1 % pour gagner le Major et FURIA à 30,2 %. Voici comment les chiffres sont produits et ce qu'ils ignorent.",
+     "category": "Analyses",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08/12/2026",
+     "image": "/news-assets/img/odds-sm.jpg",
+     "image_alt": "Visuel : prévision du modèle pour le titre du Singapore Major"
+    },
     {
      "slug": "singapore-major-playoffs-pickem-analysis",
      "url": "/fr/news/singapore-major-playoffs-pickem-analysis/",
@@ -366,17 +531,6 @@
      "date_label": "08/12/2026",
      "image": "/news-assets/img/upsets-sm.jpg",
      "image_alt": "Visuel : les plus grosses surprises de la Stage 3 du Singapore Major"
-    },
-    {
-     "slug": "singapore-major-stage-3-final-day-recap",
-     "url": "/fr/news/singapore-major-stage-3-final-day-recap/",
-     "title": "Singapore Major, Stage 3, jour 5 : qui a rejoint les playoffs",
-     "summary": "Le dernier jour du Stage 3, ce sont trois matchs avec un seul prix : une place en playoffs. Voici comment s'est passé le 6 décembre et comment les huit quarts de finalistes ont été fixés.",
-     "category": "Résumé du jour",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08/12/2026",
-     "image": "/news-assets/img/recap-sm.jpg",
-     "image_alt": "Visuel : bilan de la dernière journée de la Stage 3, 6 décembre"
     }
    ]
   },
@@ -388,6 +542,39 @@
     "all_url": "/fi/news/"
    },
    "items": [
+    {
+     "slug": "cs2-tournaments-after-the-singapore-major",
+     "url": "/fi/news/cs2-tournaments-after-the-singapore-major/",
+     "title": "CS2 Singapore Majorin jälkeen: vuodelle 2027 ilmoitetut turnaukset",
+     "summary": "Major päättyy 13. joulukuuta, mutta kalenteri ei pysähdy. Tässä turnaukset, jotka järjestäjät ovat ilmoittaneet vuodelle 2027, päivämäärillä, jotka ovat yhtä tarkkoja kuin järjestäjien ilmoittamat.",
+     "category": "Turnaukset",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/tournaments-sm.jpg",
+     "image_alt": "Grafiikka: CS2-turnaukset vuonna 2027 Singapore Majorin jälkeen"
+    },
+    {
+     "slug": "singapore-major-bracket-analysis",
+     "url": "/fi/news/singapore-major-bracket-analysis/",
+     "title": "Pudotuspelipuun analyysi: mikä polku Singapore Majorissa on vaikein?",
+     "summary": "Pudotuspelipuu on joukko polkuja. Ennustesivun takana olevalla mallilla katsomme, mitkä puolivälierät ovat tasaisia, mitkä eivät ja missä suosikit voivat kohdata.",
+     "category": "Analyysit",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/bracket-sm.jpg",
+     "image_alt": "Grafiikka: Singapore Majorin pudotuspelikaavion analyysi"
+    },
+    {
+     "slug": "singapore-major-title-odds-model",
+     "url": "/fi/news/singapore-major-title-odds-model/",
+     "title": "Kuka voittaa Singapore Majorin? Mallimme tittelitodennäköisyydet",
+     "summary": "Kahdeksan joukkueen jäljellä ollessa mallimme antaa joukkueelle Team Vitality 51,1 % Major-voittoon ja joukkueelle FURIA 30,2 %. Tässä, miten luvut syntyvät ja mitä ne jättävät huomiotta.",
+     "category": "Analyysit",
+     "date": "2026-12-08T13:18:45Z",
+     "date_label": "08.12.2026",
+     "image": "/news-assets/img/odds-sm.jpg",
+     "image_alt": "Grafiikka: mallin ennuste Singapore Majorin mestaruudesta"
+    },
     {
      "slug": "singapore-major-playoffs-pickem-analysis",
      "url": "/fi/news/singapore-major-playoffs-pickem-analysis/",
@@ -420,17 +607,6 @@
      "date_label": "08.12.2026",
      "image": "/news-assets/img/upsets-sm.jpg",
      "image_alt": "Grafiikka: Singapore Majorin vaiheen 3 suurimmat yllätykset"
-    },
-    {
-     "slug": "singapore-major-stage-3-final-day-recap",
-     "url": "/fi/news/singapore-major-stage-3-final-day-recap/",
-     "title": "Singapore Major, Stage 3, päivä 5: ketkä pääsivät pudotuspeleihin",
-     "summary": "Stage 3:n viimeisenä päivänä pelattiin kolme ottelua, joissa palkintona oli yksi paikka pudotuspeleissä. Näin 6. joulukuuta eteni ja näin kahdeksan puolivälieräjoukkuetta ratkesi.",
-     "category": "Päiväkatsaus",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/recap-sm.jpg",
-     "image_alt": "Grafiikka: vaiheen 3 viimeisen päivän yhteenveto, 6. joulukuuta"
     }
    ]
   }
