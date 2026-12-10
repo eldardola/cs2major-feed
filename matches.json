@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T09:13:58Z",
- "checked_at": "2026-12-10T09:45:37Z",
+ "updated": "2026-12-10T10:13:59Z",
+ "checked_at": "2026-12-10T10:13:59Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -1962,7 +1962,7 @@
    "kickoff": "2026-12-10T09:03:15Z",
    "day": "2026-12-10",
    "best_of": 3,
-   "score_a": 0,
+   "score_a": 1,
    "score_b": 0,
    "winner": null,
    "stage": 4,
@@ -2020,6 +2020,26 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "g2-vs-nip-s4",
+   "at": "2026-12-10T10:13:59Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 0,
+    "kickoff": "2026-12-10T09:03:15Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 0,
+    "kickoff": "2026-12-10T09:03:15Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "g2-vs-nip-s4",
    "at": "2026-12-10T09:13:58Z",
@@ -2546,26 +2566,6 @@
     "status": "finished",
     "winner": "g2",
     "score_a": 2,
-    "score_b": 0,
-    "kickoff": "2026-12-05T11:26:07Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "g2-vs-spirit",
-   "at": "2026-12-05T13:23:57Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 0,
-    "kickoff": "2026-12-05T11:26:07Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
     "score_b": 0,
     "kickoff": "2026-12-05T11:26:07Z",
     "best_of": 3
@@ -5822,5 +5822,5 @@
    "model": "V23"
   }
  ],
- "published_at": "2026-12-10T09:45:37Z"
+ "published_at": "2026-12-10T10:14:00Z"
 }
