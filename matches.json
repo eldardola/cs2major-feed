@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T13:39:05Z",
- "checked_at": "2026-12-10T08:34:01Z",
+ "updated": "2026-12-10T09:13:58Z",
+ "checked_at": "2026-12-10T09:13:58Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -1958,12 +1958,12 @@
   {
    "a": "g2",
    "b": "nip",
-   "status": "upcoming",
-   "kickoff": "2026-12-10T09:00:00Z",
+   "status": "live",
+   "kickoff": "2026-12-10T09:03:15Z",
    "day": "2026-12-10",
    "best_of": 3,
-   "score_a": null,
-   "score_b": null,
+   "score_a": 0,
+   "score_b": 0,
    "winner": null,
    "stage": 4,
    "round": 1,
@@ -2020,6 +2020,26 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "g2-vs-nip-s4",
+   "at": "2026-12-10T09:13:58Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-10T09:00:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 0,
+    "kickoff": "2026-12-10T09:03:15Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "mouz-vs-spirit",
    "at": "2026-12-06T15:24:04Z",
@@ -2548,26 +2568,6 @@
     "score_a": 1,
     "score_b": 0,
     "kickoff": "2026-12-05T11:26:07Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "aurora-vs-falcons",
-   "at": "2026-12-05T12:23:59Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 0,
-    "kickoff": "2026-12-05T10:53:55Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 0,
-    "kickoff": "2026-12-05T10:53:55Z",
     "best_of": 3
    }
   }
@@ -5822,5 +5822,5 @@
    "model": "V23"
   }
  ],
- "published_at": "2026-12-10T08:34:02Z"
+ "published_at": "2026-12-10T09:14:00Z"
 }
