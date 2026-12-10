@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T10:13:59Z",
- "checked_at": "2026-12-10T10:54:02Z",
+ "updated": "2026-12-10T12:12:53Z",
+ "checked_at": "2026-12-10T12:12:53Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -1958,13 +1958,13 @@
   {
    "a": "g2",
    "b": "nip",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-12-10T09:03:15Z",
    "day": "2026-12-10",
    "best_of": 3,
-   "score_a": 1,
+   "score_a": 2,
    "score_b": 0,
-   "winner": null,
+   "winner": "g2",
    "stage": 4,
    "round": 1,
    "label": "Quarterfinal 3",
@@ -1980,7 +1980,7 @@
    "a": "fut",
    "b": "navi",
    "status": "upcoming",
-   "kickoff": "2026-12-10T12:00:00Z",
+   "kickoff": "2026-12-10T12:20:00Z",
    "day": "2026-12-10",
    "best_of": 3,
    "score_a": null,
@@ -2020,6 +2020,46 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "g2-vs-nip-s4",
+   "at": "2026-12-10T12:12:53Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 0,
+    "kickoff": "2026-12-10T09:03:15Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "g2",
+    "score_a": 2,
+    "score_b": 0,
+    "kickoff": "2026-12-10T09:03:15Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "fut-vs-navi",
+   "at": "2026-12-10T12:12:53Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-10T12:00:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-10T12:20:00Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "g2-vs-nip-s4",
    "at": "2026-12-10T10:13:59Z",
@@ -2528,46 +2568,6 @@
     "score_a": null,
     "score_b": null,
     "kickoff": "2026-12-06T11:00:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "aurora-vs-falcons",
-   "at": "2026-12-05T14:24:01Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 0,
-    "kickoff": "2026-12-05T10:53:55Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 1,
-    "kickoff": "2026-12-05T10:53:55Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "g2-vs-spirit",
-   "at": "2026-12-05T14:24:01Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 0,
-    "kickoff": "2026-12-05T11:26:07Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "finished",
-    "winner": "g2",
-    "score_a": 2,
-    "score_b": 0,
-    "kickoff": "2026-12-05T11:26:07Z",
     "best_of": 3
    }
   }
@@ -5822,5 +5822,5 @@
    "model": "V23"
   }
  ],
- "published_at": "2026-12-10T10:54:03Z"
+ "published_at": "2026-12-10T12:14:40Z"
 }
