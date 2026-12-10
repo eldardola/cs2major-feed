@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T14:34:22Z",
- "checked_at": "2026-12-10T14:34:22Z",
+ "updated": "2026-12-10T16:15:31Z",
+ "checked_at": "2026-12-10T16:15:31Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -2022,7 +2022,7 @@
    "a": "g2",
    "b": "navi",
    "status": "upcoming",
-   "kickoff": "2026-12-12T12:00:00Z",
+   "kickoff": "2026-12-12T09:00:00Z",
    "day": "2026-12-12",
    "best_of": 3,
    "score_a": null,
@@ -2041,6 +2041,26 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "g2-vs-navi",
+   "at": "2026-12-10T16:15:31Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-12T12:00:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-12T09:00:00Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "fut-vs-navi",
    "at": "2026-12-10T14:34:22Z",
@@ -2583,19 +2603,6 @@
     "score_a": 2,
     "score_b": 1,
     "kickoff": "2026-12-05T10:53:55Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "nip-vs-legacy",
-   "at": "2026-12-05T15:20:21Z",
-   "before": null,
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-06T06:00:00Z",
     "best_of": 3
    }
   }
@@ -5850,5 +5857,5 @@
    "model": "V23"
   }
  ],
- "published_at": "2026-12-10T14:37:07Z"
+ "published_at": "2026-12-10T16:17:17Z"
 }
