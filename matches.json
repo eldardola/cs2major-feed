@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T12:58:48Z",
- "checked_at": "2026-12-11T12:58:48Z",
+ "updated": "2026-12-11T15:13:23Z",
+ "checked_at": "2026-12-11T15:13:23Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -2004,8 +2004,8 @@
    "kickoff": "2026-12-11T12:43:03Z",
    "day": "2026-12-11",
    "best_of": 3,
-   "score_a": 0,
-   "score_b": 0,
+   "score_a": 1,
+   "score_b": 1,
    "winner": null,
    "stage": 4,
    "round": 1,
@@ -2041,6 +2041,26 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "furia-vs-spirit",
+   "at": "2026-12-11T15:13:23Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 0,
+    "kickoff": "2026-12-11T12:43:03Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 1,
+    "kickoff": "2026-12-11T12:43:03Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "1win-vs-vitality",
    "at": "2026-12-11T12:58:48Z",
@@ -2583,26 +2603,6 @@
     "score_a": null,
     "score_b": null,
     "kickoff": "2026-12-06T12:00:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "nip-vs-legacy",
-   "at": "2026-12-06T08:34:00Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 1,
-    "kickoff": "2026-12-06T06:02:40Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 1,
-    "kickoff": "2026-12-06T06:02:40Z",
     "best_of": 3
    }
   }
@@ -5857,5 +5857,5 @@
    "model": "V23"
   }
  ],
- "published_at": "2026-12-11T13:00:08Z"
+ "published_at": "2026-12-11T15:15:13Z"
 }
