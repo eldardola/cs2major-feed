@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T10:43:52Z",
- "checked_at": "2026-12-12T10:43:52Z",
+ "updated": "2026-12-12T12:34:27Z",
+ "checked_at": "2026-12-12T12:34:27Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -2021,13 +2021,13 @@
   {
    "a": "g2",
    "b": "navi",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-12-12T09:03:07Z",
    "day": "2026-12-12",
    "best_of": 3,
    "score_a": 0,
-   "score_b": 1,
-   "winner": null,
+   "score_b": 2,
+   "winner": "navi",
    "stage": 4,
    "ps": 1817179,
    "ps_t": 22476,
@@ -2042,12 +2042,12 @@
   {
    "a": "1win",
    "b": "furia",
-   "status": "upcoming",
-   "kickoff": "2026-12-12T12:00:00Z",
+   "status": "live",
+   "kickoff": "2026-12-12T12:09:42Z",
    "day": "2026-12-12",
    "best_of": 3,
-   "score_a": null,
-   "score_b": null,
+   "score_a": 0,
+   "score_b": 0,
    "winner": null,
    "stage": 4,
    "ps": 1817178,
@@ -2062,6 +2062,46 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "g2-vs-navi",
+   "at": "2026-12-12T12:34:27Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 1,
+    "kickoff": "2026-12-12T09:03:07Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "navi",
+    "score_a": 0,
+    "score_b": 2,
+    "kickoff": "2026-12-12T09:03:07Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "1win-vs-furia",
+   "at": "2026-12-12T12:34:27Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-12T12:00:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 0,
+    "kickoff": "2026-12-12T12:09:42Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "g2-vs-navi",
    "at": "2026-12-12T10:43:52Z",
@@ -2577,46 +2617,6 @@
     "score_a": null,
     "score_b": null,
     "kickoff": "2026-12-11T12:00:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "navi-vs-aurora",
-   "at": "2026-12-06T11:27:50Z",
-   "before": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 0,
-    "kickoff": "2026-12-06T10:03:01Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 1,
-    "score_b": 0,
-    "kickoff": "2026-12-06T10:03:01Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "mouz-vs-spirit",
-   "at": "2026-12-06T11:27:50Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-06T12:00:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-06T12:15:00Z",
     "best_of": 3
    }
   }
@@ -5871,5 +5871,5 @@
    "model": "V23"
   }
  ],
- "published_at": "2026-12-12T10:45:31Z"
+ "published_at": "2026-12-12T12:36:29Z"
 }
