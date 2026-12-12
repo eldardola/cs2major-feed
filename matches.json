@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T17:03:15Z",
- "checked_at": "2026-12-12T06:58:52Z",
+ "updated": "2026-12-12T09:02:48Z",
+ "checked_at": "2026-12-12T09:02:48Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -2021,7 +2021,7 @@
   {
    "a": "g2",
    "b": "navi",
-   "status": "upcoming",
+   "status": "pending",
    "kickoff": "2026-12-12T09:00:00Z",
    "day": "2026-12-12",
    "best_of": 3,
@@ -2062,6 +2062,26 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "g2-vs-navi",
+   "at": "2026-12-12T09:02:48Z",
+   "before": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-12T09:00:00Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "pending",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-12T09:00:00Z",
+    "best_of": 3
+   }
+  },
   {
    "match_id": "furia-vs-spirit",
    "at": "2026-12-11T17:03:15Z",
@@ -2597,26 +2617,6 @@
     "score_a": 2,
     "score_b": 1,
     "kickoff": "2026-12-06T06:02:40Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "navi-vs-aurora",
-   "at": "2026-12-06T10:31:44Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-06T09:50:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 0,
-    "kickoff": "2026-12-06T10:03:01Z",
     "best_of": 3
    }
   }
@@ -5871,5 +5871,5 @@
    "model": "V23"
   }
  ],
- "published_at": "2026-12-12T07:01:28Z"
+ "published_at": "2026-12-12T09:04:56Z"
 }
