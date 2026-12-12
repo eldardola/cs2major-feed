@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T13:36:24Z",
- "checked_at": "2026-12-12T13:36:24Z",
+ "updated": "2026-12-12T15:39:04Z",
+ "checked_at": "2026-12-12T15:39:04Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -2042,13 +2042,13 @@
   {
    "a": "1win",
    "b": "furia",
-   "status": "live",
+   "status": "finished",
    "kickoff": "2026-12-12T12:09:42Z",
    "day": "2026-12-12",
    "best_of": 3,
    "score_a": 0,
-   "score_b": 1,
-   "winner": null,
+   "score_b": 2,
+   "winner": "furia",
    "stage": 4,
    "ps": 1817178,
    "ps_t": 22476,
@@ -2059,9 +2059,97 @@
    "id": "1win-vs-furia",
    "frozen_p": 0.054,
    "frozen_at": "2026-12-11T17:03:15Z"
+  },
+  {
+   "a": "g2",
+   "b": "1win",
+   "status": "upcoming",
+   "kickoff": "2026-12-13T06:30:00Z",
+   "day": "2026-12-13",
+   "best_of": 3,
+   "score_a": null,
+   "score_b": null,
+   "winner": null,
+   "stage": 4,
+   "ps": 1817180,
+   "ps_t": 22476,
+   "ps_a": 3210,
+   "ps_b": 139563,
+   "round": 4,
+   "label": "3rd place decider",
+   "id": "g2-vs-1win",
+   "frozen_p": 0.5388,
+   "frozen_at": "2026-12-12T15:39:04Z"
+  },
+  {
+   "a": "navi",
+   "b": "furia",
+   "status": "upcoming",
+   "kickoff": "2026-12-13T10:00:00Z",
+   "day": "2026-12-13",
+   "best_of": 5,
+   "score_a": null,
+   "score_b": null,
+   "winner": null,
+   "stage": 4,
+   "ps": 1817185,
+   "ps_t": 22476,
+   "ps_a": 3216,
+   "ps_b": 124530,
+   "round": 3,
+   "label": "Grand final",
+   "id": "navi-vs-furia",
+   "frozen_p": 0.0198,
+   "frozen_at": "2026-12-12T15:39:04Z"
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "1win-vs-furia",
+   "at": "2026-12-12T15:39:04Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 1,
+    "kickoff": "2026-12-12T12:09:42Z",
+    "best_of": 3
+   },
+   "after": {
+    "status": "finished",
+    "winner": "furia",
+    "score_a": 0,
+    "score_b": 2,
+    "kickoff": "2026-12-12T12:09:42Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "g2-vs-1win",
+   "at": "2026-12-12T15:39:04Z",
+   "before": null,
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-13T06:30:00Z",
+    "best_of": 3
+   }
+  },
+  {
+   "match_id": "navi-vs-furia",
+   "at": "2026-12-12T15:39:04Z",
+   "before": null,
+   "after": {
+    "status": "upcoming",
+    "winner": null,
+    "score_a": null,
+    "score_b": null,
+    "kickoff": "2026-12-13T10:00:00Z",
+    "best_of": 5
+   }
+  },
   {
    "match_id": "1win-vs-furia",
    "at": "2026-12-12T13:36:24Z",
@@ -2578,52 +2666,6 @@
     "score_a": 2,
     "score_b": 0,
     "kickoff": "2026-12-06T10:03:01Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "mouz-vs-spirit",
-   "at": "2026-12-06T12:29:12Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-06T12:15:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "live",
-    "winner": null,
-    "score_a": 0,
-    "score_b": 0,
-    "kickoff": "2026-12-06T12:24:27Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "1win-vs-vitality",
-   "at": "2026-12-06T12:29:12Z",
-   "before": null,
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-10T12:00:00Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "g2-vs-nip-s4",
-   "at": "2026-12-06T12:29:12Z",
-   "before": null,
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-11T09:00:00Z",
     "best_of": 3
    }
   }
@@ -5932,7 +5974,63 @@
     }
    ],
    "model": "V23"
+  },
+  {
+   "updated": "2026-12-12T15:39:04Z",
+   "stage": 4,
+   "n": 20000,
+   "rows": [
+    {
+     "slug": "furia",
+     "title": 0.9271,
+     "final": 0.95195,
+     "semi": 1
+    },
+    {
+     "slug": "g2",
+     "title": 0.0276,
+     "final": 0.5346,
+     "semi": 1
+    },
+    {
+     "slug": "1win",
+     "title": 0.02265,
+     "final": 0.4654,
+     "semi": 1
+    },
+    {
+     "slug": "navi",
+     "title": 0.02265,
+     "final": 0.04805,
+     "semi": 1
+    },
+    {
+     "slug": "nip",
+     "title": 0,
+     "final": 0,
+     "semi": 0
+    },
+    {
+     "slug": "parivision",
+     "title": 0,
+     "final": 0,
+     "semi": 0
+    },
+    {
+     "slug": "heroic",
+     "title": 0,
+     "final": 0,
+     "semi": 0
+    },
+    {
+     "slug": "faze",
+     "title": 0,
+     "final": 0,
+     "semi": 0
+    }
+   ],
+   "model": "V23"
   }
  ],
- "published_at": "2026-12-12T13:40:27Z"
+ "published_at": "2026-12-12T15:42:33Z"
 }
