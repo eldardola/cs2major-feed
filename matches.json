@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-13T06:44:01Z",
- "checked_at": "2026-12-13T06:44:01Z",
+ "checked_at": "2026-12-13T06:54:02Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -6030,7 +6030,63 @@
     }
    ],
    "model": "V23"
+  },
+  {
+   "updated": "2026-12-13T06:44:01Z",
+   "stage": 4,
+   "n": 20000,
+   "rows": [
+    {
+     "slug": "furia",
+     "title": 0.9271,
+     "final": 0.95195,
+     "semi": 1
+    },
+    {
+     "slug": "g2",
+     "title": 0.0276,
+     "final": 0.5346,
+     "semi": 1
+    },
+    {
+     "slug": "1win",
+     "title": 0.02265,
+     "final": 0.4654,
+     "semi": 1
+    },
+    {
+     "slug": "navi",
+     "title": 0.02265,
+     "final": 0.04805,
+     "semi": 1
+    },
+    {
+     "slug": "nip",
+     "title": 0,
+     "final": 0,
+     "semi": 0
+    },
+    {
+     "slug": "parivision",
+     "title": 0,
+     "final": 0,
+     "semi": 0
+    },
+    {
+     "slug": "heroic",
+     "title": 0,
+     "final": 0,
+     "semi": 0
+    },
+    {
+     "slug": "faze",
+     "title": 0,
+     "final": 0,
+     "semi": 0
+    }
+   ],
+   "model": "V23"
   }
  ],
- "published_at": "2026-12-13T06:44:03Z"
+ "published_at": "2026-12-13T06:54:03Z"
 }
