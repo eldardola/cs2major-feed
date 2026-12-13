@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T12:44:01Z",
- "checked_at": "2026-12-13T13:24:03Z",
+ "updated": "2026-12-13T13:44:02Z",
+ "checked_at": "2026-12-13T13:44:02Z",
  "matches": [
   {
    "id": "heroic-vs-imperial",
@@ -2088,7 +2088,7 @@
    "kickoff": "2026-12-13T10:54:07Z",
    "day": "2026-12-13",
    "best_of": 5,
-   "score_a": 0,
+   "score_a": 1,
    "score_b": 2,
    "winner": null,
    "stage": 4,
@@ -2104,6 +2104,26 @@
   }
  ],
  "recent_changes": [
+  {
+   "match_id": "navi-vs-furia",
+   "at": "2026-12-13T13:44:02Z",
+   "before": {
+    "status": "live",
+    "winner": null,
+    "score_a": 0,
+    "score_b": 2,
+    "kickoff": "2026-12-13T10:54:07Z",
+    "best_of": 5
+   },
+   "after": {
+    "status": "live",
+    "winner": null,
+    "score_a": 1,
+    "score_b": 2,
+    "kickoff": "2026-12-13T10:54:07Z",
+    "best_of": 5
+   }
+  },
   {
    "match_id": "navi-vs-furia",
    "at": "2026-12-13T12:44:01Z",
@@ -2653,26 +2673,6 @@
     "score_a": 2,
     "score_b": 0,
     "kickoff": "2026-12-10T09:03:15Z",
-    "best_of": 3
-   }
-  },
-  {
-   "match_id": "fut-vs-navi",
-   "at": "2026-12-10T12:12:53Z",
-   "before": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-10T12:00:00Z",
-    "best_of": 3
-   },
-   "after": {
-    "status": "upcoming",
-    "winner": null,
-    "score_a": null,
-    "score_b": null,
-    "kickoff": "2026-12-10T12:20:00Z",
     "best_of": 3
    }
   }
@@ -6151,5 +6151,5 @@
    "model": "V23"
   }
  ],
- "published_at": "2026-12-13T13:24:04Z"
+ "published_at": "2026-12-13T13:44:04Z"
 }
