@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-20T19:56:07Z",
+ "generated": "2026-12-20T20:11:34Z",
  "langs": {
   "en": {
    "labels": {
@@ -10,6 +10,28 @@
     "all_url": "/news/"
    },
    "items": [
+    {
+     "slug": "furia-win-the-pgl-singapore-major-2026",
+     "url": "/news/furia-win-the-pgl-singapore-major-2026/",
+     "title": "FURIA Win the PGL Singapore Major 2026, Beating NAVI 3-1 in the Grand Final",
+     "summary": "FURIA took the title with a 3-1 win over Natus Vincere after beating Spirit and 1win in the playoffs. The results with our stored pre-match chances.",
+     "category": "Tournaments",
+     "date": "2026-12-20T20:02:22Z",
+     "date_label": "20 Dec 2026",
+     "image": "/news-assets/img/champions-sm.jpg",
+     "image_alt": "Graphic: FURIA win the Singapore Major 3-1 against Natus Vincere"
+    },
+    {
+     "slug": "how-our-forecasts-performed-at-the-singapore-major",
+     "url": "/news/how-our-forecasts-performed-at-the-singapore-major/",
+     "title": "How Our Forecasts Performed at the Singapore Major: 52 of 81, Brier 0.276",
+     "summary": "The numbers of our verified sample, honestly: a decent hit rate, a worse-than-baseline Brier score, a weak Stage 3 and the three playoff misses.",
+     "category": "Analysis",
+     "date": "2026-12-20T20:02:22Z",
+     "date_label": "20 Dec 2026",
+     "image": "/news-assets/img/forecast-review-sm.jpg",
+     "image_alt": "Graphic: review of our Singapore Major forecasts, 52 of 81 correct"
+    },
     {
      "slug": "blast-premier-open-singapore-2027-format-prize-pool-and-dates",
      "url": "/news/blast-premier-open-singapore-2027-format-prize-pool-and-dates/",
@@ -53,28 +75,6 @@
      "date_label": "8 Dec 2026",
      "image": "/news-assets/img/bracket-sm.jpg",
      "image_alt": "Graphic: analysis of the Singapore Major playoff bracket"
-    },
-    {
-     "slug": "singapore-major-title-odds-model",
-     "url": "/news/singapore-major-title-odds-model/",
-     "title": "Who Wins the Singapore Major? Title Probabilities From Our Model",
-     "summary": "With eight teams left, our model gives Team Vitality 51.1% to win the Major and FURIA 30.2%. This is how the numbers are made and what they leave out.",
-     "category": "Analysis",
-     "date": "2026-12-08T13:18:45Z",
-     "date_label": "8 Dec 2026",
-     "image": "/news-assets/img/odds-sm.jpg",
-     "image_alt": "Graphic: model forecast of title odds for the Singapore Major"
-    },
-    {
-     "slug": "singapore-major-playoffs-pickem-analysis",
-     "url": "/news/singapore-major-playoffs-pickem-analysis/",
-     "title": "Playoffs Pick'Em Analysis: Safe Picks and Coin Flips",
-     "summary": "If you predict the playoffs, some choices are easy and some are close to a coin flip. Here is the order the model puts the four quarterfinals in, from safest to riskiest.",
-     "category": "Analysis",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "8 Dec 2026",
-     "image": "/news-assets/img/pickem-sm.jpg",
-     "image_alt": "Graphic: Playoffs Pick'Em for the Singapore Major"
     }
    ]
   },
@@ -86,6 +86,28 @@
     "all_url": "/pt-br/news/"
    },
    "items": [
+    {
+     "slug": "furia-win-the-pgl-singapore-major-2026",
+     "url": "/pt-br/news/furia-win-the-pgl-singapore-major-2026/",
+     "title": "FURIA vence o PGL Singapore Major 2026 e bate a NAVI por 3-1 na grande final",
+     "summary": "A FURIA levou o título com 3-1 sobre a Natus Vincere, depois de passar por Spirit e 1win nos playoffs. Os resultados com nossas chances pré-jogo guardadas.",
+     "category": "Torneios",
+     "date": "2026-12-20T20:02:22Z",
+     "date_label": "20/12/2026",
+     "image": "/news-assets/img/champions-sm.jpg",
+     "image_alt": "Gráfico: FURIA vence o Singapore Major por 3-1 sobre a Natus Vincere"
+    },
+    {
+     "slug": "how-our-forecasts-performed-at-the-singapore-major",
+     "url": "/pt-br/news/how-our-forecasts-performed-at-the-singapore-major/",
+     "title": "Como foram nossas previsões no Singapore Major: 52 de 81, Brier 0,276",
+     "summary": "Os números da nossa amostra verificada, sem maquiagem: bom índice de acerto, Brier pior que a linha de base, Fase 3 fraca e os três erros dos playoffs.",
+     "category": "Análises",
+     "date": "2026-12-20T20:02:22Z",
+     "date_label": "20/12/2026",
+     "image": "/news-assets/img/forecast-review-sm.jpg",
+     "image_alt": "Gráfico: balanço das previsões do Singapore Major, 52 de 81 certas"
+    },
     {
      "slug": "blast-premier-open-singapore-2027-format-prize-pool-and-dates",
      "url": "/pt-br/news/blast-premier-open-singapore-2027-format-prize-pool-and-dates/",
@@ -129,28 +151,6 @@
      "date_label": "08/12/2026",
      "image": "/news-assets/img/bracket-sm.jpg",
      "image_alt": "Gráfico: análise da chave dos playoffs do Singapore Major"
-    },
-    {
-     "slug": "singapore-major-title-odds-model",
-     "url": "/pt-br/news/singapore-major-title-odds-model/",
-     "title": "Quem vence o Singapore Major? As probabilidades de título do nosso modelo",
-     "summary": "Com oito times restantes, nosso modelo dá 51,1% de chance de título à Team Vitality e 30,2% à FURIA. Veja como os números são feitos e o que eles deixam de fora.",
-     "category": "Análises",
-     "date": "2026-12-08T13:18:45Z",
-     "date_label": "08/12/2026",
-     "image": "/news-assets/img/odds-sm.jpg",
-     "image_alt": "Gráfico: previsão do modelo para o título do Singapore Major"
-    },
-    {
-     "slug": "singapore-major-playoffs-pickem-analysis",
-     "url": "/pt-br/news/singapore-major-playoffs-pickem-analysis/",
-     "title": "Análise do Pick'Em dos playoffs: palpites seguros e cara ou coroa",
-     "summary": "Se você palpita os playoffs, algumas escolhas são fáceis e outras ficam perto de cara ou coroa. Esta é a ordem das quatro quartas segundo o modelo, da mais segura à mais arriscada.",
-     "category": "Análises",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08/12/2026",
-     "image": "/news-assets/img/pickem-sm.jpg",
-     "image_alt": "Gráfico: Pick'Em dos playoffs do Singapore Major"
     }
    ]
   },
@@ -162,6 +162,28 @@
     "all_url": "/ru/news/"
    },
    "items": [
+    {
+     "slug": "furia-win-the-pgl-singapore-major-2026",
+     "url": "/ru/news/furia-win-the-pgl-singapore-major-2026/",
+     "title": "FURIA выиграла PGL Singapore Major 2026, обыграв NAVI 3-1 в гранд-финале",
+     "summary": "FURIA взяла титул, обыграв Natus Vincere 3-1 после побед над Spirit и 1win в плей-офф. Результаты и сохранённые предматчевые шансы.",
+     "category": "Турниры",
+     "date": "2026-12-20T20:02:22Z",
+     "date_label": "20.12.2026",
+     "image": "/news-assets/img/champions-sm.jpg",
+     "image_alt": "Графика: FURIA выиграла Singapore Major, 3-1 против Natus Vincere"
+    },
+    {
+     "slug": "how-our-forecasts-performed-at-the-singapore-major",
+     "url": "/ru/news/how-our-forecasts-performed-at-the-singapore-major/",
+     "title": "Как сработали наши прогнозы на Singapore Major: 52 из 81, Brier 0,276",
+     "summary": "Цифры нашей проверенной выборки без прикрас: приличная доля попаданий, Brier хуже базовой линии, слабая Stage 3 и три промаха в плей-офф.",
+     "category": "Аналитика",
+     "date": "2026-12-20T20:02:22Z",
+     "date_label": "20.12.2026",
+     "image": "/news-assets/img/forecast-review-sm.jpg",
+     "image_alt": "Графика: итоги прогнозов на Singapore Major, 52 из 81"
+    },
     {
      "slug": "blast-premier-open-singapore-2027-format-prize-pool-and-dates",
      "url": "/ru/news/blast-premier-open-singapore-2027-format-prize-pool-and-dates/",
@@ -205,28 +227,6 @@
      "date_label": "08.12.2026",
      "image": "/news-assets/img/bracket-sm.jpg",
      "image_alt": "Графика: разбор сетки плей-офф Singapore Major"
-    },
-    {
-     "slug": "singapore-major-title-odds-model",
-     "url": "/ru/news/singapore-major-title-odds-model/",
-     "title": "Кто выиграет Singapore Major? Вероятности титула по нашей модели",
-     "summary": "Осталось восемь команд: модель даёт Team Vitality 51,1% на победу в Major, а FURIA — 30,2%. Вот как получаются эти числа и чего они не учитывают.",
-     "category": "Аналитика",
-     "date": "2026-12-08T13:18:45Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/odds-sm.jpg",
-     "image_alt": "Графика: прогноз модели на титул Singapore Major"
-    },
-    {
-     "slug": "singapore-major-playoffs-pickem-analysis",
-     "url": "/ru/news/singapore-major-playoffs-pickem-analysis/",
-     "title": "Pick'Em плей-офф: безопасные выборы и подбрасывание монеты",
-     "summary": "Если вы прогнозируете плей-офф, одни выборы просты, а другие близки к подбрасыванию монеты. Вот порядок четырёх четвертьфиналов по модели: от самого надёжного к самому рискованному.",
-     "category": "Аналитика",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/pickem-sm.jpg",
-     "image_alt": "Графика: Pick'Em плей-офф Singapore Major"
     }
    ]
   },
@@ -238,6 +238,28 @@
     "all_url": "/uk/news/"
    },
    "items": [
+    {
+     "slug": "furia-win-the-pgl-singapore-major-2026",
+     "url": "/uk/news/furia-win-the-pgl-singapore-major-2026/",
+     "title": "FURIA виграла PGL Singapore Major 2026, обігравши NAVI 3-1 у гранд-фіналі",
+     "summary": "FURIA здобула титул, обігравши Natus Vincere 3-1 після перемог над Spirit і 1win у плей-оф. Результати й збережені передматчеві шанси.",
+     "category": "Турніри",
+     "date": "2026-12-20T20:02:22Z",
+     "date_label": "20.12.2026",
+     "image": "/news-assets/img/champions-sm.jpg",
+     "image_alt": "Графіка: FURIA виграла Singapore Major, 3-1 проти Natus Vincere"
+    },
+    {
+     "slug": "how-our-forecasts-performed-at-the-singapore-major",
+     "url": "/uk/news/how-our-forecasts-performed-at-the-singapore-major/",
+     "title": "Як спрацювали наші прогнози на Singapore Major: 52 з 81, Brier 0,276",
+     "summary": "Цифри нашої перевіреної вибірки без прикрас: пристойна частка влучень, Brier гірший за базову лінію, слабка Stage 3 і три промахи в плей-оф.",
+     "category": "Аналітика",
+     "date": "2026-12-20T20:02:22Z",
+     "date_label": "20.12.2026",
+     "image": "/news-assets/img/forecast-review-sm.jpg",
+     "image_alt": "Графіка: підсумки прогнозів на Singapore Major, 52 з 81"
+    },
     {
      "slug": "blast-premier-open-singapore-2027-format-prize-pool-and-dates",
      "url": "/uk/news/blast-premier-open-singapore-2027-format-prize-pool-and-dates/",
@@ -281,28 +303,6 @@
      "date_label": "08.12.2026",
      "image": "/news-assets/img/bracket-sm.jpg",
      "image_alt": "Графіка: розбір сітки плей-оф Singapore Major"
-    },
-    {
-     "slug": "singapore-major-title-odds-model",
-     "url": "/uk/news/singapore-major-title-odds-model/",
-     "title": "Хто виграє Singapore Major? Імовірності титулу за нашою моделлю",
-     "summary": "Лишилося вісім команд: модель дає Team Vitality 51,1% на перемогу в Major, а FURIA — 30,2%. Ось як ці числа виходять і чого вони не враховують.",
-     "category": "Аналітика",
-     "date": "2026-12-08T13:18:45Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/odds-sm.jpg",
-     "image_alt": "Графіка: прогноз моделі на титул Singapore Major"
-    },
-    {
-     "slug": "singapore-major-playoffs-pickem-analysis",
-     "url": "/uk/news/singapore-major-playoffs-pickem-analysis/",
-     "title": "Pick'Em плей-оф: безпечні вибори та підкидання монети",
-     "summary": "Якщо ви прогнозуєте плей-оф, одні вибори легкі, а інші близькі до підкидання монети. Ось порядок чотирьох чвертьфіналів за моделлю: від найнадійнішого до найризикованішого.",
-     "category": "Аналітика",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/pickem-sm.jpg",
-     "image_alt": "Графіка: Pick'Em плей-оф Singapore Major"
     }
    ]
   },
@@ -314,6 +314,28 @@
     "all_url": "/pl/news/"
    },
    "items": [
+    {
+     "slug": "furia-win-the-pgl-singapore-major-2026",
+     "url": "/pl/news/furia-win-the-pgl-singapore-major-2026/",
+     "title": "FURIA wygrywa PGL Singapore Major 2026, pokonując NAVI 3-1 w wielkim finale",
+     "summary": "FURIA zdobyła tytuł, wygrywając 3-1 z Natus Vincere po zwycięstwach nad Spirit i 1win w playoffach. Wyniki i zapisane szanse przedmeczowe.",
+     "category": "Turnieje",
+     "date": "2026-12-20T20:02:22Z",
+     "date_label": "20.12.2026",
+     "image": "/news-assets/img/champions-sm.jpg",
+     "image_alt": "Grafika: FURIA wygrywa Singapore Major 3-1 z Natus Vincere"
+    },
+    {
+     "slug": "how-our-forecasts-performed-at-the-singapore-major",
+     "url": "/pl/news/how-our-forecasts-performed-at-the-singapore-major/",
+     "title": "Jak wypadły nasze prognozy na Singapore Major: 52 z 81, Brier 0,276",
+     "summary": "Liczby naszej zweryfikowanej próby bez upiększeń: niezła skuteczność, Brier gorszy od linii bazowej, słaba Stage 3 i trzy pudła w playoffach.",
+     "category": "Analizy",
+     "date": "2026-12-20T20:02:22Z",
+     "date_label": "20.12.2026",
+     "image": "/news-assets/img/forecast-review-sm.jpg",
+     "image_alt": "Grafika: bilans prognoz na Singapore Major, 52 z 81"
+    },
     {
      "slug": "blast-premier-open-singapore-2027-format-prize-pool-and-dates",
      "url": "/pl/news/blast-premier-open-singapore-2027-format-prize-pool-and-dates/",
@@ -357,28 +379,6 @@
      "date_label": "08.12.2026",
      "image": "/news-assets/img/bracket-sm.jpg",
      "image_alt": "Grafika: analiza drabinki playoffów Singapore Major"
-    },
-    {
-     "slug": "singapore-major-title-odds-model",
-     "url": "/pl/news/singapore-major-title-odds-model/",
-     "title": "Kto wygra Singapore Major? Szanse na tytuł według naszego modelu",
-     "summary": "Zostało osiem drużyn: model daje Team Vitality 51,1% na zwycięstwo w Major, a FURIA 30,2%. Tak powstają te liczby i tego nie uwzględniają.",
-     "category": "Analizy",
-     "date": "2026-12-08T13:18:45Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/odds-sm.jpg",
-     "image_alt": "Grafika: prognoza modelu na tytuł Singapore Major"
-    },
-    {
-     "slug": "singapore-major-playoffs-pickem-analysis",
-     "url": "/pl/news/singapore-major-playoffs-pickem-analysis/",
-     "title": "Pick'Em w play-offach: bezpieczne typy i rzuty monetą",
-     "summary": "Jeśli typujesz play-offy, jedne wybory są łatwe, a inne bliskie rzutowi monetą. Oto kolejność czterech ćwierćfinałów według modelu: od najbezpieczniejszego do najbardziej ryzykownego.",
-     "category": "Analizy",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/pickem-sm.jpg",
-     "image_alt": "Grafika: Pick'Em w playoffach Singapore Major"
     }
    ]
   },
@@ -390,6 +390,28 @@
     "all_url": "/de/news/"
    },
    "items": [
+    {
+     "slug": "furia-win-the-pgl-singapore-major-2026",
+     "url": "/de/news/furia-win-the-pgl-singapore-major-2026/",
+     "title": "FURIA gewinnt das PGL Singapore Major 2026 und schlägt NAVI im Grand Final mit 3-1",
+     "summary": "FURIA holte den Titel mit einem 3-1 gegen Natus Vincere, nach Siegen über Spirit und 1win in den Playoffs. Die Ergebnisse mit unseren gespeicherten Vorab-Chancen.",
+     "category": "Turniere",
+     "date": "2026-12-20T20:02:22Z",
+     "date_label": "20.12.2026",
+     "image": "/news-assets/img/champions-sm.jpg",
+     "image_alt": "Grafik: FURIA gewinnt das Singapore Major mit 3-1 gegen Natus Vincere"
+    },
+    {
+     "slug": "how-our-forecasts-performed-at-the-singapore-major",
+     "url": "/de/news/how-our-forecasts-performed-at-the-singapore-major/",
+     "title": "Wie unsere Prognosen beim Singapore Major abschnitten: 52 von 81, Brier 0,276",
+     "summary": "Die Zahlen unserer geprüften Stichprobe ohne Schönfärberei: ordentliche Trefferquote, Brier schlechter als die Basislinie, schwache Stage 3 und drei Fehlgriffe in den Playoffs.",
+     "category": "Analysen",
+     "date": "2026-12-20T20:02:22Z",
+     "date_label": "20.12.2026",
+     "image": "/news-assets/img/forecast-review-sm.jpg",
+     "image_alt": "Grafik: Bilanz unserer Singapore-Major-Prognosen, 52 von 81"
+    },
     {
      "slug": "blast-premier-open-singapore-2027-format-prize-pool-and-dates",
      "url": "/de/news/blast-premier-open-singapore-2027-format-prize-pool-and-dates/",
@@ -433,28 +455,6 @@
      "date_label": "08.12.2026",
      "image": "/news-assets/img/bracket-sm.jpg",
      "image_alt": "Grafik: Analyse des Playoff-Baums beim Singapore Major"
-    },
-    {
-     "slug": "singapore-major-title-odds-model",
-     "url": "/de/news/singapore-major-title-odds-model/",
-     "title": "Wer gewinnt das Singapore Major? Titelwahrscheinlichkeiten unseres Modells",
-     "summary": "Mit acht verbleibenden Teams gibt unser Modell Team Vitality 51,1 % auf den Major-Titel und FURIA 30,2 %. So entstehen die Zahlen und das lassen sie aus.",
-     "category": "Analysen",
-     "date": "2026-12-08T13:18:45Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/odds-sm.jpg",
-     "image_alt": "Grafik: Modellprognose zu den Titelchancen beim Singapore Major"
-    },
-    {
-     "slug": "singapore-major-playoffs-pickem-analysis",
-     "url": "/de/news/singapore-major-playoffs-pickem-analysis/",
-     "title": "Playoff-Pick'Em-Analyse: sichere Tipps und Münzwürfe",
-     "summary": "Wer die Playoffs tippt, hat einfache Entscheidungen und solche nahe am Münzwurf. Hier die Reihenfolge der vier Viertelfinals laut Modell, vom sichersten zum riskantesten.",
-     "category": "Analysen",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/pickem-sm.jpg",
-     "image_alt": "Grafik: Playoff-Pick'Em zum Singapore Major"
     }
    ]
   },
@@ -466,6 +466,28 @@
     "all_url": "/fr/news/"
    },
    "items": [
+    {
+     "slug": "furia-win-the-pgl-singapore-major-2026",
+     "url": "/fr/news/furia-win-the-pgl-singapore-major-2026/",
+     "title": "FURIA remporte le PGL Singapore Major 2026 en battant NAVI 3-1 en grande finale",
+     "summary": "FURIA s'est imposée 3-1 contre Natus Vincere après avoir battu Spirit et 1win en playoffs. Les résultats avec nos chances d'avant-match enregistrées.",
+     "category": "Tournois",
+     "date": "2026-12-20T20:02:22Z",
+     "date_label": "20/12/2026",
+     "image": "/news-assets/img/champions-sm.jpg",
+     "image_alt": "Visuel : FURIA remporte le Singapore Major 3-1 contre Natus Vincere"
+    },
+    {
+     "slug": "how-our-forecasts-performed-at-the-singapore-major",
+     "url": "/fr/news/how-our-forecasts-performed-at-the-singapore-major/",
+     "title": "Le bilan de nos pronostics au Singapore Major : 52 sur 81, Brier 0,276",
+     "summary": "Les chiffres de notre échantillon vérifié, sans fard : un taux de réussite correct, un Brier moins bon que la référence, une Stage 3 faible et trois ratés en playoffs.",
+     "category": "Analyses",
+     "date": "2026-12-20T20:02:22Z",
+     "date_label": "20/12/2026",
+     "image": "/news-assets/img/forecast-review-sm.jpg",
+     "image_alt": "Visuel : bilan de nos pronostics du Singapore Major, 52 sur 81"
+    },
     {
      "slug": "blast-premier-open-singapore-2027-format-prize-pool-and-dates",
      "url": "/fr/news/blast-premier-open-singapore-2027-format-prize-pool-and-dates/",
@@ -509,28 +531,6 @@
      "date_label": "08/12/2026",
      "image": "/news-assets/img/bracket-sm.jpg",
      "image_alt": "Visuel : analyse du tableau des playoffs du Singapore Major"
-    },
-    {
-     "slug": "singapore-major-title-odds-model",
-     "url": "/fr/news/singapore-major-title-odds-model/",
-     "title": "Qui gagne le Singapore Major ? Les probabilités de titre de notre modèle",
-     "summary": "Avec huit équipes restantes, notre modèle donne Team Vitality à 51,1 % pour gagner le Major et FURIA à 30,2 %. Voici comment les chiffres sont produits et ce qu'ils ignorent.",
-     "category": "Analyses",
-     "date": "2026-12-08T13:18:45Z",
-     "date_label": "08/12/2026",
-     "image": "/news-assets/img/odds-sm.jpg",
-     "image_alt": "Visuel : prévision du modèle pour le titre du Singapore Major"
-    },
-    {
-     "slug": "singapore-major-playoffs-pickem-analysis",
-     "url": "/fr/news/singapore-major-playoffs-pickem-analysis/",
-     "title": "Analyse du Pick'Em des playoffs : choix sûrs et pile ou face",
-     "summary": "Si vous pronostiquez les playoffs, certains choix sont faciles et d'autres proches du pile ou face. Voici l'ordre des quatre quarts selon le modèle, du plus sûr au plus risqué.",
-     "category": "Analyses",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08/12/2026",
-     "image": "/news-assets/img/pickem-sm.jpg",
-     "image_alt": "Visuel : Pick'Em des playoffs du Singapore Major"
     }
    ]
   },
@@ -542,6 +542,28 @@
     "all_url": "/fi/news/"
    },
    "items": [
+    {
+     "slug": "furia-win-the-pgl-singapore-major-2026",
+     "url": "/fi/news/furia-win-the-pgl-singapore-major-2026/",
+     "title": "FURIA voitti PGL Singapore Major 2026 -turnauksen ja löi NAVIn finaalissa 3-1",
+     "summary": "FURIA voitti tittelin 3-1 Natus Vincereä vastaan voitettuaan Spiritin ja 1winin pudotuspeleissä. Tulokset ja tallennetut ennakkotodennäköisyydet.",
+     "category": "Turnaukset",
+     "date": "2026-12-20T20:02:22Z",
+     "date_label": "20.12.2026",
+     "image": "/news-assets/img/champions-sm.jpg",
+     "image_alt": "Grafiikka: FURIA voitti Singapore Majorin 3-1 Natus Vincereä vastaan"
+    },
+    {
+     "slug": "how-our-forecasts-performed-at-the-singapore-major",
+     "url": "/fi/news/how-our-forecasts-performed-at-the-singapore-major/",
+     "title": "Miten ennusteemme osuivat Singapore Majorissa: 52/81, Brier 0,276",
+     "summary": "Varmennetun otoksemme luvut sellaisenaan: kelpo osumatarkkuus, lähtötasoa huonompi Brier, heikko Stage 3 ja kolme huteja pudotuspeleissä.",
+     "category": "Analyysit",
+     "date": "2026-12-20T20:02:22Z",
+     "date_label": "20.12.2026",
+     "image": "/news-assets/img/forecast-review-sm.jpg",
+     "image_alt": "Grafiikka: Singapore Major -ennusteiden katsaus, 52/81"
+    },
     {
      "slug": "blast-premier-open-singapore-2027-format-prize-pool-and-dates",
      "url": "/fi/news/blast-premier-open-singapore-2027-format-prize-pool-and-dates/",
@@ -585,28 +607,6 @@
      "date_label": "08.12.2026",
      "image": "/news-assets/img/bracket-sm.jpg",
      "image_alt": "Grafiikka: Singapore Majorin pudotuspelikaavion analyysi"
-    },
-    {
-     "slug": "singapore-major-title-odds-model",
-     "url": "/fi/news/singapore-major-title-odds-model/",
-     "title": "Kuka voittaa Singapore Majorin? Mallimme tittelitodennäköisyydet",
-     "summary": "Kahdeksan joukkueen jäljellä ollessa mallimme antaa joukkueelle Team Vitality 51,1 % Major-voittoon ja joukkueelle FURIA 30,2 %. Tässä, miten luvut syntyvät ja mitä ne jättävät huomiotta.",
-     "category": "Analyysit",
-     "date": "2026-12-08T13:18:45Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/odds-sm.jpg",
-     "image_alt": "Grafiikka: mallin ennuste Singapore Majorin mestaruudesta"
-    },
-    {
-     "slug": "singapore-major-playoffs-pickem-analysis",
-     "url": "/fi/news/singapore-major-playoffs-pickem-analysis/",
-     "title": "Pudotuspelien Pick'Em-analyysi: varmat valinnat ja kolikonheitot",
-     "summary": "Jos ennustat pudotuspelit, osa valinnoista on helppoja ja osa lähellä kolikonheittoa. Tässä neljän puolivälierän järjestys mallin mukaan, varmimmasta riskialtteimpaan.",
-     "category": "Analyysit",
-     "date": "2026-12-08T10:54:52Z",
-     "date_label": "08.12.2026",
-     "image": "/news-assets/img/pickem-sm.jpg",
-     "image_alt": "Grafiikka: Singapore Majorin pudotuspelien Pick'Em"
     }
    ]
   }
